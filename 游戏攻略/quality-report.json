@@ -1,0 +1,895 @@
+{
+  "generatedAt": "2026-12-02T03:25:50.246Z",
+  "vertical": "游戏攻略",
+  "itemCount": 35,
+  "errorCount": 0,
+  "warningCount": 1,
+  "p1ErrorCount": 0,
+  "p1WarningCount": 0,
+  "p2ErrorCount": 0,
+  "p2WarningCount": 1,
+  "deduplicatedTitleCount": 0,
+  "errors": [],
+  "warnings": [],
+  "p2Errors": [],
+  "p2Warnings": [
+    "发现 5 张主图被多个文章复用，需核对图片归属"
+  ],
+  "autoFixes": [
+    "已清理 12 篇文章内的重复段落",
+    "已删除 10 个跨文章高频模板段落"
+  ],
+  "sharedParagraphs": [
+    {
+      "text": "补充执行建议：把这次复盘写进自己的短笔记，只保留一个具体场景、一个判断依据和一个改进动作。下一次遇到同样局面时先执行这条动作，再根据结果微调，不要同时改动太多变量。连续几局保持同一套记录方式，才能分清是路线、资源还是时机真正影响了结果。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "出发前确认目标、资源、路线和撤退条件；过程中每完成一个小目标就重新看一次地图和状态；达到止损点立即离开，不用“再试一次”掩盖信息不足。下一局开局直接复用这张清单，再根据本局唯一的失败点做微调。这样正文里的建议才会变成可以重复执行的动作，而不是看完就忘的泛泛提醒。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "高风险节点通常有三个信号：地图上出现新的敌人信息、核心技能进入冷却、或者原定撤退路线被封锁。此时要先问“我能否安全离开”，再问“还能不能多拿一点”。gta vi 的关键取舍是“马上拿钱”还是“保留下一次行动的条件”。车辆损伤、警戒范围、天气和时间都会改变成本，看到奖励高并不代表现在适合接。 真正稳定的打法不是零失误，而是每次失误都能控制在下一轮可以恢复的范围内。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "结束后按时间顺序复盘，不要只看结算面板。记录第一次做出错误判断的时间点，写清当时看到了什么、忽略了什么、下一次要提前几秒做哪一个动作。gta vi 可以复盘换车和路线，王者荣耀可以复盘清线和支援，和平精英可以复盘报点和换位。只改一个变量，连续三局验证，结论才可靠。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "进入中段后，最容易犯的错误是把已经投入的成本当成继续的理由。gta vi 的关键取舍是“马上拿钱”还是“保留下一次行动的条件”。车辆损伤、警戒范围、天气和时间都会改变成本，看到奖励高并不代表现在适合接。 设一个明确止损点：gta vi 看通缉和车辆耐久，王者荣耀看兵线、技能和复活时间，和平精英看安全区、掩体和队友位置。一旦两项以上变差，就先收缩路线，保住下一次行动的条件。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "先做一次低风险试探，把地图、声音、队友状态和资源数量记录下来；如果反馈不符合预期，立即回到安全位置，再重新选择路线。这样做看似慢，实际能减少反复重开、无效跑图和被迫接战。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "资源不能只按数量看，要看它能否转成下一步行动。车辆要配合撤退方向，装备要配合即将出现的敌人，兵线要配合暴君或主宰刷新，药品和烟雾要配合进圈距离。每次拿到收益后，留出一部分做备用，不要把全部现金、技能、弹药或时间一次性压上。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "vice city、leonida、jason、lucia、focus、车库、车辆耐久、摄像头、通缉等级、海岸线和夜间能见度 都是会改变判断的变量。第一步看当前状态，第二步做一个不会把自己锁死的动作，第三步才把技能、金钱、车辆、药品或队友位置投入高收益目标。先看地图标记和当前角色状态，再决定车辆、武器、现金和撤退路线；不要把主线触发、自由探索和追捕处理混成一个动作。 如果第一轮就遇到异常，先记录异常来自哪里：是路线暴露、兵线没处理、声音判断错，还是资源比例不够。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "最后可以把流程压缩成五步：先确认信息，再做低风险动作；看到反馈后调整路线；达到目标就撤出；回到安全状态再整理资源。复盘时只记录一个问题：哪一步让风险突然上升。下一局优先修正这一处，进步会比盲目追求更高难度更稳定。",
+      "count": 10,
+      "titles": [
+        "《崩坏：星穹铁道》队伍伤害上不去，先别急着换角色：从速度轴、行动条到终结技顺序检查一遍",
+        "《超自然行动组》三人队最怕的不是怪多，而是没人负责撤离：把照明、搜刮、救援和背包分工一次讲明白",
+        "《蛋仔派对》竞速图总卡在最后一段？把跳跃、滚动和近道选择拆开，找到真正影响通关速度的细节",
+        "《金铲铲之战》不是看到高费卡就能转阵：从前期连胜、装备分配到八级搜牌判断阵容方向",
+        "《梦幻西游》日常任务怎么排才不浪费体力：从队伍配置、任务顺序到资源回收做一次完整规划",
+        "《逃离鸭科夫》第一轮搜刮就把背包塞满，往往意味着后面更难打：从物品价值、撤离点到风险控制重新规划路线",
+        "《无畏契约：源能行动》进攻方总是最后才下包？从第一波信息交换开始，重做一局回合的空间推进",
+        "《心动小镇》家具和材料总是不够用？从每日采集、订单优先级到家园布置，整理一条不绕路的资源循环",
+        "《异环》城市探索不只是找宝箱：从支线触发、可交互地点到角色能力配合，整理新区域的推进顺序",
+        "《原神》探索地图时最容易浪费体力的几个动作：从爬墙、滑翔到元素机关，路线顺序比跑得快更重要"
+      ]
+    },
+    {
+      "text": "这篇攻略对应的具体场景是“gta vi 任务中途想换计划怎么办？把观察、潜入、正面交火和撤离分成四段”。先看地图标记和当前角色状态，再决定车辆、武器、现金和撤退路线；不要把主线触发、自由探索和追捕处理混成一个动作。 开局不要急着追求最高收益，先确认这一局真正要解决的是推进、发育、转移、接团还是撤退。把目标写成一句话，再给它设一个结束条件，例如到达某个安全点、完成一次资源交换或等到关键技能转好。先做一次低风险试探，把地图、声音、队友状态和资源数量记录下来；如果反馈不符合预期，立即回到安全位置，再重新选择路线。这样做看似慢，实际能减少反复重开、无效跑图和被迫接战。",
+      "count": 4,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    }
+  ],
+  "droppedSharedParagraphs": [
+    {
+      "text": "补充执行建议：把这次复盘写进自己的短笔记，只保留一个具体场景、一个判断依据和一个改进动作。下一次遇到同样局面时先执行这条动作，再根据结果微调，不要同时改动太多变量。连续几局保持同一套记录方式，才能分清是路线、资源还是时机真正影响了结果。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "出发前确认目标、资源、路线和撤退条件；过程中每完成一个小目标就重新看一次地图和状态；达到止损点立即离开，不用“再试一次”掩盖信息不足。下一局开局直接复用这张清单，再根据本局唯一的失败点做微调。这样正文里的建议才会变成可以重复执行的动作，而不是看完就忘的泛泛提醒。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "高风险节点通常有三个信号：地图上出现新的敌人信息、核心技能进入冷却、或者原定撤退路线被封锁。此时要先问“我能否安全离开”，再问“还能不能多拿一点”。gta vi 的关键取舍是“马上拿钱”还是“保留下一次行动的条件”。车辆损伤、警戒范围、天气和时间都会改变成本，看到奖励高并不代表现在适合接。 真正稳定的打法不是零失误，而是每次失误都能控制在下一轮可以恢复的范围内。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "结束后按时间顺序复盘，不要只看结算面板。记录第一次做出错误判断的时间点，写清当时看到了什么、忽略了什么、下一次要提前几秒做哪一个动作。gta vi 可以复盘换车和路线，王者荣耀可以复盘清线和支援，和平精英可以复盘报点和换位。只改一个变量，连续三局验证，结论才可靠。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "进入中段后，最容易犯的错误是把已经投入的成本当成继续的理由。gta vi 的关键取舍是“马上拿钱”还是“保留下一次行动的条件”。车辆损伤、警戒范围、天气和时间都会改变成本，看到奖励高并不代表现在适合接。 设一个明确止损点：gta vi 看通缉和车辆耐久，王者荣耀看兵线、技能和复活时间，和平精英看安全区、掩体和队友位置。一旦两项以上变差，就先收缩路线，保住下一次行动的条件。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "先做一次低风险试探，把地图、声音、队友状态和资源数量记录下来；如果反馈不符合预期，立即回到安全位置，再重新选择路线。这样做看似慢，实际能减少反复重开、无效跑图和被迫接战。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "资源不能只按数量看，要看它能否转成下一步行动。车辆要配合撤退方向，装备要配合即将出现的敌人，兵线要配合暴君或主宰刷新，药品和烟雾要配合进圈距离。每次拿到收益后，留出一部分做备用，不要把全部现金、技能、弹药或时间一次性压上。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "vice city、leonida、jason、lucia、focus、车库、车辆耐久、摄像头、通缉等级、海岸线和夜间能见度 都是会改变判断的变量。第一步看当前状态，第二步做一个不会把自己锁死的动作，第三步才把技能、金钱、车辆、药品或队友位置投入高收益目标。先看地图标记和当前角色状态，再决定车辆、武器、现金和撤退路线；不要把主线触发、自由探索和追捕处理混成一个动作。 如果第一轮就遇到异常，先记录异常来自哪里：是路线暴露、兵线没处理、声音判断错，还是资源比例不够。",
+      "count": 11,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+        "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+        "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+        "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+        "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    },
+    {
+      "text": "最后可以把流程压缩成五步：先确认信息，再做低风险动作；看到反馈后调整路线；达到目标就撤出；回到安全状态再整理资源。复盘时只记录一个问题：哪一步让风险突然上升。下一局优先修正这一处，进步会比盲目追求更高难度更稳定。",
+      "count": 10,
+      "titles": [
+        "《崩坏：星穹铁道》队伍伤害上不去，先别急着换角色：从速度轴、行动条到终结技顺序检查一遍",
+        "《超自然行动组》三人队最怕的不是怪多，而是没人负责撤离：把照明、搜刮、救援和背包分工一次讲明白",
+        "《蛋仔派对》竞速图总卡在最后一段？把跳跃、滚动和近道选择拆开，找到真正影响通关速度的细节",
+        "《金铲铲之战》不是看到高费卡就能转阵：从前期连胜、装备分配到八级搜牌判断阵容方向",
+        "《梦幻西游》日常任务怎么排才不浪费体力：从队伍配置、任务顺序到资源回收做一次完整规划",
+        "《逃离鸭科夫》第一轮搜刮就把背包塞满，往往意味着后面更难打：从物品价值、撤离点到风险控制重新规划路线",
+        "《无畏契约：源能行动》进攻方总是最后才下包？从第一波信息交换开始，重做一局回合的空间推进",
+        "《心动小镇》家具和材料总是不够用？从每日采集、订单优先级到家园布置，整理一条不绕路的资源循环",
+        "《异环》城市探索不只是找宝箱：从支线触发、可交互地点到角色能力配合，整理新区域的推进顺序",
+        "《原神》探索地图时最容易浪费体力的几个动作：从爬墙、滑翔到元素机关，路线顺序比跑得快更重要"
+      ]
+    },
+    {
+      "text": "这篇攻略对应的具体场景是“gta vi 任务中途想换计划怎么办？把观察、潜入、正面交火和撤离分成四段”。先看地图标记和当前角色状态，再决定车辆、武器、现金和撤退路线；不要把主线触发、自由探索和追捕处理混成一个动作。 开局不要急着追求最高收益，先确认这一局真正要解决的是推进、发育、转移、接团还是撤退。把目标写成一句话，再给它设一个结束条件，例如到达某个安全点、完成一次资源交换或等到关键技能转好。先做一次低风险试探，把地图、声音、队友状态和资源数量记录下来；如果反馈不符合预期，立即回到安全位置，再重新选择路线。这样做看似慢，实际能减少反复重开、无效跑图和被迫接战。",
+      "count": 4,
+      "titles": [
+        "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+        "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+        "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+        "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法"
+      ]
+    }
+  ],
+  "duplicateParagraphItems": [
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+      "count": 2
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法",
+      "count": 2
+    },
+    {
+      "title": "部署顺序不是照着练度排，先把费用、阻挡和技能轴接起来：明日方舟（Arknights）",
+      "count": 1
+    }
+  ],
+  "duplicateMainImages": [
+    {
+      "url": "https://anliangsa79-sleepybear.github.io/wenshi-rss/%E6%B8%B8%E6%88%8F%E6%94%BB%E7%95%A5/assets/ceefe94f17.jpg",
+      "count": 4,
+      "owners": [
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》被通缉后不要只想着冲出红圈：换车、遮蔽和等待哪个动作应该先做",
+          "guid": "游戏攻略:4dad34dfd1",
+          "source": "游戏攻略/2026-12-01-GTA6-通缉处理顺序.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+          "guid": "游戏攻略:193bee2c78",
+          "source": "游戏攻略/2026-12-01-GTA6-追捕切断路线.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》通缉等级上来后怎么复盘？先改路线、车辆还是交火距离",
+          "guid": "游戏攻略:c564044d0c",
+          "source": "游戏攻略/2026-12-01-GTA6-通缉变量复盘.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+          "guid": "游戏攻略:aaa6b42023",
+          "source": "游戏攻略/2026-12-01-GTA6-夜间行动判断.md"
+        }
+      ]
+    },
+    {
+      "url": "https://anliangsa79-sleepybear.github.io/wenshi-rss/%E6%B8%B8%E6%88%8F%E6%94%BB%E7%95%A5/assets/f9e145aa0b.jpg",
+      "count": 2,
+      "owners": [
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》城市探索总被随机事件打断？先分清值得处理的机会和会拖慢主线的麻烦",
+          "guid": "游戏攻略:5f6a44da52",
+          "source": "游戏攻略/2026-12-01-GTA6-随机事件筛选.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》开局哪些东西值得立刻升级，哪些可以等到第二阶段再买",
+          "guid": "游戏攻略:6edc1ff1ec",
+          "source": "游戏攻略/2026-12-01-GTA6-开局升级优先级.md"
+        }
+      ]
+    },
+    {
+      "url": "https://anliangsa79-sleepybear.github.io/wenshi-rss/%E6%B8%B8%E6%88%8F%E6%94%BB%E7%95%A5/assets/d8443173a1.jpg",
+      "count": 3,
+      "owners": [
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+          "guid": "游戏攻略:fffbba4601",
+          "source": "游戏攻略/2026-12-01-GTA6-三段区域探索.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+          "guid": "游戏攻略:14800d5dd7",
+          "source": "游戏攻略/2026-12-01-GTA6-海岸线探索路线.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》想把地图玩透，别一上来清完所有标记：主线、支线和环境探索应该这样穿插",
+          "guid": "游戏攻略:3aaa380643",
+          "source": "游戏攻略/2026-12-01-GTA6-地图完成度路线.md"
+        }
+      ]
+    },
+    {
+      "url": "https://anliangsa79-sleepybear.github.io/wenshi-rss/%E6%B8%B8%E6%88%8F%E6%94%BB%E7%95%A5/assets/4b71febee6.jpg",
+      "count": 4,
+      "owners": [
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+          "guid": "游戏攻略:7142c37474",
+          "source": "游戏攻略/2026-12-01-GTA6-潜入任务入口警戒与撤离.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+          "guid": "游戏攻略:0b05276de1",
+          "source": "游戏攻略/2026-12-01-GTA6-枪战掩体换位.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+          "guid": "游戏攻略:8baec4f02d",
+          "source": "游戏攻略/2026-12-01-GTA6-任务失败复盘.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法",
+          "guid": "游戏攻略:840bf1529b",
+          "source": "游戏攻略/2026-12-01-GTA6-正面交火与潜入比较.md"
+        }
+      ]
+    },
+    {
+      "url": "https://anliangsa79-sleepybear.github.io/wenshi-rss/%E6%B8%B8%E6%88%8F%E6%94%BB%E7%95%A5/assets/f6394069e3.jpg",
+      "count": 2,
+      "owners": [
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+          "guid": "游戏攻略:da0f6fbc2b",
+          "source": "游戏攻略/2026-12-01-GTA6-任务奖励消费顺序.md"
+        },
+        {
+          "title": "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+          "guid": "游戏攻略:68bc115a0f",
+          "source": "游戏攻略/2026-12-01-GTA6-武器配装取舍.md"
+        }
+      ]
+    }
+  ],
+  "noImageItems": [],
+  "items": [
+    {
+      "title": "《崩坏：星穹铁道》队伍伤害上不去，先别急着换角色：从速度轴、行动条到终结技顺序检查一遍",
+      "guid": "游戏攻略:2df2de5822",
+      "source": "游戏攻略/2026-12-01-崩坏星穹铁道-速度轴与终结技顺序.md",
+      "bodyChars": 2680,
+      "paragraphCount": 18,
+      "headingCount": 11,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《超自然行动组》三人队最怕的不是怪多，而是没人负责撤离：把照明、搜刮、救援和背包分工一次讲明白",
+      "guid": "游戏攻略:e2cf94a791",
+      "source": "游戏攻略/2026-12-01-超自然行动组-三人队撤离分工.md",
+      "bodyChars": 2407,
+      "paragraphCount": 18,
+      "headingCount": 12,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《蛋仔派对》竞速图总卡在最后一段？把跳跃、滚动和近道选择拆开，找到真正影响通关速度的细节",
+      "guid": "游戏攻略:ac4d77aa02",
+      "source": "游戏攻略/2026-12-01-蛋仔派对-竞速图操作节奏.md",
+      "bodyChars": 2498,
+      "paragraphCount": 18,
+      "headingCount": 12,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《和平精英》落地不穷、决赛不慌：从跳点选择到载具转移，一套适合单排的进圈路线",
+      "guid": "游戏攻略:85e4e9fbaf",
+      "source": "游戏攻略/2026-12-01-和平精英-单排进圈路线.md",
+      "bodyChars": 2701,
+      "paragraphCount": 23,
+      "headingCount": 6,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《金铲铲之战》不是看到高费卡就能转阵：从前期连胜、装备分配到八级搜牌判断阵容方向",
+      "guid": "游戏攻略:56e17169eb",
+      "source": "游戏攻略/2026-12-01-金铲铲之战-高费转阵判断.md",
+      "bodyChars": 2500,
+      "paragraphCount": 18,
+      "headingCount": 12,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《梦幻西游》日常任务怎么排才不浪费体力：从队伍配置、任务顺序到资源回收做一次完整规划",
+      "guid": "游戏攻略:17e9ba9886",
+      "source": "游戏攻略/2026-12-01-梦幻西游-日常任务资源循环.md",
+      "bodyChars": 2707,
+      "paragraphCount": 21,
+      "headingCount": 13,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《三角洲行动》撤离失败不一定是枪法问题：从搜刮路线、背包取舍到交火后的撤退判断",
+      "guid": "游戏攻略:93a4df958d",
+      "source": "游戏攻略/2026-12-01-三角洲行动-搜刮撤离判断.md",
+      "bodyChars": 2728,
+      "paragraphCount": 25,
+      "headingCount": 5,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《逃离鸭科夫》第一轮搜刮就把背包塞满，往往意味着后面更难打：从物品价值、撤离点到风险控制重新规划路线",
+      "guid": "游戏攻略:02bbbb0adc",
+      "source": "游戏攻略/2026-12-01-逃离鸭科夫-搜刮风险路线.md",
+      "bodyChars": 2602,
+      "paragraphCount": 20,
+      "headingCount": 12,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《王者荣耀》排位总在中期断节奏？从第一条线权到主宰团战，重新安排你的五分钟决策顺序",
+      "guid": "游戏攻略:95af928a61",
+      "source": "游戏攻略/2026-12-01-王者荣耀-中期线权到主宰团战.md",
+      "bodyChars": 2549,
+      "paragraphCount": 21,
+      "headingCount": 6,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《无畏契约：源能行动》进攻方总是最后才下包？从第一波信息交换开始，重做一局回合的空间推进",
+      "guid": "游戏攻略:57f06a03e5",
+      "source": "游戏攻略/2026-12-01-无畏契约源能行动-进攻方空间推进.md",
+      "bodyChars": 2465,
+      "paragraphCount": 16,
+      "headingCount": 11,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《心动小镇》家具和材料总是不够用？从每日采集、订单优先级到家园布置，整理一条不绕路的资源循环",
+      "guid": "游戏攻略:641adf92a9",
+      "source": "游戏攻略/2026-12-01-心动小镇-家具材料资源循环.md",
+      "bodyChars": 2509,
+      "paragraphCount": 19,
+      "headingCount": 11,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《异环》城市探索不只是找宝箱：从支线触发、可交互地点到角色能力配合，整理新区域的推进顺序",
+      "guid": "游戏攻略:7c9d288a35",
+      "source": "游戏攻略/2026-12-01-异环-城市探索推进顺序.md",
+      "bodyChars": 2705,
+      "paragraphCount": 20,
+      "headingCount": 12,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《原神》探索地图时最容易浪费体力的几个动作：从爬墙、滑翔到元素机关，路线顺序比跑得快更重要",
+      "guid": "游戏攻略:74335201f7",
+      "source": "游戏攻略/2026-12-01-原神-探索体力路线.md",
+      "bodyChars": 2495,
+      "paragraphCount": 16,
+      "headingCount": 11,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》被通缉后不要只想着冲出红圈：换车、遮蔽和等待哪个动作应该先做",
+      "guid": "游戏攻略:4dad34dfd1",
+      "source": "游戏攻略/2026-12-01-GTA6-通缉处理顺序.md",
+      "bodyChars": 2191,
+      "paragraphCount": 27,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》车辆改装别只看外观：速度、耐久和隐蔽性分别适合什么任务",
+      "guid": "游戏攻略:0f31bb5ea1",
+      "source": "游戏攻略/2026-12-01-GTA6-车辆改装取舍.md",
+      "bodyChars": 1605,
+      "paragraphCount": 1,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》城市探索总被随机事件打断？先分清值得处理的机会和会拖慢主线的麻烦",
+      "guid": "游戏攻略:5f6a44da52",
+      "source": "游戏攻略/2026-12-01-GTA6-随机事件筛选.md",
+      "bodyChars": 1953,
+      "paragraphCount": 10,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》从城里开到湿地总要绕远？把第一轮自由探索拆成城市、郊区和海岸三段",
+      "guid": "游戏攻略:fffbba4601",
+      "source": "游戏攻略/2026-12-01-GTA6-三段区域探索.md",
+      "bodyChars": 1604,
+      "paragraphCount": 1,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》海边任务别只看地图直线：码头、桥下和湿地之间怎么少绕路",
+      "guid": "游戏攻略:14800d5dd7",
+      "source": "游戏攻略/2026-12-01-GTA6-海岸线探索路线.md",
+      "bodyChars": 1604,
+      "paragraphCount": 1,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》开车总被警察锁死？换车只是最后一步，先学会切断追踪链",
+      "guid": "游戏攻略:193bee2c78",
+      "source": "游戏攻略/2026-12-01-GTA6-追捕切断路线.md",
+      "bodyChars": 1607,
+      "paragraphCount": 1,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》开局哪些东西值得立刻升级，哪些可以等到第二阶段再买",
+      "guid": "游戏攻略:6edc1ff1ec",
+      "source": "游戏攻略/2026-12-01-GTA6-开局升级优先级.md",
+      "bodyChars": 1953,
+      "paragraphCount": 10,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》两个人一起行动时，谁负责开车、谁负责观察？角色分工会直接改变任务难度",
+      "guid": "游戏攻略:4d0f7d234a",
+      "source": "游戏攻略/2026-12-01-GTA6-双主角协同行动.md",
+      "bodyChars": 1807,
+      "paragraphCount": 21,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》潜入任务总被发现？先把入口、视线和撤离出口分成三步处理",
+      "guid": "游戏攻略:7142c37474",
+      "source": "游戏攻略/2026-12-01-GTA6-潜入任务入口警戒与撤离.md",
+      "bodyChars": 1606,
+      "paragraphCount": 0,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》枪战一开就失控？先找能连续换位的掩体，再决定要不要反击",
+      "guid": "游戏攻略:0b05276de1",
+      "source": "游戏攻略/2026-12-01-GTA6-枪战掩体换位.md",
+      "bodyChars": 1606,
+      "paragraphCount": 0,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》抢劫准备阶段最容易漏掉的不是武器，而是撤离条件和备用车辆",
+      "guid": "游戏攻略:ecd811b9c2",
+      "source": "游戏攻略/2026-12-01-GTA6-抢劫准备撤离条件.md",
+      "bodyChars": 2179,
+      "paragraphCount": 25,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》任务奖励到账后别急着消费：车辆、武器和安全屋应该先补哪一项",
+      "guid": "游戏攻略:da0f6fbc2b",
+      "source": "游戏攻略/2026-12-01-GTA6-任务奖励消费顺序.md",
+      "bodyChars": 1607,
+      "paragraphCount": 1,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》任务失败后别急着重来：先判断是路线错、车错，还是队友配合出了问题",
+      "guid": "游戏攻略:8baec4f02d",
+      "source": "游戏攻略/2026-12-01-GTA6-任务失败复盘.md",
+      "bodyChars": 1606,
+      "paragraphCount": 0,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》通缉等级上来后怎么复盘？先改路线、车辆还是交火距离",
+      "guid": "游戏攻略:c564044d0c",
+      "source": "游戏攻略/2026-12-01-GTA6-通缉变量复盘.md",
+      "bodyChars": 2191,
+      "paragraphCount": 27,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》同一条街反复迷路？用地标、车库和任务入口建立自己的回访路线",
+      "guid": "游戏攻略:d1301c4b69",
+      "source": "游戏攻略/2026-12-01-GTA6-城市认路回访.md",
+      "bodyChars": 1893,
+      "paragraphCount": 19,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》武器栏总是带错东西？按任务距离、交火空间和撤退方式重新配装",
+      "guid": "游戏攻略:68bc115a0f",
+      "source": "游戏攻略/2026-12-01-GTA6-武器配装取舍.md",
+      "bodyChars": 1607,
+      "paragraphCount": 1,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》想把地图玩透，别一上来清完所有标记：主线、支线和环境探索应该这样穿插",
+      "guid": "游戏攻略:3aaa380643",
+      "source": "游戏攻略/2026-12-01-GTA6-地图完成度路线.md",
+      "bodyChars": 1792,
+      "paragraphCount": 19,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》夜间行动不是把亮度调高就够了：道路、警戒和逃跑方向要重新安排",
+      "guid": "游戏攻略:aaa6b42023",
+      "source": "游戏攻略/2026-12-01-GTA6-夜间行动判断.md",
+      "bodyChars": 1607,
+      "paragraphCount": 1,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》正面交火还是绕后潜入？判断任务目标，而不是凭心情选打法",
+      "guid": "游戏攻略:840bf1529b",
+      "source": "游戏攻略/2026-12-01-GTA6-正面交火与潜入比较.md",
+      "bodyChars": 1606,
+      "paragraphCount": 0,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 2,
+      "hasMainImage": true
+    },
+    {
+      "title": "《GTA6（Grand Theft Auto VI）》自由探索时钱总是不够用？先建立稳定现金流，再考虑高风险高回报任务",
+      "guid": "游戏攻略:b1d2a4699b",
+      "source": "游戏攻略/2026-12-01-GTA6-稳定现金流.md",
+      "bodyChars": 1786,
+      "paragraphCount": 10,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "部署顺序不是照着练度排，先把费用、阻挡和技能轴接起来：明日方舟（Arknights）",
+      "guid": "游戏攻略:e4f801f409",
+      "source": "游戏攻略/2026-12-01-明日方舟-部署费用与技能轴.md",
+      "bodyChars": 2802,
+      "paragraphCount": 27,
+      "headingCount": 7,
+      "imageCount": 3,
+      "duplicateParagraphs": 1,
+      "hasMainImage": true
+    },
+    {
+      "title": "无限暖暖（Infinity Nikki）换装评分卡住时，别只盯着稀有度：从主题标签、部件搭配到关卡要求找出真正缺的那一项",
+      "guid": "游戏攻略:26754cb4c3",
+      "source": "游戏攻略/2026-12-01-无限暖暖-换装评分从标签到关卡要求.md",
+      "bodyChars": 2885,
+      "paragraphCount": 19,
+      "headingCount": 9,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    }
+  ]
+}

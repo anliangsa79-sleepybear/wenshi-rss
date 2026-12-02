@@ -1,0 +1,520 @@
+{
+  "generatedAt": "2026-12-02T03:26:13.176Z",
+  "vertical": "怪奇物语",
+  "itemCount": 41,
+  "errorCount": 0,
+  "warningCount": 1,
+  "p1ErrorCount": 0,
+  "p1WarningCount": 1,
+  "p2ErrorCount": 0,
+  "p2WarningCount": 0,
+  "deduplicatedTitleCount": 1,
+  "errors": [],
+  "warnings": [
+    "10 篇文章没有主图，未猜配其他文章图片"
+  ],
+  "p2Errors": [],
+  "p2Warnings": [],
+  "autoFixes": [
+    "已清理 7 篇文章内的重复段落",
+    "已按较新版本保留规则去重 1 条同标题旧版本"
+  ],
+  "sharedParagraphs": [],
+  "droppedSharedParagraphs": [],
+  "duplicateParagraphItems": [
+    {
+      "title": "伯利兹大蓝洞，为什么像海面上的黑眼睛？",
+      "count": 1
+    },
+    {
+      "title": "俄罗斯奥伊米亚康，为什么能在零下六十七度继续生活？",
+      "count": 1
+    },
+    {
+      "title": "哈萨克斯坦凯恩迪湖，为什么像一片被淹没的森林？",
+      "count": 1
+    },
+    {
+      "title": "坦桑尼亚纳特龙湖，为什么会把动物变成“石头”？",
+      "count": 1
+    },
+    {
+      "title": "为什么世界各地总有一座不像巴黎的埃菲尔铁塔？",
+      "count": 1
+    },
+    {
+      "title": "希腊沉船里捞出的齿轮，为什么像一台古代电脑？",
+      "count": 1
+    },
+    {
+      "title": "希腊梅利萨尼湖为什么会在地下发出蓝光？",
+      "count": 3
+    }
+  ],
+  "duplicateMainImages": [],
+  "noImageItems": [
+    "冰岛蓝湖，为什么像一池牛奶蓝的热水？",
+    "波音737 MAX为什么会在起飞后自己压低机头？",
+    "伯利兹大蓝洞，为什么像海面上的黑眼睛？",
+    "俄罗斯奥伊米亚康，为什么能在零下六十七度继续生活？",
+    "复活节岛的石像，为什么大多都在看着陆地？",
+    "哈萨克斯坦凯恩迪湖，为什么像一片被淹没的森林？",
+    "麦当劳咖啡官司，为什么会变成全球最常见的误解？",
+    "死海为什么让人几乎沉不下去？",
+    "坦桑尼亚纳特龙湖，为什么会把动物变成“石头”？",
+    "为什么世界各地总有一座不像巴黎的埃菲尔铁塔？"
+  ],
+  "items": [
+    {
+      "title": "冰岛蓝湖，为什么像一池牛奶蓝的热水？",
+      "guid": "怪奇物语:bfafa705a7",
+      "source": "怪奇物语/2026-12-02生产/猎奇_冰岛蓝湖/冰岛蓝湖为什么像一池牛奶蓝的热水.md",
+      "bodyChars": 1681,
+      "paragraphCount": 17,
+      "headingCount": 8,
+      "imageCount": 0,
+      "duplicateParagraphs": 0,
+      "hasMainImage": false
+    },
+    {
+      "title": "波音737 MAX为什么会在起飞后自己压低机头？",
+      "guid": "怪奇物语:313e153f32",
+      "source": "怪奇物语/2026-12-02生产/争议_波音737MAX/波音737MAX为什么会在起飞后自己压低机头.md",
+      "bodyChars": 2129,
+      "paragraphCount": 18,
+      "headingCount": 8,
+      "imageCount": 0,
+      "duplicateParagraphs": 0,
+      "hasMainImage": false
+    },
+    {
+      "title": "伯利兹大蓝洞，为什么像海面上的黑眼睛？",
+      "guid": "怪奇物语:61036f2668",
+      "source": "怪奇物语/2026-12-02生产/猎奇_伯利兹大蓝洞/伯利兹大蓝洞为什么像海面上的黑眼睛.md",
+      "bodyChars": 2769,
+      "paragraphCount": 25,
+      "headingCount": 4,
+      "imageCount": 0,
+      "duplicateParagraphs": 1,
+      "hasMainImage": false
+    },
+    {
+      "title": "俄罗斯奥伊米亚康，为什么能在零下六十七度继续生活？",
+      "guid": "怪奇物语:6dc159aefa",
+      "source": "怪奇物语/2026-12-02生产/猎奇_俄罗斯奥伊米亚康/奥伊米亚康为什么能在零下六十七度继续生活.md",
+      "bodyChars": 1574,
+      "paragraphCount": 14,
+      "headingCount": 6,
+      "imageCount": 0,
+      "duplicateParagraphs": 1,
+      "hasMainImage": false
+    },
+    {
+      "title": "复活节岛的石像，为什么大多都在看着陆地？",
+      "guid": "怪奇物语:adc87ecb35",
+      "source": "怪奇物语/2026-12-02生产/猎奇_复活节岛/复活节岛的石像为什么都在看着陆地.md",
+      "bodyChars": 1789,
+      "paragraphCount": 17,
+      "headingCount": 8,
+      "imageCount": 0,
+      "duplicateParagraphs": 0,
+      "hasMainImage": false
+    },
+    {
+      "title": "哈萨克斯坦凯恩迪湖，为什么像一片被淹没的森林？",
+      "guid": "怪奇物语:6c5f553280",
+      "source": "怪奇物语/2026-12-02生产/猎奇_哈萨克斯坦凯恩迪湖/凯恩迪湖为什么像一片被淹没的森林.md",
+      "bodyChars": 1456,
+      "paragraphCount": 14,
+      "headingCount": 6,
+      "imageCount": 0,
+      "duplicateParagraphs": 1,
+      "hasMainImage": false
+    },
+    {
+      "title": "麦当劳咖啡官司，为什么会变成全球最常见的误解？",
+      "guid": "怪奇物语:5c2869ff96",
+      "source": "怪奇物语/2026-12-02生产/猎奇_麦当劳诉讼/麦当劳咖啡官司为什么会变成全球最常见的误解.md",
+      "bodyChars": 2051,
+      "paragraphCount": 18,
+      "headingCount": 8,
+      "imageCount": 0,
+      "duplicateParagraphs": 0,
+      "hasMainImage": false
+    },
+    {
+      "title": "死海为什么让人几乎沉不下去？",
+      "guid": "怪奇物语:890c493f5d",
+      "source": "怪奇物语/2026-12-02生产/猎奇_死海/死海为什么让人漂在水面上.md",
+      "bodyChars": 1656,
+      "paragraphCount": 17,
+      "headingCount": 7,
+      "imageCount": 0,
+      "duplicateParagraphs": 0,
+      "hasMainImage": false
+    },
+    {
+      "title": "坦桑尼亚纳特龙湖，为什么会把动物变成“石头”？",
+      "guid": "怪奇物语:064ce1f564",
+      "source": "怪奇物语/2026-12-02生产/猎奇_坦桑尼亚纳特龙湖/纳特龙湖为什么会把动物变成石头.md",
+      "bodyChars": 2127,
+      "paragraphCount": 19,
+      "headingCount": 7,
+      "imageCount": 0,
+      "duplicateParagraphs": 1,
+      "hasMainImage": false
+    },
+    {
+      "title": "为什么世界各地总有一座不像巴黎的埃菲尔铁塔？",
+      "guid": "怪奇物语:04d661048a",
+      "source": "怪奇物语/2026-12-02生产/猎奇_埃菲尔铁塔复制品/为什么世界各地总有一座不像巴黎的埃菲尔铁塔.md",
+      "bodyChars": 1420,
+      "paragraphCount": 13,
+      "headingCount": 6,
+      "imageCount": 0,
+      "duplicateParagraphs": 1,
+      "hasMainImage": false
+    },
+    {
+      "title": "奥陌陌掠过太阳系时，为什么没人能追上它？",
+      "guid": "怪奇物语:ab304e8733",
+      "source": "怪奇物语/2026-12-01生产/猎奇_奥陌陌/奥陌陌为什么掠过太阳系后再也追不上.md",
+      "bodyChars": 2190,
+      "paragraphCount": 27,
+      "headingCount": 0,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "戴森球为什么至今没有被找到？",
+      "guid": "怪奇物语:849d2542c9",
+      "source": "怪奇物语/2026-12-01生产/深度_戴森结构/戴森球为什么至今没有被找到.md",
+      "bodyChars": 2927,
+      "paragraphCount": 25,
+      "headingCount": 0,
+      "imageCount": 2,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "俄亥俄天文台收到的“Wow!”信号，为什么只出现了72秒？",
+      "guid": "怪奇物语:6547c9fdb8",
+      "source": "怪奇物语/2026-12-01生产/深度_俄亥俄Wow信号/Wow信号为什么只出现了72秒.md",
+      "bodyChars": 3006,
+      "paragraphCount": 26,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "希腊沉船里捞出的齿轮，为什么像一台古代电脑？",
+      "guid": "怪奇物语:b9350204df",
+      "source": "怪奇物语/2026-12-01生产/猎奇_安提基特拉装置/安提基特拉装置为何像一台沉船里的古代电脑.md",
+      "bodyChars": 2162,
+      "paragraphCount": 26,
+      "headingCount": 0,
+      "imageCount": 3,
+      "duplicateParagraphs": 1,
+      "hasMainImage": true
+    },
+    {
+      "title": "耶鲁图书馆里的伏尼契手稿，为什么六百年没人读懂？",
+      "guid": "怪奇物语:ad2a06d863",
+      "source": "怪奇物语/2026-12-01生产/猎奇_伏尼契手稿/伏尼契手稿为什么六百年没人读懂.md",
+      "bodyChars": 2278,
+      "paragraphCount": 22,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "澳大利亚希利尔湖为什么会变成泡泡糖粉色？",
+      "guid": "怪奇物语:1f64bacc66",
+      "source": "怪奇物语/2026-11-30生产/猎奇06_澳大利亚希利尔湖/澳大利亚希利尔湖为什么会变成泡泡糖粉色.md",
+      "bodyChars": 1951,
+      "paragraphCount": 16,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "澳大利亚亚瑟港越狱传说：囚犯怎样从“逃不出去”的海峡消失？",
+      "guid": "怪奇物语:441ba885f4",
+      "source": "怪奇物语/2026-11-30生产/深度04_澳大利亚亚瑟港越狱传说/澳大利亚亚瑟港越狱传说.md",
+      "bodyChars": 2774,
+      "paragraphCount": 13,
+      "headingCount": 3,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "玻利维亚乌尤尼盐沼下雨后为什么会变成天空的镜子？",
+      "guid": "怪奇物语:699e8a86d7",
+      "source": "怪奇物语/2026-11-30生产/猎奇07_玻利维亚乌尤尼盐沼/玻利维亚乌尤尼盐沼下雨后为什么会变成天空的镜子.md",
+      "bodyChars": 1910,
+      "paragraphCount": 17,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "德国魔鬼桥为何看起来像一轮完整的石头月亮？",
+      "guid": "怪奇物语:c87a78921e",
+      "source": "怪奇物语/2026-11-30生产/猎奇_13_德国魔鬼桥/德国魔鬼桥为何看起来像一轮完整的石头月亮.md",
+      "bodyChars": 2194,
+      "paragraphCount": 16,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "马达加斯加猴面包树为什么像把树干倒过来种进荒原？",
+      "guid": "怪奇物语:eed6fcbce3",
+      "source": "怪奇物语/2026-11-30生产/猎奇_14_马达加斯加猴面包树/马达加斯加猴面包树为什么像把树干倒过来种进荒原.md",
+      "bodyChars": 1977,
+      "paragraphCount": 15,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "美国死亡谷的石头为什么会自己走出长轨迹？",
+      "guid": "怪奇物语:72c228bae5",
+      "source": "怪奇物语/2026-11-30生产/猎奇_12_死亡谷移动石/美国死亡谷的石头为什么会自己走出长轨迹.md",
+      "bodyChars": 2219,
+      "paragraphCount": 15,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "纳米比亚骷髅海岸为何到处都是船骸和雾？",
+      "guid": "怪奇物语:f44c2f99dc",
+      "source": "怪奇物语/2026-11-30生产/猎奇08_纳米比亚骷髅海岸/纳米比亚骷髅海岸为何到处都是船骸和雾.md",
+      "bodyChars": 1942,
+      "paragraphCount": 17,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "土耳其卡帕多奇亚地下城为何能把整座城藏进地下？",
+      "guid": "怪奇物语:33532080ec",
+      "source": "怪奇物语/2026-11-30生产/猎奇_11_卡帕多奇亚地下城/土耳其卡帕多奇亚地下城为何能把整座城藏进地下.md",
+      "bodyChars": 2022,
+      "paragraphCount": 13,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "希腊梅利萨尼湖为什么会在地下发出蓝光？",
+      "guid": "怪奇物语:4559b5b038",
+      "source": "怪奇物语/2026-11-30生产/猎奇_15_梅利萨尼湖/希腊梅利萨尼湖为什么会在地下发出蓝光.md",
+      "bodyChars": 1715,
+      "paragraphCount": 13,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 3,
+      "hasMainImage": true
+    },
+    {
+      "title": "新西兰怀托摩洞穴的星空为什么会捕食昆虫？",
+      "guid": "怪奇物语:99e7032a78",
+      "source": "怪奇物语/2026-11-30生产/猎奇10_新西兰怀托摩洞穴/新西兰怀托摩洞穴的星空为什么会捕食昆虫.md",
+      "bodyChars": 1802,
+      "paragraphCount": 17,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "意大利布拉诺岛的房子为什么不能随便换颜色？",
+      "guid": "怪奇物语:548f86b3b5",
+      "source": "怪奇物语/2026-11-30生产/猎奇09_意大利布拉诺岛/意大利布拉诺岛的房子为什么不能随便换颜色.md",
+      "bodyChars": 1935,
+      "paragraphCount": 17,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "英国战争演习险情：一场登陆排练为何变成真正的海上伏击？",
+      "guid": "怪奇物语:fa479837de",
+      "source": "怪奇物语/2026-11-30生产/深度05_英国战争演习险情/英国战争演习险情.md",
+      "bodyChars": 2815,
+      "paragraphCount": 16,
+      "headingCount": 3,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "爱尔兰纽格兰奇：一座墓室一年只亮几分钟，古人怎么把太阳引进去",
+      "guid": "怪奇物语:e21df7ed9b",
+      "source": "怪奇物语/2026-11-29生产/猎奇_10_爱尔兰纽格兰奇/爱尔兰纽格兰奇：一座墓室一年只亮几分钟，古人怎么把太阳引进去.md",
+      "bodyChars": 2215,
+      "paragraphCount": 18,
+      "headingCount": 5,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冰岛丝浮拉裂缝：潜水员能摸到两块大陆，地面为何会裂成水道",
+      "guid": "怪奇物语:71dc55c6f5",
+      "source": "怪奇物语/2026-11-29生产/猎奇_14_冰岛丝浮拉裂缝/冰岛丝浮拉裂缝潜水员能摸到两块大陆地面为何会裂成水道.md",
+      "bodyChars": 1926,
+      "paragraphCount": 14,
+      "headingCount": 3,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "加拿大弗兰克滑坡：整座山滑进小镇，山顶裂缝为什么早就被看见",
+      "guid": "怪奇物语:256188d55a",
+      "source": "怪奇物语/2026-11-29生产/深度_01_加拿大弗兰克滑坡/加拿大弗兰克滑坡：整座山滑进小镇，山顶裂缝为什么早就被看见.md",
+      "bodyChars": 2611,
+      "paragraphCount": 16,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "捷克马科哈深渊：森林里突然出现无底洞，洞底的河水为什么只能听见",
+      "guid": "怪奇物语:c63d712cbd",
+      "source": "怪奇物语/2026-11-29生产/猎奇_15_捷克马科哈深渊/捷克马科哈深渊森林里突然出现无底洞洞底的河水为什么只能听见.md",
+      "bodyChars": 1982,
+      "paragraphCount": 15,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "克罗地亚扎达尔海风琴：海边没有演奏者，台阶怎么会自己发出音乐",
+      "guid": "怪奇物语:07ccccab52",
+      "source": "怪奇物语/2026-11-29生产/猎奇_09_克罗地亚扎达尔海风琴/克罗地亚扎达尔海风琴：海边没有演奏者，台阶怎么会自己发出音乐.md",
+      "bodyChars": 1997,
+      "paragraphCount": 19,
+      "headingCount": 5,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "罗马尼亚特罗万特：石头下雨后会变大，真的是石头在“生长”吗",
+      "guid": "怪奇物语:ab175eae5c",
+      "source": "怪奇物语/2026-11-29生产/猎奇_08_罗马尼亚特罗万特/罗马尼亚特罗万特：石头下雨后会变大，真的是石头在“生长”吗.md",
+      "bodyChars": 2012,
+      "paragraphCount": 18,
+      "headingCount": 5,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "美国白沙国家公园：沙丘像雪，脚下的“沙子”其实是什么",
+      "guid": "怪奇物语:095f1b275c",
+      "source": "怪奇物语/2026-11-29生产/猎奇_06_美国白沙国家公园/美国白沙国家公园：沙丘像雪，脚下的“沙子”其实是什么.md",
+      "bodyChars": 1975,
+      "paragraphCount": 18,
+      "headingCount": 5,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "美国三州龙卷风：一条风暴穿过三州，气象学家为何还在争论它是不是一条",
+      "guid": "怪奇物语:412e9af455",
+      "source": "怪奇物语/2026-11-29生产/深度_03_美国三州龙卷风/美国三州龙卷风：一条风暴穿过三州，气象学家为何还在争论它是不是一条.md",
+      "bodyChars": 2567,
+      "paragraphCount": 16,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "美国新马德里地震：密西西比河为什么会在地震中倒着流",
+      "guid": "怪奇物语:f8da919dee",
+      "source": "怪奇物语/2026-11-29生产/深度_02_美国新马德里地震/美国新马德里地震：密西西比河为什么会在地震中倒着流.md",
+      "bodyChars": 2650,
+      "paragraphCount": 17,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "美国约翰斯敦洪水：水坝没有立刻垮掉，小镇为何还是在几分钟内被冲走",
+      "guid": "怪奇物语:1cc0c75165",
+      "source": "怪奇物语/2026-11-29生产/深度_04_美国约翰斯敦洪水/美国约翰斯敦洪水：水坝没有立刻垮掉，小镇为何还是在几分钟内被冲走.md",
+      "bodyChars": 2707,
+      "paragraphCount": 17,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "美国月球陨石坑：爱达荷的黑色荒地，为什么看起来像月球表面",
+      "guid": "怪奇物语:0793aeeee3",
+      "source": "怪奇物语/2026-11-29生产/猎奇_12_美国月球陨石坑/美国月球陨石坑爱达荷的黑色荒地为什么看起来像月球表面.md",
+      "bodyChars": 2013,
+      "paragraphCount": 14,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "葡萄牙地狱之口：海水落进黑色洞口，为什么每次浪来都像在喘气",
+      "guid": "怪奇物语:256bec112c",
+      "source": "怪奇物语/2026-11-29生产/猎奇_11_葡萄牙地狱之口/葡萄牙地狱之口海水落进黑色洞口为什么每次浪来都像在喘气.md",
+      "bodyChars": 1909,
+      "paragraphCount": 15,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "日本三陆海啸：海水退到看不见，为什么那反而是最危险的信号",
+      "guid": "怪奇物语:838a4bc9d7",
+      "source": "怪奇物语/2026-11-29生产/深度_05_日本三陆海啸/日本三陆海啸：海水退到看不见，为什么那反而是最危险的信号.md",
+      "bodyChars": 2533,
+      "paragraphCount": 16,
+      "headingCount": 0,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "牙买加发光潟湖：船桨一划水面就亮，发光的到底是什么",
+      "guid": "怪奇物语:9c558328c3",
+      "source": "怪奇物语/2026-11-29生产/猎奇_13_牙买加发光潟湖/牙买加发光潟湖船桨一划水面就亮发光的到底是什么.md",
+      "bodyChars": 1920,
+      "paragraphCount": 15,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    }
+  ]
+}
