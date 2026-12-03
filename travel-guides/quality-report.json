@@ -1,58 +1,194 @@
 {
-  "articleCount": 506,
-  "assetCount": 34,
+  "articleCount": 28,
+  "assetCount": 1,
   "errorCount": 0,
-  "warningCount": 0,
+  "warningCount": 28,
   "p2WarningCount": 0,
   "autoFixes": [],
   "publicBaseUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/travel-guides",
   "urlsContainChinese": false,
-  "titleTagImageWarnings": [],
+  "titleTagImageWarnings": [
+    {
+      "slug": "travel-2026-12-03-01",
+      "title": "上海外滩走到豫园：从黄浦江风光逛进老城街巷",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-02",
+      "title": "云南大理慢游两日：大理古城、喜洲和洱海风光串成一程",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-03",
+      "title": "印度尼西亚（Indonesia）加里曼丹（Kalimantan）坐船进雨林：三天等红毛猩猩，住船上看河流",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-04",
+      "title": "印度斋浦尔3天怎么玩？粉色老城、宫殿和天文台这样安排",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-05",
+      "title": "吉林市冬日三日：松花湖、北山公园和雾凇江景串起冰雪假期",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-06",
+      "title": "埃及（Egypt）卢克索（Luxor）周边看神庙：彩色天花板、巨大石柱和浮雕故事",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-07",
+      "title": "山东济南泉水一日：趵突泉、大明湖与千佛山走出湖泉山城",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-08",
+      "title": "山西太原访古：晋祠、双塔寺和山西博物院，半日读懂古城",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-09",
+      "title": "德国（Germany）巴伐利亚（Bavaria）七日：古城逛到国王湖（Königssee），沿途插入一段浪漫之路（Romantische Straße）",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-10",
+      "title": "德国（Germany）德累斯顿（Dresden）2日游：宫殿、教堂、河边散步，一天怎么排才顺",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-11",
+      "title": "意大利佛罗伦萨2天怎么玩？大教堂、乌菲兹和老桥这样安排",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-12",
+      "title": "意大利（Italy）那不勒斯（Naples）四日，庞贝（Pompeii）之外，老城和海边也各有一整天",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-13",
+      "title": "新疆天山天池：从乌鲁木齐出发，一日走进雪峰与高山湖泊",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-14",
+      "title": "日本（Japan）东北（Tōhoku）慢旅行：仙台（Sendai）早市、史前遗址和三陆海岸怎么连",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-15",
+      "title": "日本（Japan）金泽（Kanazawa）2天慢游：兼六园（Kenroku-en）、武士街和老茶屋，一路逛到傍晚",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-16",
+      "title": "江苏苏州古典园林一日：拙政园（Humble Administrator’s Garden）、留园（Lingering Garden）和网师园（Master of the Nets Garden）各有一景",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-17",
+      "title": "江西景德镇到婺源两日：从陶瓷街巷走进徽派古村",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-18",
+      "title": "法国（France）南部四日：卡尔卡松（Carcassonne）城墙、米迪运河（Canal du Midi）和图卢兹（Toulouse）红砖老街",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-19",
+      "title": "法国（France）普罗旺斯（Provence）五天：从吕贝隆（Luberon）山村走到阿尔勒（Arles），再去韦尔东峡谷（Gorges du Verdon）",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-20",
+      "title": "爱沙尼亚（Estonia）塔林（Tallinn）与立陶宛（Lithuania）维尔纽斯（Vilnius）五日：老街、城墙和咖啡馆",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-21",
+      "title": "浙江杭州西湖慢行：白堤、孤山、苏堤和灵隐，把湖山景致分段看",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-22",
+      "title": "约旦（Jordan）七日三幕：佩特拉（Petra）岩城、死海（Dead Sea）低地、瓦迪拉姆（Wadi Rum）红色荒漠",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-23",
+      "title": "老挝（Laos）石缸平原（Plain of Jars）怎么玩？先看博物馆，再去三处石缸遗址",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-24",
+      "title": "葡萄牙（Portugal）里斯本（Lisbon）坡这么多怎么逛？电车（Tram）、老街和观景台的3天轻松路线",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-25",
+      "title": "陕西西安一日古都线：陕西历史博物馆、大雁塔与古城墙",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-26",
+      "title": "韩国（South Korea）束草（Sokcho）3天：上午走雪岳山（Seoraksan），下午逛海鲜市场，晚上看海",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-27",
+      "title": "马来西亚、新加坡、文莱旅行：6座老建筑，看懂海峡城市的旧时光",
+      "tags": [],
+      "fallback": "全世界"
+    },
+    {
+      "slug": "travel-2026-12-03-28",
+      "title": "马来西亚（Malaysia）霹雳州（Perak）两座老城三日：怡保（Ipoh）白咖啡、洞穴寺庙与太平（Taiping）湖边散步",
+      "tags": [],
+      "fallback": "全世界"
+    }
+  ],
   "imageUsage": {
-    "中国境内游": 80,
-    "法国": 18,
-    "德国": 18,
-    "意大利": 17,
-    "西班牙": 17,
-    "斯堪的纳维亚": 12,
-    "瑞士": 11,
-    "英国": 14,
-    "澳大利亚": 13,
-    "巴西": 12,
-    "加拿大": 13,
-    "埃及": 12,
-    "印度": 14,
-    "印度尼西亚": 14,
-    "日本": 14,
-    "韩国": 13,
-    "马来西亚": 19,
-    "墨西哥": 13,
-    "北非": 12,
-    "俄罗斯": 13,
-    "土耳其": 12,
-    "中东": 12,
-    "南美": 9,
-    "文莱": 9,
-    "柬埔寨": 8,
-    "全世界": 21,
-    "非洲": 9,
-    "老挝": 11,
-    "东欧": 10,
-    "新加坡": 10,
-    "泰国": 12,
-    "中亚": 10,
-    "美国": 10,
-    "越南": 14
+    "全世界": 28
   },
-  "sourceDir": "/Users/samuelan/Downloads/自研小工具/狐游全世界/RSS/articles-src",
+  "sourceDir": "/tmp/travel-2026-12-03.0RROSL",
   "imageSourceDir": "/Users/samuelan/Downloads/自研小工具/狐游全世界/配图",
   "imageProcessing": {
     "format": "jpeg",
     "maxSize": 1600,
     "quality": 82
   },
-  "maxAgeDays": 0,
+  "maxAgeDays": 1,
   "skippedOld": 0,
   "skippedNoDate": 0,
-  "generatedAt": "2026-12-02T03:26:21.313Z"
+  "generatedAt": "2026-12-03T01:10:03.661Z"
 }
