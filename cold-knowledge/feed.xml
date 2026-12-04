@@ -9,6 +9,403 @@
     <lastBuildDate>Wed, 02 Dec 2026 03:35:00 GMT</lastBuildDate>
     <generator>垂类 RSS Builder</generator>
     <item>
+      <title>冷知识科普｜假设热水器里放出来的水温度基本恒定后是35摄氏度，关掉水，等一会儿再打开，水温可能会从33摄氏度变成37摄氏度再变成35摄氏度。这是为什么？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-64d1ef0189.md</link>
+      <guid isPermaLink="false">冷知识:64d1ef0189</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/889eade226.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/889eade226.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;洗澡洗到一半关掉水打肥皂，再打开时水会先凉一下、再烫一下，最后才回到原来的温度。热水器设定的明明一直是35℃，出水却走了一遍33→37→35的&amp;amp;quot;弯路&amp;amp;quot;。这种变化不是设备临时改了主意，而像一场三段接力：每一段水都经历过不同的遭遇，轮流派到龙头前。 第一段33℃：管道里那段放凉了的水 关掉龙头后，已经加热到35℃的水并没有跟着消失，它停在热水器到龙头之间的管子里。只要管壁外面的环境比水温低，这段水就会持续散热。有工程测算显示，未保温的铜管在约19℃的室温下，水温可以在25分钟内从约57℃降到40℃出头；研究者估算热水器向环境的散热功率大约&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/889eade226.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;洗澡洗到一半关掉水打肥皂，再打开时水会先凉一下、再烫一下，最后才回到原来的温度。热水器设定的明明一直是35℃，出水却走了一遍33→37→35的&amp;quot;弯路&amp;quot;。这种变化不是设备临时改了主意，而像一场三段接力：每一段水都经历过不同的遭遇，轮流派到龙头前。&lt;/p&gt;
+&lt;h2&gt;第一段33℃：管道里那段放凉了的水&lt;/h2&gt;
+&lt;p&gt;关掉龙头后，已经加热到35℃的水并没有跟着消失，它停在热水器到龙头之间的管子里。只要管壁外面的环境比水温低，这段水就会持续散热。有工程测算显示，未保温的铜管在约19℃的室温下，水温可以在25分钟内从约57℃降到40℃出头；研究者估算热水器向环境的散热功率大约在几十瓦量级。&lt;/p&gt;
+&lt;p&gt;所以重新开水时，最先冲出来的，是这段在管子里&amp;quot;坐了一阵冷板凳&amp;quot;的水。它原本也是35℃，只是路上被管壁和环境借走了一点热量，读数掉到33℃并不奇怪。这一段的长短，取决于管子有多长、有没有保温、关水多久——关得越久，这段凉水越长。&lt;/p&gt;
+&lt;h2&gt;第二段37℃：关水后水箱里并没有静止&lt;/h2&gt;
+&lt;p&gt;很多人以为关水后热水器内部就&amp;quot;定格&amp;quot;了，其实没有。储水式热水器的水箱里，热水密度小在上、冷水密度大在下，本来就有温度分层。放水时冷水从底部补进来，把温跃层往上推；一旦停水，水流停止，箱内的冷热分布会在浮力作用下重新调整。&lt;/p&gt;
+&lt;p&gt;更关键的是，实验确实观察到&amp;quot;关阀之后出水口温度反而回升&amp;quot;的现象。2022年一项对水平电热水器的测量研究发现，阀门关闭后的几分钟里，出口处温度出现了回升，作者认为可能与顶部流体涡旋在停水后把热量带向出口有关，同时明确指出这一机制还需要进一步研究。再叠加加热元件或换热器的余热继续加热局部水体，下一段流出来的水就可能比设定值还高一点，读到37℃。这里要留个余地：具体能不能冲到37℃，因机型、管路和使用时长而异，不是一个固定数值。&lt;/p&gt;
+&lt;h2&gt;第三段35℃：新水进来，系统重新站稳&lt;/h2&gt;
+&lt;p&gt;当管道里的存水被推完，水箱里被冷水重新置换、温控系统重新接管，出水就回到受控的稳定状态。有研究专门比较了两次用水之间的&amp;quot;静置时间&amp;quot;：放得越久，水箱里原有的温度梯度越淡，静置24小时后温跃层几乎消失；但第二次放水一开始，冷水从底部进入、与底部热水混合，温度梯度又重新建立。也就是说，35℃不是&amp;quot;一直没变&amp;quot;，而是系统在流动状态下不断重新达到的平衡。&lt;/p&gt;
+&lt;p&gt;还要提醒两点。一是33→37→35只是个便于理解的示意顺序，真实水温受热水器类型（储水式、即热式）、管路长度、室温、流量和测温位置影响；二是温度计本身有响应时间，读数滞后也可能让曲线看起来&amp;quot;过冲&amp;quot;或&amp;quot;拖尾&amp;quot;。&lt;/p&gt;
+&lt;p&gt;实用上，重新开水后先放几秒再用，能避开前两段；如果温度起伏持续几分钟，或伴随水压忽高忽低，就该检查温控、混水阀和管路保温，而不是自己拆开燃气设备。下次再遇到这串温度变化，你大概能认出来：那是三段水在轮流讲述各自在路上遇到的事。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜可不可以算出伞的最佳撑法？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-944b359a91.md</link>
+      <guid isPermaLink="false">冷知识:944b359a91</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d46115ddc8.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d46115ddc8.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;下雨天出门，伞该往前倾还是往后仰？很多人凭感觉随手一撑。这件事其实可以算：只要把雨滴和人的运动放进同一个参考系，伞该朝哪边倾，就是一个速度矢量题。 先换成&amp;amp;quot;雨相对你&amp;amp;quot;的速度 在地面看来，雨滴一方面向下落，另一方面可能因为有风而水平飘移；而你也在向前走。要判断雨从哪个方向打到身上，得用雨滴速度减去你的速度，得到雨相对于你的速度。 没有风、雨垂直下落时，你站着不动，雨从头顶直落，伞水平撑着就行。你往前走，雨相对你就多了一个向后的水平分量——雨看起来是从前上方斜着打过来的；走得越快，斜得越厉害，伞也就该越往前倾。如果还有侧风，相对速度里又多&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d46115ddc8.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;下雨天出门，伞该往前倾还是往后仰？很多人凭感觉随手一撑。这件事其实可以算：只要把雨滴和人的运动放进同一个参考系，伞该朝哪边倾，就是一个速度矢量题。&lt;/p&gt;
+&lt;h2&gt;先换成&amp;quot;雨相对你&amp;quot;的速度&lt;/h2&gt;
+&lt;p&gt;在地面看来，雨滴一方面向下落，另一方面可能因为有风而水平飘移；而你也在向前走。要判断雨从哪个方向打到身上，得用雨滴速度减去你的速度，得到雨相对于你的速度。&lt;/p&gt;
+&lt;p&gt;没有风、雨垂直下落时，你站着不动，雨从头顶直落，伞水平撑着就行。你往前走，雨相对你就多了一个向后的水平分量——雨看起来是从前上方斜着打过来的；走得越快，斜得越厉害，伞也就该越往前倾。如果还有侧风，相对速度里又多一个横向分量，伞还得兼顾风向。&lt;/p&gt;
+&lt;h2&gt;倾斜角怎么算&lt;/h2&gt;
+&lt;p&gt;把相对速度拆成水平和竖直两个分量。水平分量与竖直分量的比值，决定了雨相对你倾斜的程度：比值越大，雨越接近横着飞来。用这个比值取反正切，就得到雨与竖直方向的夹角；伞面尽量与相对来雨的方向垂直，伞把朝来雨方向倾斜，大致就是这个角度。用余切和反余切来写，数学上等价，说的都是同一件事。&lt;/p&gt;
+&lt;p&gt;这里有个常被忽略的点：&amp;quot;最佳撑法&amp;quot;算的是伞面朝向，不是行走速度。伞面迎向相对气流，挡雨效率才高；伞把对着雨来的方向，肩膀和背包才少淋些。&lt;/p&gt;
+&lt;h2&gt;模型很漂亮，现实很会&amp;quot;加戏&amp;quot;&lt;/h2&gt;
+&lt;p&gt;这套推导有几个前提：雨滴都沿同一方向匀速运动；只保护一个简化的身体截面；不考虑风吹动伞面、伞下气流和人的姿势。真实的雨，雨滴大小不一、阵风忽大忽小、雨强随时变化，伞面尺寸、身高、背包都会改变遮挡效果。所以不存在一个适用于所有天气的固定角度，算出来的是一个随条件变化的参考值。&lt;/p&gt;
+&lt;p&gt;还有个相关的经典追问：雨中要走还是跑？跑得快，在雨里待的时间短，头顶少淋；但迎面撞上的雨滴也更多。哪个更省水，取决于雨的方向、人自身尺寸和速度大小，没有一句&amp;quot;永远跑更快就对&amp;quot;的结论。&lt;/p&gt;
+&lt;h2&gt;走出门时的用法&lt;/h2&gt;
+&lt;p&gt;真到下大雨的时候，不必在门口掏计算器。记住一句话就够：雨看起来从哪边来，伞就往哪边迎；走得急，伞往前压一点；侧风大，伞往风来的那侧偏一点。算得出的角度帮你理解原理，剩下的交给手感——毕竟淋湿的是你，不是公式。&lt;/p&gt;
+&lt;p&gt;举个最简化的数字例子：无风，雨滴竖直下落速度每秒 8 米，你以每秒 6 米向前走。在地面看来雨是直落的，在你看来雨却带着每秒 6 米的水平分量迎面而来。相对雨速与竖直方向的夹角，用反正切算约等于三十多度，伞把就该朝前上方倾这个角度。数字只是演示，真实雨滴速度、风速和人的步速随时在变。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜空调为什么能吹出冷热两种不同的风？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-ab5c654d06.md</link>
+      <guid isPermaLink="false">冷知识:ab5c654d06</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0c4238bd43.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0c4238bd43.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;夏天的空调往外吹凉风，到了冬天，同一台机器又能吹出热风。不少人因此以为机器里藏着两套系统：一套管制冷，一套管加热。其实常见的冷暖空调主要只有一套&amp;amp;quot;搬热&amp;amp;quot;的装置，冷风和热风，是同一套循环换了个方向。 空调不制造冷，它只是搬热 空调里流动的物质叫制冷剂。它在压力低的时候容易汽化，汽化要吸热；在压力高的时候容易液化，液化要放热。压缩机、膨胀阀和室内外两台换热器，就是围绕这个性质搭起来的。 制冷时，压缩机把低压气态制冷剂压成高温高压气体，送到室外机。室外机此时充当冷凝器，制冷剂在这里液化，把热量排到室外。高压液体经过膨胀阀降压变冷，再进入室内&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0c4238bd43.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;夏天的空调往外吹凉风，到了冬天，同一台机器又能吹出热风。不少人因此以为机器里藏着两套系统：一套管制冷，一套管加热。其实常见的冷暖空调主要只有一套&amp;quot;搬热&amp;quot;的装置，冷风和热风，是同一套循环换了个方向。&lt;/p&gt;
+&lt;h2&gt;空调不制造冷，它只是搬热&lt;/h2&gt;
+&lt;p&gt;空调里流动的物质叫制冷剂。它在压力低的时候容易汽化，汽化要吸热；在压力高的时候容易液化，液化要放热。压缩机、膨胀阀和室内外两台换热器，就是围绕这个性质搭起来的。&lt;/p&gt;
+&lt;p&gt;制冷时，压缩机把低压气态制冷剂压成高温高压气体，送到室外机。室外机此时充当冷凝器，制冷剂在这里液化，把热量排到室外。高压液体经过膨胀阀降压变冷，再进入室内机；室内机此时充当蒸发器，制冷剂在里面汽化，把室内的热量吸走。低压气体回到压缩机，循环重新开始。也就是说， 室内机并没有&amp;quot;生产冷气&amp;quot;，它只是把房间里的热搬到了室外。电能主要花在驱动这趟搬运上，这也解释了为什么空调的能效可以远大于百分之百——一份电搬运好几份热，并不是能量凭空多出来了。&lt;/p&gt;
+&lt;h2&gt;四通阀一切换，冷热就对调&lt;/h2&gt;
+&lt;p&gt;制热的关键部件叫四通阀。它像个道岔，改变制冷剂在管路里的流向。切换之后，室外机变成蒸发器，从室外空气里吸热；室内机变成冷凝器，把搬回来的热释放到房间里。室外机的角色从&amp;quot;排热&amp;quot;变成&amp;quot;取热&amp;quot;，室内机的角色从&amp;quot;吸热&amp;quot;变成&amp;quot;放热&amp;quot;，风自然就由凉变热。&lt;/p&gt;
+&lt;p&gt;所以严格说，冷暖空调是同一种热泵循环的两种运行模式，不是两台机器。单冷机型没有这套换向结构，也就没法制热。市面上还有一种&amp;quot;电辅热&amp;quot;，那是额外的电阻丝加热，跟热泵循环是两码事，冬天耗电明显增加，通常就是它在工作。&lt;/p&gt;
+&lt;h2&gt;温差越大，搬热越费劲&lt;/h2&gt;
+&lt;p&gt;这套循环受热力学规律约束：室内外温差越大，把热从冷的一边搬到热的一边就越难，效率越低。夏天把设定温度调高一两摄氏度，冬天调低一两摄氏度，压缩机负担就会轻一些，这比频繁开关更省电。&lt;/p&gt;
+&lt;p&gt;冬天特别冷时，空气源热泵还可能遇到两个麻烦：室外空气太冷，能搬的热量变少；室外换热器结霜后需要停机除霜。这些都会让制热能力打折扣，具体程度看机型和环境，不能只按&amp;quot;反向循环&amp;quot;四个字概括全部运行过程。&lt;/p&gt;
+&lt;h2&gt;再看一眼窗外&lt;/h2&gt;
+&lt;p&gt;下次站在室外机旁边，夏天你会感觉到它在往外吹热风，冬天则相反。一台机器，两种风，靠的不是魔法，而是制冷剂在高压与低压之间反复汽化和液化，再加上一个负责切换方向的四通阀。理解了这一点，调温度时那点电费的变化，也就有了着落。&lt;/p&gt;
+&lt;p&gt;顺带说一句，制冷剂这些年也在换代：早期常见的含氯氟烃因破坏臭氧层被淘汰，后来的氢氟碳化物又因温室效应受到约束，新型低全球变暖潜值的制冷剂正在推广。空调里那套循环没怎么变，换的是循环里跑的工作物质。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜两平面镜夹成一个小于180°的角，夹角中放一物体，为什么在夹角中看到不止两个物体的像？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-77549c2def.md</link>
+      <guid isPermaLink="false">冷知识:77549c2def</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/90d1feecf6.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/90d1feecf6.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;把两面镜子竖起来，让它们夹成一个小于 180° 的角，在中间放一枚硬币。镜子里出现的硬币不止两枚，而是一圈，像被复制了好几份。两面镜子，为什么能变出这么多像？ 因为像还会&amp;amp;quot;再成像&amp;amp;quot; 一面平面镜给物体成一个虚像，像位于镜后、与物体关于镜面对称。两面镜子时，事情多了一层：物体在镜 1 里成像，在镜 2 里也成像；更重要的是，镜 1 形成的那个虚像，对镜 2 来说等效于一个放在镜后的物体，它会在镜 2 里再成一个像；镜 2 里的像同样会在镜 1 中再成像。 这些&amp;amp;quot;像的像&amp;amp;quot;继续往下传，理论上没完没了。但几何上有个巧妙之处：&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/90d1feecf6.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;把两面镜子竖起来，让它们夹成一个小于 180° 的角，在中间放一枚硬币。镜子里出现的硬币不止两枚，而是一圈，像被复制了好几份。两面镜子，为什么能变出这么多像？&lt;/p&gt;
+&lt;h2&gt;因为像还会&amp;quot;再成像&amp;quot;&lt;/h2&gt;
+&lt;p&gt;一面平面镜给物体成一个虚像，像位于镜后、与物体关于镜面对称。两面镜子时，事情多了一层：物体在镜 1 里成像，在镜 2 里也成像；更重要的是，镜 1 形成的那个虚像，对镜 2 来说等效于一个放在镜后的物体，它会在镜 2 里再成一个像；镜 2 里的像同样会在镜 1 中再成像。&lt;/p&gt;
+&lt;p&gt;这些&amp;quot;像的像&amp;quot;继续往下传，理论上没完没了。但几何上有个巧妙之处：许多后续成像的位置会互相重合。比如两镜夹角为 90° 时，物体在两镜中先各成一个像，这两个像分别再在另一面镜里成像，得到的位置重合为第三个像；此后的新像又与已有的像重合。最终你看到三个像，而不是无穷多个。&lt;/p&gt;
+&lt;h2&gt;数像有个简单的规矩&lt;/h2&gt;
+&lt;p&gt;把整个圆周按夹角 θ 分成若干份，令 q = 360°/θ。当 q 是整数时，常见的理想情况下：q 为偶数，像数通常是 q−1；q 为奇数时，若物体恰好放在夹角平分线上，像数也是 q−1，偏离平分线则通常是 q。90° 夹角得到 3 个像，60° 夹角通常是 5 个像，72° 夹角、物体位于平分线上时是 4 个像。若 360° 不能被 θ 整除，像数要取不超过 q 的整数，还要看物体摆在哪里。&lt;/p&gt;
+&lt;p&gt;理解这件事有个直观办法：把扇区沿镜面一次次&amp;quot;展开&amp;quot;，就像把万花筒里的玻璃片不断翻折。每一次展开，就多出一个镜像的位置；展开到首尾相接，像就数完了。&lt;/p&gt;
+&lt;h2&gt;理论归理论，现实会打折&lt;/h2&gt;
+&lt;p&gt;上面的计数建立在理想条件上：镜子无限大、反射率完全相同、夹角和摆放都很精确。实际镜子的边缘会挡住光路，镜子越小、物体离镜边越近，能看到的像就越少；两镜反射率不同时，有的像会暗一些，甚至不容易认出来。所以&amp;quot;夹角里总是三个像&amp;quot;只在特定角度与摆放下成立，不能当成通用结论。&lt;/p&gt;
+&lt;h2&gt;从万花筒到理发店&lt;/h2&gt;
+&lt;p&gt;小时候玩的万花筒，靠的正是两片或三片镜子夹角中的反复成像；理发店里两面相对的大镜子，让人看到一列望不到头的后脑勺。下次看见镜中那一圈硬币，你可以试着慢慢改变夹角：角越小，复制品越多；转到 180°（两镜成一条直线），就只剩一个像了。&lt;/p&gt;
+&lt;p&gt;还有一点值得琢磨：虚像本身并不发出光，为什么说它能&amp;quot;在另一面镜中成像&amp;quot;？从光路看，物体射向镜 1 的光反射之后，传播方向与一个真的放在像 1 位置上的物体发出的光完全一样；这些光再射到镜 2 上时，镜 2 对它们的处理也完全一样。所谓&amp;quot;像 1 在镜 2 中成像&amp;quot;，只是描述这串反射光去向的简便说法。把这层想通了，万花筒里那套反复翻转的几何，也就不再神秘。&lt;/p&gt;
+&lt;p&gt;如果你手边有两面小镜子，不妨把夹角从 90° 慢慢转到 60°，数一数像怎么从三个变成五个；再转到略大于 90°，又会看到像突然少一个——理论上的取整数规则，就这样出现在眼前。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜哪种材料可以取代硅，成为下一代支持微电子产业发展的材料？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-876680e229.md</link>
+      <guid isPermaLink="false">冷知识:876680e229</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8a6e0b2a3f.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8a6e0b2a3f.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;手机、电脑、汽车里的芯片，绝大多数以硅为基础。硅用了几十年，很多人等着看它被&amp;amp;quot;下一代材料&amp;amp;quot;一举取代。可如果去问材料研究者，得到的答案往往让人意外：目前没有哪一种材料能在所有方面全面替代硅。 硅的位置不是靠&amp;amp;quot;最好&amp;amp;quot;坐上的 硅之所以是主力，不是因为它某项性能天下第一，而是因为它在性能、成本、工艺和供应链上取得了极其成熟的平衡。大尺寸硅片、光刻、刻蚀、掺杂、封装，整条产业链围绕硅运转了几十年。要换掉它，代价远不只是换一种原料。 硅也不是没有瓶颈。当器件尺寸缩小到几纳米以下，载流子散射等效应会让晶体管性能明显恶化。于是人们&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8a6e0b2a3f.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;手机、电脑、汽车里的芯片，绝大多数以硅为基础。硅用了几十年，很多人等着看它被&amp;quot;下一代材料&amp;quot;一举取代。可如果去问材料研究者，得到的答案往往让人意外：目前没有哪一种材料能在所有方面全面替代硅。&lt;/p&gt;
+&lt;h2&gt;硅的位置不是靠&amp;quot;最好&amp;quot;坐上的&lt;/h2&gt;
+&lt;p&gt;硅之所以是主力，不是因为它某项性能天下第一，而是因为它在性能、成本、工艺和供应链上取得了极其成熟的平衡。大尺寸硅片、光刻、刻蚀、掺杂、封装，整条产业链围绕硅运转了几十年。要换掉它，代价远不只是换一种原料。&lt;/p&gt;
+&lt;p&gt;硅也不是没有瓶颈。当器件尺寸缩小到几纳米以下，载流子散射等效应会让晶体管性能明显恶化。于是人们开始找新材料，但目标通常不是&amp;quot;把硅赶下台&amp;quot;，而是让新材料去做硅不擅长的事。&lt;/p&gt;
+&lt;h2&gt;各有各的看家本领&lt;/h2&gt;
+&lt;p&gt;先说已经走进生活的：碳化硅和氮化镓。它们属于宽禁带材料，擅长耐高压、高频和高效率，在电动车电控、充电桩、快充电源里越来越多。这是典型的&amp;quot;在功率电子领域各展所长&amp;quot;，而不是要去做手机里的逻辑芯片。&lt;/p&gt;
+&lt;p&gt;再说石墨烯。它导电、导热好，又柔韧透明，在柔性导电膜、传感器等领域很有前景。但石墨烯缺少适合传统数字开关的本征带隙，开关比很低——简单说，就是很难像硅晶体管那样干净利落地分出&amp;quot;开&amp;quot;和&amp;quot;关&amp;quot;。指望它一个人接管逻辑芯片，并不现实。&lt;/p&gt;
+&lt;p&gt;还有一类真正被寄予厚望的，是二硫化钼等有带隙的二维半导体。它们薄到只有一个原子层量级，在亚纳米尺度仍能保持电学特性，还能支持把晶体管一层层叠起来的三维集成。不过，大面积均匀生长、金属接触、栅介质集成和与现有产线兼容，都还在攻关阶段。相关的国际研究明确指出，这既需要学术突破，也需要产业视角的工艺验证。&lt;/p&gt;
+&lt;h2&gt;更可能的未来：分工，而不是换王&lt;/h2&gt;
+&lt;p&gt;把话说明白：所谓&amp;quot;下一代材料&amp;quot;，更像一张分工表。硅继续当通用逻辑和存储的基座；碳化硅、氮化镓负责高压大功率；二维半导体有机会在超薄、柔性、光电器件里打开新空间；石墨烯在导电膜和传感方向发力。不同材料被集成到同一颗芯片上的异质集成，也是重要路线。&lt;/p&gt;
+&lt;p&gt;这也是为什么&amp;quot;哪种材料会取代硅&amp;quot;这个问题很难有一个响亮答案。信息社会本来就多样，材料同样多样；能让各自的长处互相补位，比寻找一个万能替代品更符合产业现实。&lt;/p&gt;
+&lt;h2&gt;从口袋里的手机说起&lt;/h2&gt;
+&lt;p&gt;下次听到&amp;quot;某种新材料颠覆芯片&amp;quot;的标题，不妨多问一句：它颠覆的是哪个环节？功率器件和存储、逻辑芯片完全是不同战场。未来的芯片，很可能不是被某一种神奇材料改写，而是硅打底、多种材料各司其职的一座小型城市。&lt;/p&gt;
+&lt;p&gt;这也呼应了常说的&amp;quot;摩尔定律放缓&amp;quot;：当尺寸微缩不再像过去那样自动带来性能和成本的红利，产业才会认真考虑换材料、换结构、换集成方式。新材料是为新问题准备的，不是为一纸&amp;quot;取代硅&amp;quot;的宣言准备的。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜水滴滴到浅水中为什么会出现小露珠？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-9cc9c4d665.md</link>
+      <guid isPermaLink="false">冷知识:9cc9c4d665</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2019356f8a.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2019356f8a.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;往浅浅一盆水里滴一滴水，奇怪的事发生了：它没有立刻摊开融进去，而是像一颗小珠子在水面上滚了几下，甚至弹起来，过一会儿才&amp;amp;quot;咕咚&amp;amp;quot;一声没了。明明都是水，为什么一时半会儿合不到一起？ 中间隔着一层空气 水滴撞上水面的一瞬间，会把接触处的空气往下压。如果水滴速度、大小合适，这层空气来不及被挤走，就会变成一层极薄的空气膜，横在水滴和水面之间。两者并没有真正接触，水滴于是暂时保持自己的圆球形状，在表面滑动、滚动，甚至短暂弹跳。等空气膜排开或者破裂，两团水才真正碰上，迅速融合成一体。 所以关键不在&amp;amp;quot;水不喜欢水&amp;amp;quot;，而在那层来不及消&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2019356f8a.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;往浅浅一盆水里滴一滴水，奇怪的事发生了：它没有立刻摊开融进去，而是像一颗小珠子在水面上滚了几下，甚至弹起来，过一会儿才&amp;quot;咕咚&amp;quot;一声没了。明明都是水，为什么一时半会儿合不到一起？&lt;/p&gt;
+&lt;h2&gt;中间隔着一层空气&lt;/h2&gt;
+&lt;p&gt;水滴撞上水面的一瞬间，会把接触处的空气往下压。如果水滴速度、大小合适，这层空气来不及被挤走，就会变成一层极薄的空气膜，横在水滴和水面之间。两者并没有真正接触，水滴于是暂时保持自己的圆球形状，在表面滑动、滚动，甚至短暂弹跳。等空气膜排开或者破裂，两团水才真正碰上，迅速融合成一体。&lt;/p&gt;
+&lt;p&gt;所以关键不在&amp;quot;水不喜欢水&amp;quot;，而在那层来不及消失的空气。水滴越小，表面张力越能把它拽成球状；撞击越轻，空气膜越不容易被一下冲破，这种&amp;quot;小露珠&amp;quot;就越容易出现。&lt;/p&gt;
+&lt;h2&gt;它和普通气泡正好相反，但不完全是一回事&lt;/h2&gt;
+&lt;p&gt;有个相关概念叫&amp;quot;反气泡&amp;quot;：普通气泡是气体被液体包住，反气泡则是液滴浸在液体里，外面包着一层薄气壳。研究者用高速摄影拍下液滴撞击液面、气壳形成又破裂的过程，确认了这种结构的存在。&lt;/p&gt;
+&lt;p&gt;不过，你在浅水表面看到的滚动小水珠，未必是严格意义上的反气泡。反气泡要求液滴整体浸没在另一种液体中、被气壳完整包围；而水面上那颗暂时不融合的珠子，更多是液滴与水面之间夹着薄空气膜的&amp;quot;弹跳／不融合&amp;quot;状态。两者有亲缘关系，但不是同一个词。&lt;/p&gt;
+&lt;h2&gt;什么会改变这个现象&lt;/h2&gt;
+&lt;p&gt;能不能看到小露珠，取决于一串条件：水滴落下的高度和速度、水滴大小、水深、液体本身的性质，以及水里有没有表面活性剂。洗洁精一类物质会降低表面张力，也会改变液膜的排水速度，因此现象可能明显变化——但&amp;quot;降低表面张力就一定更容易形成反气泡&amp;quot;并不是普遍结论。水层太浅、底下就是盆底，或者水流扰动太大，都可能让气膜提前破裂，珠子刚出现就消失了。&lt;/p&gt;
+&lt;h2&gt;厨房和水池边的版本&lt;/h2&gt;
+&lt;p&gt;荷叶上滚动的水珠、水龙头的细流打在不锈钢水槽里四散的小球、倒水时溅起又缩回去的液滴，背后都有表面张力和空气膜的影子。下次再看到那颗迟迟不肯融化的小露珠，你看到的其实是一场正在倒计时的&amp;quot;隔空相望&amp;quot;：空气膜一旦退场，它们立刻就会变成同一滩水。&lt;/p&gt;
+&lt;p&gt;表面张力在这里扮演的是&amp;quot;箍桶的铁丝&amp;quot;：它让液滴表面尽量收缩成面积最小的球形，也决定水滴落在固体上是摊开还是缩成珠。干净的玻璃上水容易铺开，蜡面上水却缩成珠，差别就在固体表面与水之间的吸引强弱。浅水里的那颗小水珠，则是另一种情形——两边都是水，本该亲如一家，只因中间那层空气暂时插队，才维持了片刻的球形。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜为什么超过声速会产生音爆呢？超过光速会产生光爆吗？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-bc4bff7358.md</link>
+      <guid isPermaLink="false">冷知识:bc4bff7358</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/ebfd7a7e8a.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/ebfd7a7e8a.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;超音速飞机掠过头顶，常常是飞机已经飞远了，那声&amp;amp;quot;轰&amp;amp;quot;才追上来。有人说这是飞机&amp;amp;quot;突破音障&amp;amp;quot;时炸出的一声，其实事情没那么简单。而如果把声速换成光速，是不是也会有一声&amp;amp;quot;光爆&amp;amp;quot;？ 声音追不上飞机，就会堆成激波 物体在空气中运动，会不断挤压前方的空气，产生压力扰动。这些扰动以声速向四周传播。当物体速度低于声速，扰动能跑到前面给它&amp;amp;quot;让路&amp;amp;quot;；一旦物体超过声速，扰动再也跑不赢，便在物体周围叠加、堆积成一层薄薄的强间断——激波。这些激波面大致分布在以物体为顶点的圆锥面上，叫马赫锥。 飞机持续超&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/ebfd7a7e8a.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;超音速飞机掠过头顶，常常是飞机已经飞远了，那声&amp;quot;轰&amp;quot;才追上来。有人说这是飞机&amp;quot;突破音障&amp;quot;时炸出的一声，其实事情没那么简单。而如果把声速换成光速，是不是也会有一声&amp;quot;光爆&amp;quot;？&lt;/p&gt;
+&lt;h2&gt;声音追不上飞机，就会堆成激波&lt;/h2&gt;
+&lt;p&gt;物体在空气中运动，会不断挤压前方的空气，产生压力扰动。这些扰动以声速向四周传播。当物体速度低于声速，扰动能跑到前面给它&amp;quot;让路&amp;quot;；一旦物体超过声速，扰动再也跑不赢，便在物体周围叠加、堆积成一层薄薄的强间断——激波。这些激波面大致分布在以物体为顶点的圆锥面上，叫马赫锥。&lt;/p&gt;
+&lt;p&gt;飞机持续超音速飞行，就会沿航迹持续产生激波。地面的人并不是在&amp;quot;破音障那一刹那&amp;quot;听到一声，而是当那张不断延伸的激波面扫过耳朵时，感受到气压骤然升高又释放，于是听到短促而猛烈的轰鸣，这就是音爆。它的响度受飞行高度、飞机形状、气象和地面传播条件影响；高空飞行的激波传到地面会衰减，听起来就没那么吓人。&lt;/p&gt;
+&lt;h2&gt;光也有&amp;quot;超过波速&amp;quot;的对应现象&lt;/h2&gt;
+&lt;p&gt;把同样的思路搬到光上，需要小心。真空中的光速是 c，任何有静质量的物体都到不了，更谈不上超过，所以真空里不会有&amp;quot;超光速的光爆&amp;quot;。但在水、玻璃这类介质里，光的传播速度比真空慢。带电粒子如果跑得比&amp;quot;光在这种介质中的速度&amp;quot;还快，就会产生一种类似激波的光学现象——切伦科夫辐射。&lt;/p&gt;
+&lt;p&gt;它的门槛不是超过真空光速 c，而是超过介质中的光速 c/n（n 是折射率）。比如水中光速大约只有真空中的四分之三，核反应堆里射出的高能电子完全可以跑赢它。这些带电粒子扰动介质中的电磁场，发出以蓝光、紫光为主的辐射，看起来就像一圈淡蓝色的&amp;quot;光激波&amp;quot;。研究反应堆水池时看到的幽幽蓝光，正是这个原因。&lt;/p&gt;
+&lt;h2&gt;两个&amp;quot;爆&amp;quot;的共同点与差别&lt;/h2&gt;
+&lt;p&gt;音爆和切伦科夫辐射，本质上都是&amp;quot;物体跑得比它激起的波还快，波前叠加成锥面&amp;quot;的现象，这层类比是成立的。但别把话说满：音爆是空气中的压力波，人耳直接听得见；切伦科夫辐射是电磁辐射，要借助探测器或眼睛才能看到，而且只在介质中发生。说&amp;quot;超过光速就有光爆&amp;quot;既不严谨，也违反相对论；准确的说法是&amp;quot;超过介质中的光速，会产生切伦科夫辐射&amp;quot;。&lt;/p&gt;
+&lt;h2&gt;回到生活里&lt;/h2&gt;
+&lt;p&gt;下次听见天上闷雷般的巨响却找不到云，想想可能是高空的超音速飞机；在科普片里看到核反应堆那汪蓝光，也知道那不是什么鬼火，而是粒子在&amp;quot;追光&amp;quot;时留下的痕迹。一个用耳朵听，一个用眼睛看，背后却是同一条物理道理：跑得比波快的家伙，会把波挤成一堵墙。&lt;/p&gt;
+&lt;p&gt;为什么总是先见飞机、后闻巨响？因为光速远大于声速，飞机早已飞过头顶，激波才慢慢扫到地面。马赫锥的半角也随速度变化：速度越快，锥越尖，激波扫过地面的范围和时间都会改变。有些高楼玻璃被震碎，并不是飞机擦到了楼，而是地面的超压恰好赶上了。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜为什么磁铁高温加热后会失去磁性？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-aa9066048b.md</link>
+      <guid isPermaLink="false">冷知识:aa9066048b</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2770bb6f4f.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2770bb6f4f.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;冰箱贴烤久了吸不住，音箱的磁铁靠近热源后力气变小，旧磁扣用火一烧就&amp;amp;quot;泄了劲&amp;amp;quot;。这些现象有个共同的名字：热退磁。可一块好好的磁铁，为什么怕热？ 磁铁里有无数&amp;amp;quot;小磁铁&amp;amp;quot; 铁磁材料内部存在许多微小的区域，叫磁畴。每个磁畴里的原子磁矩自发地朝同一个方向排列，像一支支对齐的小磁针。相邻磁畴之间，又有一种量子力学来源的相互作用，鼓励它们彼此同向。当足够多的磁畴方向一致，整块材料对外就显示出磁性。 这里有两股力量在拔河。一股是让磁矩整齐排列的相互作用，另一股是热运动：温度越高，原子和电子的热扰动越剧烈，越不愿意&amp;amp;quot;老实排&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2770bb6f4f.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;冰箱贴烤久了吸不住，音箱的磁铁靠近热源后力气变小，旧磁扣用火一烧就&amp;quot;泄了劲&amp;quot;。这些现象有个共同的名字：热退磁。可一块好好的磁铁，为什么怕热？&lt;/p&gt;
+&lt;h2&gt;磁铁里有无数&amp;quot;小磁铁&amp;quot;&lt;/h2&gt;
+&lt;p&gt;铁磁材料内部存在许多微小的区域，叫磁畴。每个磁畴里的原子磁矩自发地朝同一个方向排列，像一支支对齐的小磁针。相邻磁畴之间，又有一种量子力学来源的相互作用，鼓励它们彼此同向。当足够多的磁畴方向一致，整块材料对外就显示出磁性。&lt;/p&gt;
+&lt;p&gt;这里有两股力量在拔河。一股是让磁矩整齐排列的相互作用，另一股是热运动：温度越高，原子和电子的热扰动越剧烈，越不愿意&amp;quot;老实排队&amp;quot;。低温时前者占上风，材料保持铁磁性；温度升高，有序程度逐渐被侵蚀。&lt;/p&gt;
+&lt;h2&gt;跨过居里温度，有序就散了&lt;/h2&gt;
+&lt;p&gt;对每种铁磁材料，都有一个临界温度——居里温度。达到或超过它，长程的磁有序被热涨落破坏，材料从铁磁态转为顺磁态：不再有自发磁性，只有在外加磁场中才表现出微弱磁化。这就是磁铁加热后&amp;quot;没劲&amp;quot;的根本原因。&lt;/p&gt;
+&lt;p&gt;居里温度不是所有磁铁共用的一个数字。铁的居里温度约 770℃，钴约 1100℃，镍约 350℃，而常见的钕铁硼强磁体大约只有 300—400℃，所以看着结实，其实比铁还怕热。不同牌号差异很大，具体数值要看材料成分。&lt;/p&gt;
+&lt;h2&gt;冷却之后，磁性不一定回来&lt;/h2&gt;
+&lt;p&gt;过了居里点，冷却到以下，材料原则上可以重新具备铁磁性。但对一块永久磁铁来说，这并不等于&amp;quot;原样复原&amp;quot;：磁畴的整齐取向不会自动恢复成加热前的样子，需要重新磁化才能拿回原来的磁力。如果加热温度很高，还可能发生氧化、相变或微观结构损伤，那是永久性的损坏。&lt;/p&gt;
+&lt;p&gt;顺带说一句，常见的&amp;quot;小磁铁被热运动搅乱&amp;quot;是个不错的入门图像，但别理解成磁矩在空间里真的来回摆动。更准确的说法是热涨落破坏了它们的长程有序排列。&lt;/p&gt;
+&lt;h2&gt;家里的磁铁该怎么放&lt;/h2&gt;
+&lt;p&gt;远离灶台、暖气片、烤箱和暴晒的车内，别拿磁铁当高温夹具，也别用火去&amp;quot;验证&amp;quot;它会不会退磁。冰箱贴如果只是被晒软了，多半是塑料变形而不是磁体本身过了居里点。至于需要高温环境的电机和发电机，工程师会专门挑居里温度高、抗退磁能力强的磁性材料——这又是材料选择的一道功课。&lt;/p&gt;
+&lt;p&gt;还有一个常和居里温度混在一起的概念叫矫顽力：它衡量的是材料抵抗退磁的能力。一块磁铁即使远低于居里温度，遇到强的反向磁场也可能被退磁；反过来，居里温度决定的是它是否还保有&amp;quot;铁磁性&amp;quot;这种身份。前者讲的是磁力被外场压下去，后者讲的是磁有序本身还在不在。所以谈磁铁怕热，既要看温度有没有逼近居里点，也要看材料牌号的抗退磁设计。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜为什么光走的路程总是最短？光怎么知道那条路最短？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-a823f1d3d7.md</link>
+      <guid isPermaLink="false">冷知识:a823f1d3d7</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/54118bfa27.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/54118bfa27.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;筷子插进水里看着是弯的，镜子里的像坐在镜后——这些现象用一句话就能推出来：光走的是最短的路。可这句话仔细一想很吓人：光既没有地图，也不会思考，它怎么知道哪条路最短？ 先说清楚：&amp;amp;quot;最短&amp;amp;quot;指的是时间 这个规律叫费马原理。它更准确的表述不是&amp;amp;quot;几何距离最短&amp;amp;quot;，而是：实际光路使传播时间（在分段介质里等价地使光程）取&amp;amp;quot;驻值&amp;amp;quot;——对路径做一个微小的改动，时间的变化在一阶上等于零。多数情况下它是极小值，但某些情形下也可能是极大值或其他极值。 镜面反射就是个好例子。光从 A 点经镜子到 B 点，走直线未必可行，但&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/54118bfa27.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;筷子插进水里看着是弯的，镜子里的像坐在镜后——这些现象用一句话就能推出来：光走的是最短的路。可这句话仔细一想很吓人：光既没有地图，也不会思考，它怎么知道哪条路最短？&lt;/p&gt;
+&lt;h2&gt;先说清楚：&amp;quot;最短&amp;quot;指的是时间&lt;/h2&gt;
+&lt;p&gt;这个规律叫费马原理。它更准确的表述不是&amp;quot;几何距离最短&amp;quot;，而是：实际光路使传播时间（在分段介质里等价地使光程）取&amp;quot;驻值&amp;quot;——对路径做一个微小的改动，时间的变化在一阶上等于零。多数情况下它是极小值，但某些情形下也可能是极大值或其他极值。&lt;/p&gt;
+&lt;p&gt;镜面反射就是个好例子。光从 A 点经镜子到 B 点，走直线未必可行，但把镜面后的虚像连直线，就得到入射角等于反射角的路径；可以证明，这条路径所用的时间最短。折射定律同样可以从&amp;quot;时间取极值&amp;quot;推出来。所以费马原理不是一句空洞的口号，它真能推出看得见的光学规律。&lt;/p&gt;
+&lt;h2&gt;光不需要&amp;quot;预先知道&amp;quot;终点&lt;/h2&gt;
+&lt;p&gt;真正让人不舒服的地方在于：这个描述像是总揽全局的，仿佛光把所有路线都试了一遍，再挑出最短的那条。光当然没有意识。解释要落到波动和量子层面。&lt;/p&gt;
+&lt;p&gt;在波动图像里，光是波，波前各处都在向前传播并相互干涉；能稳定保留下来的，是那些相位相近、相互加强的贡献。在量子的路径积分表述中，可以认为每条可能路径都对应一个概率振幅，所有路径的振幅相加：驻值路径附近，各路径所需时间几乎一样，相位接近，箭头同向叠加；远离驻值路径的地方，相位快速旋转，贡献彼此抵消。最后留下来的，就是我们看到的那条光路。&lt;/p&gt;
+&lt;p&gt;费曼在讲义里把这件事讲得很直白：它不是说一束经典光真的同时飞过所有路线，再&amp;quot;有意识地挑一条&amp;quot;。路径积分是计算概率振幅的理论工具；把振幅的叠加理解成光在做选择，是把数学图像当成了物理过程。&lt;/p&gt;
+&lt;h2&gt;什么时候不能套用&amp;quot;走直线&amp;quot;&lt;/h2&gt;
+&lt;p&gt;费马原理属于&amp;quot;光线光学&amp;quot;的近似：当波长远远小于环境中的尺度时，光可以用一条路径来描述。一旦尺度接近波长，比如光通过很窄的缝、照到薄膜上，衍射和干涉就成了主角，再问&amp;quot;光选了哪条最短路径&amp;quot;就没有意义了。换句话说，&amp;quot;光走最短路&amp;quot;是我们在合适条件下对光行为的一种简洁概括，不是光必须遵守的戒律。&lt;/p&gt;
+&lt;h2&gt;回到餐桌边&lt;/h2&gt;
+&lt;p&gt;下一次看见筷子在水里&amp;quot;折断&amp;quot;，别再以为是眼睛骗了你——那只是光在空气和水的界面上，按时间取驻值的规矩拐了个弯。它没做功课，也不会算题；是波的叠加，替它把路选了出来。&lt;/p&gt;
+&lt;p&gt;最常见的例子反而是最平淡的那个：在均匀的空气里，两点之间直线最短，光也就沿直线传播；一旦中间换了介质，比如从空气进入水，直线不再让时间最短，光便在界面上折一下。所谓&amp;quot;折射&amp;quot;，就是它按驻值条件重新选出来的路线。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜为什么激光的光斑看起来是很多细微的小光点？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-cb7228317a.md</link>
+      <guid isPermaLink="false">冷知识:cb7228317a</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/24dbe847fd.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/24dbe847fd.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;拿激光笔往墙上一照，光斑并不像手电筒那样是一团均匀的光，而是布满密密麻麻、闪闪烁烁的小颗粒，像是有人在里面撒了一把芝麻。换一张纸、动一下手，颗粒又变了样。这些小亮点是什么？ 不是光束里真有小光点 答案叫激光散斑。激光有两个普通光没有的本领：单色性好，相干性好。相干意味着不同位置发出的光波步调稳定，能互相干涉。当你把激光照到墙壁、纸张这类看似平整的表面时，在光的尺度上——波长只有几百纳米——它们其实凹凸不平，布满高低起伏。 粗糙表面上无数个点都在散射激光。每束散射光走过的路程略有差别，到达眼睛或屏幕时相位就不一样：相位接近的地方相互增强，相位相反的地方相互&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/24dbe847fd.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;拿激光笔往墙上一照，光斑并不像手电筒那样是一团均匀的光，而是布满密密麻麻、闪闪烁烁的小颗粒，像是有人在里面撒了一把芝麻。换一张纸、动一下手，颗粒又变了样。这些小亮点是什么？&lt;/p&gt;
+&lt;h2&gt;不是光束里真有小光点&lt;/h2&gt;
+&lt;p&gt;答案叫激光散斑。激光有两个普通光没有的本领：单色性好，相干性好。相干意味着不同位置发出的光波步调稳定，能互相干涉。当你把激光照到墙壁、纸张这类看似平整的表面时，在光的尺度上——波长只有几百纳米——它们其实凹凸不平，布满高低起伏。&lt;/p&gt;
+&lt;p&gt;粗糙表面上无数个点都在散射激光。每束散射光走过的路程略有差别，到达眼睛或屏幕时相位就不一样：相位接近的地方相互增强，相位相反的地方相互抵消。于是原本均匀的光斑，被改写成一张随机的明暗颗粒图。亮点是相长干涉，暗处是相消干涉——并不是激光束里本来就装着许多小灯泡。&lt;/p&gt;
+&lt;h2&gt;换一个位置，颗粒就重排&lt;/h2&gt;
+&lt;p&gt;散斑的图样取决于表面起伏、观察角度和照明几何。你稍微移动激光笔、转动纸张，或者自己换个角度看，光程差的分布就变了，颗粒图案随之重新洗牌。这一点反而很有用：科学家利用散斑的变化来测量振动、形变和表面特征；医院里也有激光散斑血流成像，通过皮肤表面散斑的明暗波动来观察血流。&lt;/p&gt;
+&lt;p&gt;颗粒的大小也不是固定的。它与光的波长、照明区域大小、光学系统孔径和观察距离都有关。有种说法认为&amp;quot;红光波长长，散斑总比绿光明显&amp;quot;，其实只在其他条件相同时才大致成立；实际可见度还要看装置几何和光源功率，不能当成定律。&lt;/p&gt;
+&lt;h2&gt;拿激光笔做的小实验&lt;/h2&gt;
+&lt;p&gt;在镜子上放一根头发，或用刀片轻轻划一道痕，让激光斜着照过去，再把反射光投到墙上，常能看到整齐排列的明暗条纹；照到细小的坑点或灰尘时，还可能出现一圈圈类似牛顿环的图样。这是衍射和干涉共同上演的节目，和散斑是亲戚。想看得清楚，红色激光通常比绿色、紫色更容易一些，因为波长越长，衍射现象越显著——但前提仍是装置条件相近。&lt;/p&gt;
+&lt;p&gt;提醒一句：别把激光照向眼睛，也不要照向反光很强的镜面后再进入人眼，做任何小实验都要把安全放在第一位。&lt;/p&gt;
+&lt;h2&gt;最后一点体会&lt;/h2&gt;
+&lt;p&gt;同样的激光，照在光滑镜面和照在粗糙墙面上，看到的完全不是一回事。墙面那一片跳动的颗粒，提醒我们光不只是&amp;quot;直线前进的小球&amp;quot;，它还是波，会在无数条路径之间互相加强和抵消。理解了这一点，你在路上看到的每一个激光光斑，都成了一次微型干涉实验。&lt;/p&gt;
+&lt;p&gt;顺便说一句，散斑并不总是坏事。它在激光投影里会造成画面颗粒感，工程师要设法抑制；可一旦学会读取它的变化，同一片颗粒又能变成测量表面振动和血流的工具。同一现象，在不同场合既是麻烦也是资源。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜为什么浪花是白色的？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-12b7244f20.md</link>
+      <guid isPermaLink="false">冷知识:12b7244f20</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fa40ef7d1e.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fa40ef7d1e.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;站在海边看，远处的海水是蓝色或蓝绿色；可一旦浪头拍碎在礁石上，溅起的浪花却白得像一堆碎冰。水还是那些水，颜色怎么就变了？ 浪花里不只有水 平静的海面下面，光线进去后会被水吸收掉一部分红色和近红外波段，蓝光相对更容易留下来并返回眼睛，所以我们看到的海往往偏蓝——天空的反射、泥沙和浮游生物也会掺和进来，让实际海色千差万别。这跟&amp;amp;quot;把蓝光散射出来&amp;amp;quot;不是同一回事。 浪花就不同了。波浪破碎时会把大量空气卷进水里，形成密密麻麻、大小不一的气泡和泡膜。此时你看到的已经不是一整块连续的水，而是水和空气交替出现的复杂界面。 界面越多，光被&amp;amp;quot;揉&amp;amp;&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fa40ef7d1e.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;站在海边看，远处的海水是蓝色或蓝绿色；可一旦浪头拍碎在礁石上，溅起的浪花却白得像一堆碎冰。水还是那些水，颜色怎么就变了？&lt;/p&gt;
+&lt;h2&gt;浪花里不只有水&lt;/h2&gt;
+&lt;p&gt;平静的海面下面，光线进去后会被水吸收掉一部分红色和近红外波段，蓝光相对更容易留下来并返回眼睛，所以我们看到的海往往偏蓝——天空的反射、泥沙和浮游生物也会掺和进来，让实际海色千差万别。这跟&amp;quot;把蓝光散射出来&amp;quot;不是同一回事。&lt;/p&gt;
+&lt;p&gt;浪花就不同了。波浪破碎时会把大量空气卷进水里，形成密密麻麻、大小不一的气泡和泡膜。此时你看到的已经不是一整块连续的水，而是水和空气交替出现的复杂界面。&lt;/p&gt;
+&lt;h2&gt;界面越多，光被&amp;quot;揉&amp;quot;得越乱&lt;/h2&gt;
+&lt;p&gt;光遇到水—空气界面会反射和折射。气泡层里界面极多，光线进来后被反复折射、反射，方向被一次次改变，最后从各个方向散射回观察者眼中。可见光的各种波长在这种多重散射里被大体同等对待，混合在一起，人眼看到的就是白色。泡沫越密、气泡层越厚，光经过的界面越多，通常越容易显白；泡沫薄的时候，它可能是半透明的，底下水的颜色还能透出来。&lt;/p&gt;
+&lt;p&gt;研究人员对水基泡沫的散射做过系统测量，发现光的平均自由程与气泡直径、液体含量有关：气泡大小、泡沫里水的比例变了，散射特性就跟着变。这解释了为什么同样一片浪花，边缘薄处发灰发透，中间厚处白得耀眼。&lt;/p&gt;
+&lt;h2&gt;白色也不是绝对的&lt;/h2&gt;
+&lt;p&gt;如果海水里混进大量泥沙、藻类或有色有机物，浪花就不一定纯白；黄昏时太阳光本身偏红偏橙，浪花也会跟着染上暖色。泡沫在阳光下很快破裂消失，水重新连成一片，蓝色又回来了。所以浪花的白，靠的是&amp;quot;暂时存在的大量气泡&amp;quot;，而不是水换了颜色。&lt;/p&gt;
+&lt;h2&gt;回到生活中&lt;/h2&gt;
+&lt;p&gt;瀑布落水处的水雾、洗衣机高速搅动时的泡沫、倒啤酒时涌起的那层白沫，本质上都是同一件事：空气被打进液体，制造出无数界面，把各种颜色的光一起反射回来。下次看到白花花的浪，不妨想一想，那其实是一层被阳光照亮的空气和水的混合物。&lt;/p&gt;
+&lt;p&gt;关于海水的蓝，顺带多说一句：不少科普把它笼统说成瑞利散射，其实更贴近主流解释的说法是，水对红光等长波长的吸收更强，蓝光在海水里&amp;quot;活&amp;quot;得更久，加上天空的反射和水中悬浮物，才凑出我们看到的蓝。搞清楚这一点，就不会把&amp;quot;海水蓝&amp;quot;和&amp;quot;浪花白&amp;quot;当成同一个原因的两种表现。前者主要是吸收和背景光，后者主要是气泡界面的多重散射。同一条河里，平静处深蓝，跌水处雪白，短时间内改变的不是水，而是空气被卷进去多少。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜为什么推一下笔，笔往前走，它还会来回滚几下再停？它受到了什么力？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-29bfbc04c6.md</link>
+      <guid isPermaLink="false">冷知识:29bfbc04c6</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/faa07eb7eb.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/faa07eb7eb.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;办公桌上一支圆笔杆，轻轻推一下，它向前滚出去，却不像轮子那样一路滚到底，而是来回晃悠几下，才慢慢停住。这几下晃动看着随意，其实笔在&amp;amp;quot;找&amp;amp;quot;一个位置。 理想情况：它本该直接停下来 先做个思想实验。假如笔杆是完美的圆柱，重心正好在几何轴线上；桌面也绝对水平、软硬均匀，只是有一定摩擦。推它一下，笔会一边减速一边前进，摩擦不断消耗动能，最后停住——不会折返，更不会来回摆。牛顿力学在这里没有给&amp;amp;quot;回滚&amp;amp;quot;留位置。 现实中会回滚，说明前提条件里至少有一条没满足。最常见的，是笔杆的重心并不恰好落在它的几何轴线上；其次，笔杆可能不完全圆&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/faa07eb7eb.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;办公桌上一支圆笔杆，轻轻推一下，它向前滚出去，却不像轮子那样一路滚到底，而是来回晃悠几下，才慢慢停住。这几下晃动看着随意，其实笔在&amp;quot;找&amp;quot;一个位置。&lt;/p&gt;
+&lt;h2&gt;理想情况：它本该直接停下来&lt;/h2&gt;
+&lt;p&gt;先做个思想实验。假如笔杆是完美的圆柱，重心正好在几何轴线上；桌面也绝对水平、软硬均匀，只是有一定摩擦。推它一下，笔会一边减速一边前进，摩擦不断消耗动能，最后停住——不会折返，更不会来回摆。牛顿力学在这里没有给&amp;quot;回滚&amp;quot;留位置。&lt;/p&gt;
+&lt;p&gt;现实中会回滚，说明前提条件里至少有一条没满足。最常见的，是笔杆的重心并不恰好落在它的几何轴线上；其次，笔杆可能不完全圆，桌面也可能有肉眼看不见的细微凹凸。两者叠加，效果就更明显。&lt;/p&gt;
+&lt;h2&gt;重心在&amp;quot;找&amp;quot;最低的位置&lt;/h2&gt;
+&lt;p&gt;重心偏了，会怎样？笔杆滚动时，偏心点随着转动一会儿高、一会儿低。重心升高，重力势能增加；重力总想把它拉回低处。于是笔杆滚过重心最低的位置时，因为已有动能，不会立刻停住，而是继续翻过去；翻过去之后重力又把它拉回来。这一来一回，就成了我们看到的来回滚动。&lt;/p&gt;
+&lt;p&gt;真正的&amp;quot;指挥&amp;quot;是重力势能。物体总趋向势能更低的状态：重心最低、最稳的位置，就是它最终要停的地方。有些偏心轮实验里，轮子会摆动几下，最后停在偏心重物朝正下方的角度，用的正是同一套道理。&lt;/p&gt;
+&lt;h2&gt;摩擦负责让它最后安静下来&lt;/h2&gt;
+&lt;p&gt;那为什么它会停？因为接触处的滚动摩擦、形变损耗和空气阻力一直在消耗能量。每一次来回，幅度都比上一次小，直到动能不足以让重心翻过势能的&amp;quot;小坡&amp;quot;，笔就稳稳停在了稳定平衡点。&lt;/p&gt;
+&lt;p&gt;这里还有个很容易验证的小实验：在笔杆上做个标记，反复轻推几次，看每次停下来时是不是同一个部位贴着桌面。如果总是同一面朝下，说明偏心比较明显；如果停的位置很随机，那桌面的细微不平和接触条件可能起了更大作用。笔越细、越接近正圆，这种现象通常越不明显；在软桌面上，它也可能被形变&amp;quot;吃掉&amp;quot;。&lt;/p&gt;
+&lt;h2&gt;桌边的一点体会&lt;/h2&gt;
+&lt;p&gt;类似的事情每天都能见到：不倒翁晃几下又站直，偏心的小玩具自己滚回某个角度，甚至鸡蛋在桌上转快了会立起来又倒下。它们和这支笔说的是同一句话——重力偏爱低处，而摩擦负责让热闹收场。&lt;/p&gt;
+&lt;p&gt;还有个容易被忽略的细节：笔杆停下之前，接触处的静摩擦时而让它绕着偏重的一侧转，时而又把它拽回。滚动和滑动不一样——能在桌面上滚起来，靠的是接触处不打滑的静摩擦；桌面太光滑，笔反而可能直接滑出去而不滚。这也是为什么在玻璃桌面上做这个实验，效果常常不如在木桌上明显。&lt;/p&gt;
+&lt;p&gt;如果读者愿意较真，还可以把笔换成一根一端缠了薄胶布的铅笔，偏心更明显，来回摆动的次数也更容易看清。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜为什么下雪后会感觉很安静？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-9eae018574.md</link>
+      <guid isPermaLink="false">冷知识:9eae018574</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d1610d3acb.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d1610d3acb.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;雪停后的清晨推门出去，第一印象常常不是&amp;amp;quot;白&amp;amp;quot;，而是&amp;amp;quot;静&amp;amp;quot;。但仔细听会发现，远处公交车的低频轰鸣还在，楼下清脆的脚步声、钥匙声却像被蒙了一层。雪并没有把世界调成静音，它更像是挑着频率下手——这或许才是&amp;amp;quot;雪后安静&amp;amp;quot;更准确的入口。 雪是个&amp;amp;quot;挑频率&amp;amp;quot;的吸收体 实验室里测量积雪吸声，常用的办法是阻抗管：把雪样装进管子，从一头播放已知频率的声音，测另一头反射回来多少。一项在喜马拉雅山区用63到6300赫兹范围做的测量发现：频率低于1千赫兹时，雪的平均吸声系数不到0.4；高于1千赫兹时，能&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d1610d3acb.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;雪停后的清晨推门出去，第一印象常常不是&amp;quot;白&amp;quot;，而是&amp;quot;静&amp;quot;。但仔细听会发现，远处公交车的低频轰鸣还在，楼下清脆的脚步声、钥匙声却像被蒙了一层。雪并没有把世界调成静音，它更像是挑着频率下手——这或许才是&amp;quot;雪后安静&amp;quot;更准确的入口。&lt;/p&gt;
+&lt;h2&gt;雪是个&amp;quot;挑频率&amp;quot;的吸收体&lt;/h2&gt;
+&lt;p&gt;实验室里测量积雪吸声，常用的办法是阻抗管：把雪样装进管子，从一头播放已知频率的声音，测另一头反射回来多少。一项在喜马拉雅山区用63到6300赫兹范围做的测量发现：频率低于1千赫兹时，雪的平均吸声系数不到0.4；高于1千赫兹时，能到0.85左右。另一组把雪样孔隙率控制在46%到90%之间的研究也显示，新雪的吸声表现接近玻璃棉，压实的雪则弱得多。&lt;/p&gt;
+&lt;p&gt;换成日常语言：雪对尖锐、短波的高频声&amp;quot;胃口很好&amp;quot;，对低沉、长波的低频声却不太管。高频声波长短，钻进雪粒之间那些细小的孔隙后反复碰撞、摩擦，能量很快耗成热；低频声波长长，绕开这些孔隙继续传。所以雪后你仍能听见远处车流的低频轰鸣，近处高频率的细碎声响却被悄悄削掉。所谓的&amp;quot;安静&amp;quot;，其实是声音里的高音被拿走了。&lt;/p&gt;
+&lt;h2&gt;最安静的时刻，其实很短&lt;/h2&gt;
+&lt;p&gt;雪的吸声能力还有&amp;quot;保质期&amp;quot;。新落的干雪里，冰晶搭出蓬松的骨架，孔隙率可以接近90%，密度低到每立方米90公斤左右，这时它的吸声能力接近玻璃棉。可一旦雪被踩实、被车轮压过，或者回暖变湿、结成冰壳，孔隙被挤掉，密度升到每立方米四百公斤上下，吸声能力就大幅下降——研究者形容，这时的雪更像一层小玻璃珠。&lt;/p&gt;
+&lt;p&gt;这意味着，最深的那种寂静往往出现在雪刚停、还没被扰动的那几个小时。第二天雪面被踩出脚印、太阳一晒开始融化，安静感就会明显退去。同样是下雪，干冷的北方雪和湿冷的南方雪，声学效果也不完全一样。&lt;/p&gt;
+&lt;h2&gt;别把&amp;quot;反射少了&amp;quot;当成&amp;quot;声源没了&amp;quot;&lt;/h2&gt;
+&lt;p&gt;还有一层变化来自地面。未下雪时，水泥、石板、冻土这些硬表面会把声音反射回来，让环境里多出许多反射声；雪盖住地面后，高频反射被削弱，声音不容易在近处来回弹。于是远处的声源听起来更&amp;quot;干&amp;quot;、更远，环境显得空旷。但雪不是隔音墙：它改变的是声音在传播途中被吸收和反射的多少，不是声源本身。旁边有施工、有汽车经过，该吵还是吵，只是少了些回响。&lt;/p&gt;
+&lt;p&gt;下次雪后散步，不妨做个小实验：先在松软的雪上走几步，听那种轻微的&amp;quot;吱呀&amp;quot;，再到被踩实的地方跺一脚，声音会脆得多。你会发现，雪后的世界并没有按下静音键，它只是换掉了声音的颜色——高频的毛边被磨平，剩下的低音让街道显得格外空荡。这种安静是有条件的、会随时间变化的，正因如此，才值得在雪停的第一时间出去听一听。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜云的本质是什么？为什么白色的云不容易下雨，而黑色的云容易下雨？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-fb25729129.md</link>
+      <guid isPermaLink="false">冷知识:fb25729129</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/ab796fa034.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/ab796fa034.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;晴天抬头，云是白的，松蓬蓬像一团棉花；变天之前，云变成灰黑色，压得很低。老一辈看云识天气，靠的就是这点颜色差别。可云的颜色和下雨之间，究竟是什么关系？ 云是飘在空中的小水滴和小冰晶 云不是一团气体，也不是水汽本身——水汽是看不见的。云由无数直径微米级的小水滴和／或小冰晶组成，它们漂浮在空中，整体轮廓就是我们看到的云形。地面水汽上升到高空冷却，围绕尘埃、盐粒等凝结核形成小水滴，聚集成云；这些小颗粒又轻又小，配合上升气流，可以长时间不掉下来。 白云发白，是散射把阳光还给了你 可见光的波长和云滴尺度相近，这时发生的主要是米氏散射：各种颜色的光被比较均等地散射到&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/ab796fa034.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;晴天抬头，云是白的，松蓬蓬像一团棉花；变天之前，云变成灰黑色，压得很低。老一辈看云识天气，靠的就是这点颜色差别。可云的颜色和下雨之间，究竟是什么关系？&lt;/p&gt;
+&lt;h2&gt;云是飘在空中的小水滴和小冰晶&lt;/h2&gt;
+&lt;p&gt;云不是一团气体，也不是水汽本身——水汽是看不见的。云由无数直径微米级的小水滴和／或小冰晶组成，它们漂浮在空中，整体轮廓就是我们看到的云形。地面水汽上升到高空冷却，围绕尘埃、盐粒等凝结核形成小水滴，聚集成云；这些小颗粒又轻又小，配合上升气流，可以长时间不掉下来。&lt;/p&gt;
+&lt;h2&gt;白云发白，是散射把阳光还给了你&lt;/h2&gt;
+&lt;p&gt;可见光的波长和云滴尺度相近，这时发生的主要是米氏散射：各种颜色的光被比较均等地散射到各个方向，混在一起进入眼睛，云就显得白。薄薄的云，阳光容易穿透，看到的自然也亮。&lt;/p&gt;
+&lt;p&gt;云变厚时，情况不同了。阳光从上方进入，在云里被反复散射和吸收，能穿过云底、到达观察者眼中的光少了很多，云底就显灰甚至发黑。太阳的位置、观察角度、背景是蓝天还是白云，也会影响观感。所以&amp;quot;黑云&amp;quot;首先是&amp;quot;厚云&amp;quot;&amp;quot;光透不过来&amp;quot;的视觉表现，而不是云里有什么黑色物质。&lt;/p&gt;
+&lt;h2&gt;白云难下雨，黑云容易下雨，是有条件的经验&lt;/h2&gt;
+&lt;p&gt;下雨光有云还不够。云滴要长到足够大，大到上升气流托不住、能一路落到地面，才会成为雨滴。长大主要靠两条路：小水滴之间碰撞合并；或者在冰相过程中，冰晶长大后再融化。晴天常见的淡积云，云层薄、水滴小、生命史短，粒子来不及长到能落地，所以不容易下雨。&lt;/p&gt;
+&lt;p&gt;发展旺盛的积雨云则不同：云体厚、含水量大、上升气流强，水滴和冰晶在里面反复碰并，长成大雨滴后落下，常常伴随雷雨。厚云看起来发黑，恰好是&amp;quot;云里路程长、水滴冰晶多&amp;quot;的外部标志，所以它和降雨常常结伴出现。&lt;/p&gt;
+&lt;p&gt;但要说清楚：黑不是降雨的原因，只是厚的表现。乌云也可能只打雷不下雨，或者雨落在别处；白云在合适条件下也能产生降水，比如高层云连续的细雨，或者云底被照亮时看着并不黑。&amp;quot;天黄有雨&amp;quot;之类的说法，可能与空气中的尘埃、低层云和夕阳光线有关，但只能当参考，不能当预报。&lt;/p&gt;
+&lt;h2&gt;出门时怎么用这点经验&lt;/h2&gt;
+&lt;p&gt;抬头看云，白而薄、边缘清楚的，多半是安稳天气；灰黑而低沉、底部不断翻滚的，值得多带一把伞。看云是生活智慧，可它给的是概率，不是结论——真正靠得住的，还是当天的天气预报。&lt;/p&gt;
+&lt;p&gt;这里用到的散射名词也值得分清：天空蓝主要是瑞利散射，发生在远小于光波长的气体分子上，对短波更偏爱；云滴大小与可见光波长相近，米氏散射对各种颜色一视同仁，所以云是白的，天是蓝的。两者机制不同，别把&amp;quot;天蓝&amp;quot;和&amp;quot;云白&amp;quot;笼统归到一条原因上。顺带一提，早晚的云会变黄变红，是阳光先被大气染了色，云只负责把收到的光还给你。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
+      <title>冷知识科普｜在一个温度相同的环境中，不同的东西为什么摸起来温度不一样？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-0696fdbbc1.md</link>
+      <guid isPermaLink="false">冷知识:0696fdbbc1</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fe1f798b9a.jpg</poster>
+      <description>&lt;p&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fe1f798b9a.jpg" alt="" /&gt;&lt;/p&gt;&lt;p&gt;在同一个房间放了一夜的金属门把手和木门框，温度计测出来几乎是同一个读数。可手一碰，一个凉得扎手，一个温吞吞。很多人把这解释成&amp;amp;quot;金属温度更低&amp;amp;quot;，其实真正的差别发生在接触的那一瞬间，而且只持续短短几秒。把这件事拆开看，会得到一个比&amp;amp;quot;导热快&amp;amp;quot;更完整的答案。 碰上的一瞬间，界面温度就已经定了 手和物体接触时，并不是&amp;amp;quot;手读出了物体的温度&amp;amp;quot;，而是两个温度不同的物体贴在一起，接触面迅速达到一个介于两者之间的温度。皮肤里的冷觉、热觉感受器感知的，主要就是这个接触界面温度以及它变化的速度。 这个界面温度偏向谁，取&lt;/p&gt;</description>
+      <content:encoded>&lt;figure&gt;&lt;img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fe1f798b9a.jpg" alt="" /&gt;&lt;/figure&gt;
+&lt;p&gt;在同一个房间放了一夜的金属门把手和木门框，温度计测出来几乎是同一个读数。可手一碰，一个凉得扎手，一个温吞吞。很多人把这解释成&amp;quot;金属温度更低&amp;quot;，其实真正的差别发生在接触的那一瞬间，而且只持续短短几秒。把这件事拆开看，会得到一个比&amp;quot;导热快&amp;quot;更完整的答案。&lt;/p&gt;
+&lt;h2&gt;碰上的一瞬间，界面温度就已经定了&lt;/h2&gt;
+&lt;p&gt;手和物体接触时，并不是&amp;quot;手读出了物体的温度&amp;quot;，而是两个温度不同的物体贴在一起，接触面迅速达到一个介于两者之间的温度。皮肤里的冷觉、热觉感受器感知的，主要就是这个接触界面温度以及它变化的速度。&lt;/p&gt;
+&lt;p&gt;这个界面温度偏向谁，取决于一种叫&amp;quot;热感受率&amp;quot;的材料性质，物理上写作 √(kρc)：k是导热率，ρ是密度，c是比热容。普渡大学的教学资料给过一个直观数字：钢的热感受率大约是木材的35倍。这意味着，手碰钢时，接触面温度会紧跟钢的温度，皮肤的热量被迅速带走；碰木头时，接触面很快被手焐到接近皮肤温度，热量流走的速度慢下来。所以凉的不是钢&amp;quot;更冷&amp;quot;，而是你的手指在它表面降温更快。&lt;/p&gt;
+&lt;h2&gt;再摸久一点，感觉会反过来变&lt;/h2&gt;
+&lt;p&gt;这里有个容易被忽略的细节：热感受率决定的是刚接触那几秒的感觉，随后还有时间维度。木头、塑料这类不良导体，紧贴皮肤的一薄层很快升温，和手之间的温差变小，继续吸热的速度随之下降；金属则能源源不断地把接触点吸收的热量传到内部，长时间保持&amp;quot;吸热状态&amp;quot;。&lt;/p&gt;
+&lt;p&gt;所以同一块金属，轻轻一碰觉得冰凉，握住十几秒后反而没那么凉了——这不是金属变暖，是接触面附近的热流慢下来了。反过来，如果物体比手热，方向就完全颠倒：夏天汽车里的金属安全带扣、被太阳晒过的扶手，一碰就烫，比同温度的塑料座椅烫得多，因为它们把热量灌进皮肤的速度也快。这也是为什么烫伤常发生在金属件上。&lt;/p&gt;
+&lt;h2&gt;为什么不能说&amp;quot;导热率决定一切&amp;quot;&lt;/h2&gt;
+&lt;p&gt;很多科普只说&amp;quot;金属导热快&amp;quot;，其实不够准确。导热率k只管热量在材料内部传得多快；真正决定接触瞬间界面温度的，是把导热率、密度、比热容一起算进去的热感受率。物理学里还有个相关但不同的量叫热扩散率，描述温度在材料内部拉平的速度。两者都参与&amp;quot;摸起来什么感觉&amp;quot;，却不能互相替代。一块轻的泡沫和一块致密的石材，导热率可能相近，触感却差很远，原因就在这里。&lt;/p&gt;
+&lt;p&gt;另外，表面是否潮湿、接触面积多大、手刚从冷水里还是热水里拿出来、皮肤血液循环如何，都会改变结果。要比较两样东西的真实温度，得让它们在同一个环境里放够久，再用温度计测；手适合回答的是&amp;quot;我的热量正在以多快的速度流走&amp;quot;，不是&amp;quot;它到底几度&amp;quot;。&lt;/p&gt;
+&lt;p&gt;下次再遇到&amp;quot;温度计说一样、手感却不一样&amp;quot;，别急着怀疑温度计——那一瞬间的凉，是热量流动写在你皮肤上的字，几秒之后就会改写。冬天门口的金属把手比木门凉，夏天的瓷砖地比地毯凉，床垫上翻身时那一侧凉，都是同一个机制在起作用。&lt;/p&gt;</content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+
+    <item>
       <title>冷知识科普｜不透明的磨砂玻璃为什么贴上胶带就变透明了？</title>
       <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/%E5%86%B7%E7%9F%A5%E8%AF%86_%E5%86%B7%E7%9F%A5%E8%AF%86%E7%A7%91%E6%99%AE%EF%BD%9C%E4%B8%8D%E9%80%8F%E6%98%8E%E7%9A%84%E7%A3%A8%E7%A0%82%E7%8E%BB%E7%92%83%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B4%B4%E4%B8%8A%E8%83%B6%E5%B8%A6%E5%B0%B1%E5%8F%98%E9%80%8F%E6%98%8E%E4%BA%86_256286c150.md</link>
       <guid isPermaLink="false">冷知识:256286c150</guid>
