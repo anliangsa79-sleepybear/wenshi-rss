@@ -1,5 +1,155 @@
 [
   {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_01_黑洞附近粒子能否超光速.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜黑洞能把粒子加速到超光速吗？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:388b925c57",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_388b925c57.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_388b925c57.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_02_薛定谔的猫是什么意思.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜薛定谔的猫想说明什么？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:0f936a69b0",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_0f936a69b0.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_0f936a69b0.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_03_什么是量子纠缠.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子纠缠是什么？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:06afe127d7",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_06afe127d7.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_06afe127d7.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_04_纠缠能否传递能量.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜纠缠能瞬间传递能量吗？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:d3e6554770",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_d3e6554770.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_d3e6554770.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_05_量子计算原理通俗解释.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子计算怎样工作？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:ee77ad390d",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_ee77ad390d.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_ee77ad390d.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_06_量子比特和干涉.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子比特和干涉是什么？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:ed0ce30eaf",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_ed0ce30eaf.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_ed0ce30eaf.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_07_电子能级跃迁.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜电子跃迁为何不经过中间能级？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:3a68fc7568",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_3a68fc7568.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_3a68fc7568.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_08_夸克色荷.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜夸克为什么有“颜色”？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:2e4ff66884",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_2e4ff66884.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_2e4ff66884.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_09_量子通信绝对保密.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子通信真能绝对保密吗？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:5d493334d4",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_5d493334d4.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_5d493334d4.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_10_量子力学与相对论矛盾点.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子力学与相对论矛盾在哪？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:222dbf3f32",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_222dbf3f32.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_222dbf3f32.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_11_量子如何过渡到经典.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子世界如何变成经典世界？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:d65977172d",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_d65977172d.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_d65977172d.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_12_测量前如何知道状态不确定.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜测量前如何判断量子状态？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:8d8894cecf",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_8d8894cecf.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_8d8894cecf.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_13_相对论量子力学应用.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子力学和相对论有何应用？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:80a757e12b",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_80a757e12b.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_80a757e12b.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_14_爱因斯坦玻尔争论.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜爱因斯坦与玻尔谁说服了谁？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:77722f4e34",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_77722f4e34.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_77722f4e34.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-15_15_量子通信能否杜绝破解.md",
+    "source": "cold-knowledge/2026-12-15",
+    "title": "冷知识科普｜量子通信能杜绝破解吗？",
+    "category": "冷知识科普",
+    "guid": "冷知识科普:12a86e8978",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/2026-12-15_12a86e8978.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2026-12-15_12a86e8978.jpg",
+    "pubDate": "2026-12-15T00:00:00.000Z"
+  },
+  {
     "sourceFile": "/Users/samuelan/Downloads/自研小工具/冷知识/文章试稿/2026-12-14_09_黑洞会不会变成其他天体.md",
     "source": "冷知识/2026-12-14_09_黑洞会不会变成其他天体.md",
     "title": "冷知识科普｜大恒星死亡后会形成黑洞，那么黑洞会不会死亡并形成其他天体？",
