@@ -10964,5 +10964,178 @@
       "duplicateParagraphs": 0,
       "hasMainImage": true
     }
-  ]
+  ],
+  "latestBatch": {
+    "date": "2026-12-18",
+    "count": 15,
+    "imageCount": 45,
+    "imageValidation": "15/15 passed",
+    "batchReport": [
+      {
+        "title": "《刀塔2》（Dota 2）：单排选好位置后，转线时怎样把搭档交接清楚",
+        "guid": "游戏攻略:32e1afce90",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-单排与组队沟通.md",
+        "bodyChars": 3778,
+        "paragraphCount": 36,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：第一笔金币怎么花？先算清线上补给何时能用",
+        "guid": "游戏攻略:7349304537",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-开局资源投入.md",
+        "bodyChars": 3642,
+        "paragraphCount": 36,
+        "headingCount": 15,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：段位卡住时，先分开看评级变化和回放里的判断",
+        "guid": "游戏攻略:e202108cea",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-段位与机制检查.md",
+        "bodyChars": 3731,
+        "paragraphCount": 36,
+        "headingCount": 16,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：回归旧账号，先核对匹配提示和常用英雄的变化",
+        "guid": "游戏攻略:ee9dd4c0db",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-回坑账号检查.md",
+        "bodyChars": 3827,
+        "paragraphCount": 37,
+        "headingCount": 15,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：回线总绕路，先用阵营地标核对地面与传送路线",
+        "guid": "游戏攻略:b1e35d6f6d",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-地图路线复认.md",
+        "bodyChars": 3995,
+        "paragraphCount": 39,
+        "headingCount": 15,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：技能点和金币都紧张时，怎样安排下一次成长",
+        "guid": "游戏攻略:c1eca9efe3",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-资源与升级顺序.md",
+        "bodyChars": 3598,
+        "paragraphCount": 34,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：技能亮着却用不顺，先查法力、栏位和物品到手时间",
+        "guid": "游戏攻略:36f78b621e",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-技能与装备搭配.md",
+        "bodyChars": 3688,
+        "paragraphCount": 36,
+        "headingCount": 16,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：上线时间有限，先看英雄挑战条件再决定打几场",
+        "guid": "游戏攻略:2e9c1beaf3",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-每日任务与时间分配.md",
+        "bodyChars": 3888,
+        "paragraphCount": 36,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：团战集合后还在错拍，复盘谁的技能和状态没有跟上",
+        "guid": "游戏攻略:5d36bdcae6",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-关键团战协作.md",
+        "bodyChars": 3630,
+        "paragraphCount": 37,
+        "headingCount": 15,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《刀塔2》（Dota 2）：选人时看队伍缺什么，先把位置和英雄池对应起来",
+        "guid": "游戏攻略:4a816ecd9b",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Dota2-队伍角色选择.md",
+        "bodyChars": 3768,
+        "paragraphCount": 35,
+        "headingCount": 15,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《赛博朋克2077》（Cyberpunk 2077）：接到高难委托后，先从日志和义体容量判断准备是否够用",
+        "guid": "游戏攻略:e88f42c018",
+        "source": "游戏攻略/2026-12-18/2026-12-18-赛博朋克2077-高难目标观察.md",
+        "bodyChars": 3853,
+        "paragraphCount": 36,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《文明6》（Sid Meier’s Civilization VI）：城市人口长得慢，先查住房、食物和宜居度",
+        "guid": "游戏攻略:997869fa42",
+        "source": "游戏攻略/2026-12-18/2026-12-18-文明6-高难城市规划.md",
+        "bodyChars": 3804,
+        "paragraphCount": 36,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《星际战甲》（Warframe）：星图节点点不开，沿枢纽任务找出缺少的一步",
+        "guid": "游戏攻略:baa54454aa",
+        "source": "游戏攻略/2026-12-18/2026-12-18-星际战甲-星图推进.md",
+        "bodyChars": 3861,
+        "paragraphCount": 36,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《星露谷物语》（Stardew Valley）：社区中心缺项太多，按季节和取得方式排一张清单",
+        "guid": "游戏攻略:b0f3789784",
+        "source": "游戏攻略/2026-12-18/2026-12-18-星露谷物语-社区中心规划.md",
+        "bodyChars": 3714,
+        "paragraphCount": 36,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      },
+      {
+        "title": "《Rust》（Rust）：开荒小基地怎样选址？先算工具柜维护和日常往返",
+        "guid": "游戏攻略:a6f8dcb76b",
+        "source": "游戏攻略/2026-12-18/2026-12-18-Rust-开荒基地与维护.md",
+        "bodyChars": 3717,
+        "paragraphCount": 36,
+        "headingCount": 14,
+        "imageCount": 3,
+        "duplicateParagraphs": 0,
+        "hasMainImage": true
+      }
+    ]
+  }
 }
