@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T06:20:56.926Z",
+  "generatedAt": "2026-12-19T09:45:55.168Z",
   "vertical": "冷知识",
-  "itemCount": 440,
+  "itemCount": 455,
   "errorCount": 1,
   "warningCount": 1,
   "p1ErrorCount": 0,
@@ -277,6 +277,171 @@
     "冷知识科普｜为什么煮鸡蛋时蛋壳有时会裂？不是鸡蛋“怕热”"
   ],
   "items": [
+    {
+      "title": "冷知识科普｜飞机早已飞远，为何地面才听到一声巨响？",
+      "guid": "冷知识:c1d0a9fdeb",
+      "source": "冷知识/2026-12-19_04_音爆为何晚到.md",
+      "bodyChars": 1225,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜钢化玻璃中间结实，边缘为何更怕碰撞？",
+      "guid": "冷知识:0d69099304",
+      "source": "冷知识/2026-12-19_02_钢化玻璃为何怕碰边.md",
+      "bodyChars": 1339,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜隔着千里打电话，声音怎样传到对方耳边？",
+      "guid": "冷知识:153c29e806",
+      "source": "冷知识/2026-12-19_05_电话如何传声.md",
+      "bodyChars": 1102,
+      "paragraphCount": 10,
+      "headingCount": 3,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜红色激光点里为何有许多小红点在闪动？",
+      "guid": "冷知识:7fc3996e5b",
+      "source": "冷知识/2026-12-19_14_激光光点里的红色颗粒.md",
+      "bodyChars": 1147,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜激光为何能成像也能切割？关键差别在哪里",
+      "guid": "冷知识:a4d2b4ca84",
+      "source": "冷知识/2026-12-19_13_激光成像与切割差在哪.md",
+      "bodyChars": 1386,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜空瓶一吹为何有音高？共鸣腔怎样增强声音",
+      "guid": "冷知识:9e68061ec7",
+      "source": "冷知识/2026-12-19_10_空瓶共鸣为何有音高.md",
+      "bodyChars": 1243,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜两股声波能互相抵消吗？安静的范围有多大",
+      "guid": "冷知识:e6d40dc3dd",
+      "source": "冷知识/2026-12-19_11_声波抵消能治理噪声吗.md",
+      "bodyChars": 1459,
+      "paragraphCount": 12,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜两辆车拔河谁能拉动谁？马力还要看抓地力",
+      "guid": "冷知识:5eec31109e",
+      "source": "冷知识/2026-12-19_03_两辆车拔河看什么.md",
+      "bodyChars": 1219,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜麦克风怎样把人声变成电信号，声音又为何变大？",
+      "guid": "冷知识:80a52a883c",
+      "source": "冷知识/2026-12-19_08_麦克风怎样转换和放大.md",
+      "bodyChars": 1242,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜手机录下的自己为何变了声？骨头也在传声",
+      "guid": "冷知识:34295a14f9",
+      "source": "冷知识/2026-12-19_06_录音里的自己为何陌生.md",
+      "bodyChars": 1135,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜水看起来压不动，压力足够大时体积会变吗？",
+      "guid": "冷知识:dc8442a08c",
+      "source": "冷知识/2026-12-19_01_水在高压下会变小吗.md",
+      "bodyChars": 1299,
+      "paragraphCount": 10,
+      "headingCount": 3,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜顺风时声音跑得更快吗？要看从哪里计时",
+      "guid": "冷知识:c8dc738132",
+      "source": "冷知识/2026-12-19_09_顺风声速怎样变化.md",
+      "bodyChars": 1184,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜响指那声脆响从哪来？手指间的摩擦有多重要",
+      "guid": "冷知识:5e90763450",
+      "source": "冷知识/2026-12-19_07_响指为何能打响.md",
+      "bodyChars": 1069,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜验钞灯泛着紫光，照出的亮色从哪里来？",
+      "guid": "冷知识:2006aec0e0",
+      "source": "冷知识/2026-12-19_15_验钞灯的紫光与荧光.md",
+      "bodyChars": 1196,
+      "paragraphCount": 11,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜只靠耳朵找声音，为什么有时会把前后听反？",
+      "guid": "冷知识:0fb210fdcb",
+      "source": "冷知识/2026-12-19_12_耳朵定位为何会听反.md",
+      "bodyChars": 1383,
+      "paragraphCount": 12,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
     {
       "title": "冷知识科普｜大货车刚停稳，为何常听见一声长长的放气？",
       "guid": "冷知识:4a8b10b136",
