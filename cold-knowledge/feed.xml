@@ -9,9 +9,504 @@
     <atom:link href="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml" rel="self" type="application/rss+xml" />
     <description>冷知识 RSS：轻量科普与日常冷知识，包含文章正文和配图。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:45:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:05:52 GMT</lastBuildDate>
     <generator>垂类 RSS Builder</generator>
     <item>
+      <title>冷知识科普｜打火机一按就冒电火花，电从哪里来？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-d759474443.md</link>
+      <guid isPermaLink="false">冷知识:d759474443</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/11c0b2259d.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/11c0b2259d.jpg" alt="" /></p><p>有些打火机按下去会发出清脆的咔哒声，随后出现短促火花。它们使用压电点火，手指施加的机械作用让压电材料发生形变，产生瞬时电压。 晶体受力会发生什么 某些晶体的内部结构缺少特定的对称性。受到机械应力时，正负电荷的相对分布会改变，材料表面可以出现电势差。这种机械作用与电学响应之间的联系叫压电效应。 压电材料包括一些天然晶体和人工制成的陶瓷。实际器件的响应与材料种类、受力方向和形变速度等有关。压电材料受力变化时能产生电信号，传感器也会利用这一性质。 为什么会出现火花 点火器内部的机械结构使压电元件受到短时作用，产生较高的瞬时电压。电压使间隙中的电场增强，在合适条</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/11c0b2259d.jpg" alt="" /></figure>
+<p>有些打火机按下去会发出清脆的咔哒声，随后出现短促火花。它们使用压电点火，手指施加的机械作用让压电材料发生形变，产生瞬时电压。</p>
+<h2>晶体受力会发生什么</h2>
+<p>某些晶体的内部结构缺少特定的对称性。受到机械应力时，正负电荷的相对分布会改变，材料表面可以出现电势差。这种机械作用与电学响应之间的联系叫压电效应。</p>
+<p>压电材料包括一些天然晶体和人工制成的陶瓷。实际器件的响应与材料种类、受力方向和形变速度等有关。压电材料受力变化时能产生电信号，传感器也会利用这一性质。</p>
+<h2>为什么会出现火花</h2>
+<p>点火器内部的机械结构使压电元件受到短时作用，产生较高的瞬时电压。电压使间隙中的电场增强，在合适条件下，空气短暂电离并形成放电通道，看到的火花由此出现。</p>
+<p>火花释放的能量来自按压时输入的机械能，并经过器件转换。高电压和持续的大电流是不同的概念。一次短促放电可以有较高电压，传递的总电荷和能量仍然有限。</p>
+<h2>为什么按得很慢也会咔哒一下</h2>
+<p>一些压电点火机构先通过机械结构积累弹性势能，再在某个时刻释放，使压电元件受到较快的作用。手指缓慢按动时，内部仍可能出现短时冲击，因此火花常与咔哒声接近同时出现。</p>
+<p>不同点火产品使用的方式并不相同。有些依靠电池供电的电路产生高压，还有些使用其他点火结构。观察外壳很难确定内部原理，应以产品说明为准。</p>
+<h2>高电压为何只出现一瞬间</h2>
+<p>压电元件受到变化的力时，内部极化状态随之改变。连接到外部电路后，电荷会重新分布。点火器利用短时机械作用获得电压脉冲，脉冲的幅度和持续时间与器件结构、电路负载等有关。 空气在通常条件下不容易导电。电场足够强时，气体中的少量自由电荷可以参与进一步电离，形成短暂放电。放电发生后，局部电压和电场随之变化，火花也就很快消失。点火所需的条件还与周围气体和环境有关。 传感器利用压电效应时，常读取很小的电信号来反映振动或压力变化。点火装置关注的是瞬时放电。两种用途都涉及机械量与电学响应之间的转换，器件设计和使用条件各不相同。</p>
+<h2>压电效应还有哪些用途</h2>
+<p>压力传感器、某些振动拾取装置也利用受力产生电信号。反过来，给合适的压电材料施加电场，材料还会发生微小形变，精密执行器和一些声学器件会利用这种响应。</p>
+<p>日常点火时，火花出现得很短。了解机械能、材料极化和放电之间的转换，就能理解为什么有些产品无需电池也能产生瞬时电火花。点火器应按说明使用，避免拆开或接触其放电部位。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>威斯康星大学麦迪逊分校，Piezoelectricity——https://education.mrsec.wisc.edu/piezoelectricity/</li>
+<li>奥柏林学院，Piezoelectric Sparker——https://www2.oberlin.edu/physics/catalog/demonstrations/em/piezoelectricity.html</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜带电的梳子靠近纸屑，纸屑为何会跳起来？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-7bea89ab6c.md</link>
+      <guid isPermaLink="false">冷知识:7bea89ab6c</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fac470afec.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fac470afec.jpg" alt="" /></p><p>用过的塑料梳子靠近细小纸屑，纸屑有时会跳向梳子。纸屑原本可能整体呈电中性，仍能受到电力。带电物周围的电场会改变纸屑内部电荷的分布，产生可观察的吸引。 中性物体里也有电荷 普通物质由原子和分子组成，其中含有带正电和负电的部分。整体中性表示总电荷相抵，并不意味着内部没有电荷。电场作用下，电荷的分布可以发生细微变化。 在导体里，一部分电荷能较自由地移动。绝缘材料中的电荷移动范围较小，原子和分子的电荷分布也可能略微偏移。这样的电荷分布变化常被称为极化。 为什么靠近的一侧更重要 带电物靠近纸屑后，纸屑靠近它的一侧往往出现相对较多的异号电荷效应，远侧出现相反的分布。</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/fac470afec.jpg" alt="" /></figure>
+<p>用过的塑料梳子靠近细小纸屑，纸屑有时会跳向梳子。纸屑原本可能整体呈电中性，仍能受到电力。带电物周围的电场会改变纸屑内部电荷的分布，产生可观察的吸引。</p>
+<h2>中性物体里也有电荷</h2>
+<p>普通物质由原子和分子组成，其中含有带正电和负电的部分。整体中性表示总电荷相抵，并不意味着内部没有电荷。电场作用下，电荷的分布可以发生细微变化。</p>
+<p>在导体里，一部分电荷能较自由地移动。绝缘材料中的电荷移动范围较小，原子和分子的电荷分布也可能略微偏移。这样的电荷分布变化常被称为极化。</p>
+<h2>为什么靠近的一侧更重要</h2>
+<p>带电物靠近纸屑后，纸屑靠近它的一侧往往出现相对较多的异号电荷效应，远侧出现相反的分布。近侧受到的吸引和远侧受到的排斥都存在。电力通常随距离增大而减弱，合力便可能指向带电物。</p>
+<p>这个解释同时适用于正电和负电的物体。外来电荷换了符号，纸屑的极化方向也随之改变。只看纸屑被吸引，无法判断梳子带的是哪一种电荷。</p>
+<h2>接触以后会怎样</h2>
+<p>纸屑碰到带电物时，部分电荷可能转移。纸屑若获得与梳子相同符号的净电荷，随后可能受到排斥。纸屑的材料、湿度和接触状况会影响转移过程，有时它也会黏在表面。</p>
+<p>纸屑能否跳起来，还取决于重量、地面的黏附和空气运动。较大的纸片即使受到电力，也可能因重量或接触条件而不明显移动。观察结果需要把这些作用一起考虑。</p>
+<h2>为什么同一把梳子有时吸不动纸</h2>
+<p>电力随距离变化，纸屑距离较远时，极化引起的合力可能很小。靠近后，电场在纸屑范围内的变化更明显，纸屑才可能克服重力和与桌面的黏附。纸张潮湿时，表面电荷的移动和消散也可能改变。 物体大小还会影响观察。大片纸的质量、弯曲程度和接触面积都与小纸屑不同，即使受到电力，也未必会整体跳起来。纸屑的形状和初始位置不同，动作可能先转动再靠近带电物。 极化时，总电荷可以保持不变。若发生接触和电荷转移，总电荷才可能改变。把接触前后的两个阶段分开观察，有助于理解为什么纸屑有时靠近后又离开。</p>
+<p>电力大小和重量也要一起看。纸屑贴到桌面时，除了重力，还有接触处的黏附作用。电力足以改变纸屑的受力状态后，它可能先翘起一角，再向梳子移动。这个过程中纸屑形状和距离不断变化，受力也随之改变。</p>
+<h2>为什么轻小物体容易看见变化</h2>
+<p>细小纸屑的重量较小，电力在合力中更容易占到明显比例。距离变化会迅速改变局部电场，靠近时纸屑的动作可能突然变得明显。</p>
+<p>从远处靠近纸屑，直到接触后的变化，可以看到极化、吸引与可能的电荷转移依次发生。纸屑最初是否带净电荷，和它能否受到带电物吸引，是两个需要分别判断的问题。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>OpenStax，Conductors, Insulators, and Charging by Induction——https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction</li>
+<li>OpenStax，Molecular Model of a Dielectric——https://openstax.org/books/university-physics-volume-2/pages/8-5-molecular-model-of-a-dielectric</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜地铁站检查瓶装液体，仪器能直接认出里面是什么吗？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-9bc1fd2d25.md</link>
+      <guid isPermaLink="false">冷知识:9bc1fd2d25</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/82a9fb7906.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/82a9fb7906.jpg" alt="" /></p><p>进地铁站时，工作人员有时会请乘客配合检查随身带的瓶装液体。瓶子外观相似，里面的液体却可能有不同性质。仪器究竟依据什么作判断，取决于设备型号和检查流程。仅看机器外形，很难知道它能测量哪些量。 液体可以用哪些量描述 密度表示单位体积的质量。水、油和其他液体在相同温度下可能有不同密度。电导率描述材料传导电流的能力，介电性质反映材料在电场作用下的响应。温度、成分和浓度变化，都可能改变这些量。 实验室还可以观察物质对不同波长光的吸收。许多分子有各自的光谱特征，混合物的表现则受各成分共同影响。几种测量各有适用条件，同一种液体也能用多种物理量来描述。 测得一个数值意味</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/82a9fb7906.jpg" alt="" /></figure>
+<p>进地铁站时，工作人员有时会请乘客配合检查随身带的瓶装液体。瓶子外观相似，里面的液体却可能有不同性质。仪器究竟依据什么作判断，取决于设备型号和检查流程。仅看机器外形，很难知道它能测量哪些量。</p>
+<h2>液体可以用哪些量描述</h2>
+<p>密度表示单位体积的质量。水、油和其他液体在相同温度下可能有不同密度。电导率描述材料传导电流的能力，介电性质反映材料在电场作用下的响应。温度、成分和浓度变化，都可能改变这些量。</p>
+<p>实验室还可以观察物质对不同波长光的吸收。许多分子有各自的光谱特征，混合物的表现则受各成分共同影响。几种测量各有适用条件，同一种液体也能用多种物理量来描述。</p>
+<h2>测得一个数值意味着什么</h2>
+<p>测量仪器把物理变化转换成读数。需要给出类别或状态提示的设备，还会按其设计将测量结果与参照信息比较。提示的含义和适用条件要以产品说明及现场流程为准。读数带有误差，容器、温度和周围环境也可能影响测量。实验室通常会用已知样品校准仪器，并记录测量条件，才能比较不同时间的结果。</p>
+<p>一个读数与某种常见液体接近，未必足以确定它的全部成分。不同物质可能在某个量上接近，混合液的性质也会随比例改变。需要识别具体成分时，往往要结合其他检测方法和专业分析。</p>
+<h2>为什么现场还需要人工配合</h2>
+<p>公共交通使用的设备需要适应现场条件，具体功能与判定方式由产品设计和管理流程决定。有些产品可以在不打开容器的情况下进行检查，适用范围仍应以设备说明和现场规定为准。</p>
+<p>工作人员还要结合实际情况完成核验。仪器给出的提示需要按现场流程处理，乘客遇到不清楚的要求时可以询问工作人员。不同站点和设备的操作安排可能有差别。</p>
+<h2>读数和物质名称之间还有一步</h2>
+<p>假设在实验室比较两杯外观相同的液体，一杯含有溶解的盐，另一杯杂质较少。它们的电导率可能不同。若换成两种电导率相近的溶液，仅靠这个量就很难分清。光谱分析也需要结合测量条件和参照数据，混合物的解释通常更复杂。 这个例子说明测量可以提供线索。具体设备是否采用电学、光学或其他测量方式，需要查看该型号公开的技术说明。液位仪也能利用电容变化感知液面位置，测液位与识别液体成分是不同任务。不同用途的仪器即使都显示数字，数字的含义也可能相差很远。 现场设备的判读还要考虑适用范围和工作人员的规范流程。乘客无需根据机器外观推测内部结构，遇到提示时可以向工作人员说明情况并配合核验。</p>
+<h2>怎样理解仪器的判断</h2>
+<p>测量结果总有范围和不确定性。把仪器当成能隔着任何容器读出所有成分的装置，会高估它的能力。了解液体的密度、电学和光学性质，有助于理解为什么液体可以被测量，也能理解为什么现场判断需要规范程序。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>Nuctech，液体安全检查设备产品说明——https://nuctech.pl/en/products-and-solutions/products/other-products</li>
+<li>Texas Instruments，液位电容测量应用说明——https://www.ti.com/lit/an/slaae50a/slaae50a.pdf</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜冬天裤子为何噼啪带电？电荷从哪里来？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-1f0e91ff5e.md</link>
+      <guid isPermaLink="false">冷知识:1f0e91ff5e</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/3305e1c61d.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/3305e1c61d.jpg" alt="" /></p><p>冬天脱下外套，裤腿有时会贴着腿，摸门把手还会有一下轻微刺痛。衣物和身体上积累了电荷。它们在接触、摩擦和分离的过程中，表面电荷分布发生变化，形成了可以持续一段时间的静电。 衣料怎样带上电 不同材料的表面接触时，电荷可能在界面间转移。分开以后，一边可能多出一些负电荷，另一边出现相应的电荷不足。反复接触和分离会增加发生转移的机会。 常见解释会提到电子转移，实际过程也可能涉及离子和材料微粒。材料表面状态、接触压力和环境都可能影响结果。具体是哪一种微观过程占主导，需要结合材料和实验条件判断。 电荷为什么留在裤子上 许多纤维的导电性较弱，电荷不容易迅速移动到整个衣物</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/3305e1c61d.jpg" alt="" /></figure>
+<p>冬天脱下外套，裤腿有时会贴着腿，摸门把手还会有一下轻微刺痛。衣物和身体上积累了电荷。它们在接触、摩擦和分离的过程中，表面电荷分布发生变化，形成了可以持续一段时间的静电。</p>
+<h2>衣料怎样带上电</h2>
+<p>不同材料的表面接触时，电荷可能在界面间转移。分开以后，一边可能多出一些负电荷，另一边出现相应的电荷不足。反复接触和分离会增加发生转移的机会。</p>
+<p>常见解释会提到电子转移，实际过程也可能涉及离子和材料微粒。材料表面状态、接触压力和环境都可能影响结果。具体是哪一种微观过程占主导，需要结合材料和实验条件判断。</p>
+<h2>电荷为什么留在裤子上</h2>
+<p>许多纤维的导电性较弱，电荷不容易迅速移动到整个衣物或流向周围。衣料局部可能保留不同的电荷分布。裤子与座椅、外套或皮肤接触又分开时，这种分布还会变化。</p>
+<p>带电衣物与身体之间会出现电力，轻薄的布料可能因此贴近皮肤。人体和衣物都可能参与起电。只摸到一处静电，通常无法判断电荷最初在哪一次接触中转移。</p>
+<h2>冬天为何更明显</h2>
+<p>寒冷季节室内供暖后，空气有时比较干燥。材料表面的吸附水和环境湿度会影响电荷泄漏。表面较干时，部分材料上的电荷可以保留更久，反复接触又让电荷逐渐积累。</p>
+<p>衣服的层数、面料组合和活动方式也会改变接触过程。湿度较高时仍可能发生静电，只是某些情况下电荷消散得更快。不同材料的表现并不完全一样。</p>
+<h2>静电和插座里的电有什么不同</h2>
+<p>衣物上的静电常表现为电荷在表面暂时积累。人体碰到另一个电势不同的物体时，可能出现短时间的电荷转移。一次放电持续很短，感觉到的刺痛与电场、放电位置等条件有关。 插座供电涉及电源持续维持电势差，电流的时间和路径有很大影响。日常衣物静电与电源触电的风险条件不同。遇到电器外壳疑似漏电等情况，应停止使用并请专业人员检查。 湿度对不同材料的影响程度也不同。纤维表面的水分和污染物可能改变电荷泄漏速度，天然纤维与合成纤维的组合也会改变接触状态。只知道天气冷暖，难以预测每件衣服会积累多少电荷。</p>
+<h2>摸到金属时发生了什么</h2>
+<p>当人体与金属之间存在电势差，靠近时局部电场可能变强，空气发生短暂放电，听起来像轻轻一声响。放电所转移的电荷通常很少，人的感觉与放电条件有关。</p>
+<p>日常减少衣物静电，可以留意面料搭配和室内湿度，并依照衣物护理说明处理。冬天脱衣时听到的细小响声，常能追溯到表面反复接触和分离留下的电荷。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>OpenStax，Conductors, Insulators, and Charging by Induction——https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction</li>
+<li>OpenStax，电荷与静电章节总结——https://openstax.org/books/university-physics-volume-2/pages/5-summary</li>
+<li>奥克拉荷马大学，接触起电实验说明——https://www.nhn.ou.edu/~johnson/Education/Juniorlab/Coulomb/TriboElec_2004.pdf</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜冬天手机电量掉得快，回到暖屋又涨了？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-ad8be882ab.md</link>
+      <guid isPermaLink="false">冷知识:ad8be882ab</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/6cce33a866.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/6cce33a866.jpg" alt="" /></p><p>冬天在室外用手机，电量有时掉得特别快。回到暖和的屋里，屏幕上的百分比可能又回升一些。电池温度改变了内部反应和离子移动的条件，设备对剩余电量的估算也可能随之调整。 低温怎样影响电池 手机常用锂离子电池。电池工作时，离子在内部移动，电极发生相应的电化学反应。温度下降后，这些过程通常变慢，电池内部的阻抗可能增加。 同样的电流通过较大的内部阻抗时，端电压下降会更明显。手机突然需要较大功率时，电压可能接近设备允许的下限。管理系统可能限制部分功能，严重时设备会关机。 电量回升从哪里来 电池回暖后，内部过程的条件逐渐恢复。此前在低温和较大负载下难以释放的一部分电荷，可</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/6cce33a866.jpg" alt="" /></figure>
+<p>冬天在室外用手机，电量有时掉得特别快。回到暖和的屋里，屏幕上的百分比可能又回升一些。电池温度改变了内部反应和离子移动的条件，设备对剩余电量的估算也可能随之调整。</p>
+<h2>低温怎样影响电池</h2>
+<p>手机常用锂离子电池。电池工作时，离子在内部移动，电极发生相应的电化学反应。温度下降后，这些过程通常变慢，电池内部的阻抗可能增加。</p>
+<p>同样的电流通过较大的内部阻抗时，端电压下降会更明显。手机突然需要较大功率时，电压可能接近设备允许的下限。管理系统可能限制部分功能，严重时设备会关机。</p>
+<h2>电量回升从哪里来</h2>
+<p>电池回暖后，内部过程的条件逐渐恢复。此前在低温和较大负载下难以释放的一部分电荷，可能重新变得可用。管理系统也会根据新的温度和电压测量修正电量估计。</p>
+<p>屏幕显示的是估算的荷电状态。回升的百分比不代表电池凭空获得了能量。实际回升多少，还要看电池状态、温度变化和设备的估算方式。</p>
+<h2>为什么有时突然关机</h2>
+<p>电池带负载时的电压与静置后的电压不同。运行相机、通信或其他耗电较大的任务，可能让电流短时升高。低温和老化都会影响电池应对这种变化的能力。</p>
+<p>电压降到保护阈值时，设备可能关闭以保护电池。回到适宜温度后，部分设备能恢复运行。不同型号的电池和保护策略有差异，具体以产品说明为准。</p>
+<h2>低温和电池老化怎样区分</h2>
+<p>温度变化可能使电池的可用容量和输出能力暂时下降。电池回到适宜温度后，部分性能可能恢复。长期循环和日历老化则会使电池材料发生变化，容量衰减可能在温度恢复后继续存在。 两种过程还会相互影响。使用时间较长的电池内部阻抗可能已经增大，寒冷时再遇到较大负载，电压下降就更明显。单凭一次户外掉电，很难判断电池是否出现了异常老化。 设备记录的电池健康信息可以提供长期变化的线索。比较不同日期的续航时，还应尽量考虑应用使用时间、网络和屏幕亮度。若在正常温度下仍频繁异常关机，可以按厂商建议检查设备。</p>
+<p>电池的荷电状态和可用能量并不完全等同。即使内部仍有电荷，在低温下也可能难以维持设备所需的电压。回暖后，随着负载条件和内部阻抗变化，设备可能重新估计可用余量。电量显示的变化需要放在这个工作条件里理解。</p>
+<h2>冬天怎样理解续航变化</h2>
+<p>寒冷环境下，屏幕亮度、通信条件和使用方式也会影响耗电。比较冬夏续航时，需要同时考虑温度和实际负载。低温造成的暂时性能下降，与电池长期老化是不同过程。</p>
+<p>充电也受温度限制。设备可能在过冷时暂停充电，待温度恢复后再继续。使用和充电应遵循厂商给出的温度范围，让设备逐渐回到适宜环境。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>Apple 支持，If your iPhone or iPad gets too hot or too cold——https://support.apple.com/en-gb/118431</li>
+<li>Texas Instruments，Impedance Track Based Fuel Gauging——https://www.ti.com/lit/wp/slpy002/slpy002.pdf</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜高考考场里手机信号为何受限？屏蔽意味着什么？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-7b2a9d0b3a.md</link>
+      <guid isPermaLink="false">冷知识:7b2a9d0b3a</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0aeb0ecdec.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0aeb0ecdec.jpg" alt="" /></p><p>有些考场内手机通信受限，考生可能发现电话或网络无法正常使用。无线信号能否到达手机，与电磁波传播、建筑结构和现场管理措施有关。不同考点采取的措施可能不同，单凭手机信号格数很难确定原因。 无线信号怎样到达手机 手机与通信网络之间通过电磁波交换信息。电磁波遇到墙壁、金属和其他材料时，会发生反射、吸收或透射。信号在室内经过多条路径传播，到达接收位置的强弱可能随地点变化。 建筑材料、空间结构和附近环境都会影响传播。地下空间与室外的接收条件可能有差别。手机显示的信号格是设备对测量结果的简化呈现，网络是否可用还受其他因素影响。 屏蔽是什么意思 电磁屏蔽是利用材料和结构</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0aeb0ecdec.jpg" alt="" /></figure>
+<p>有些考场内手机通信受限，考生可能发现电话或网络无法正常使用。无线信号能否到达手机，与电磁波传播、建筑结构和现场管理措施有关。不同考点采取的措施可能不同，单凭手机信号格数很难确定原因。</p>
+<h2>无线信号怎样到达手机</h2>
+<p>手机与通信网络之间通过电磁波交换信息。电磁波遇到墙壁、金属和其他材料时，会发生反射、吸收或透射。信号在室内经过多条路径传播，到达接收位置的强弱可能随地点变化。</p>
+<p>建筑材料、空间结构和附近环境都会影响传播。地下空间与室外的接收条件可能有差别。手机显示的信号格是设备对测量结果的简化呈现，网络是否可用还受其他因素影响。</p>
+<h2>屏蔽是什么意思</h2>
+<p>电磁屏蔽是利用材料和结构减弱电磁场穿过某一区域的程度。导电材料中的电荷和电流会对外部电磁场产生响应，部分电磁能被反射或吸收。屏蔽效果取决于材料、结构以及电磁波的性质。</p>
+<p>实验室会用屏蔽环境减少外来电磁干扰。实际场所的墙体、门窗和其他结构也可能影响无线传播。屏蔽程度需要通过测量评估，不能仅凭看见某种材料就判断整个空间的通信状态。</p>
+<h2>信号变弱还有别的原因吗</h2>
+<p>无线通信依赖接收端能否从背景干扰中辨认有用信号。传播损耗、网络负载和设备状态都可能影响体验。电磁屏蔽与主动产生干扰属于不同概念，具体考点采用何种管理方式，应以当地正式公告为准。</p>
+<p>考试组织方还会通过考务规则管理电子设备。现场的管理规定和无线信号状态属于不同层面的事情，考生需要遵守考点对手机等物品的要求。</p>
+<h2>为什么室内信号会有强弱变化</h2>
+<p>无线电波经过不同路径抵达接收端时，各路信号可以叠加。墙壁、家具和其他表面的反射会改变路径长度。人在室内移动，接收位置和周围遮挡发生变化，测得的信号强弱也可能改变。 这类变化与电磁屏蔽有不同的物理背景。屏蔽描述材料和结构对电磁场传播的影响，室内多路径传播则涉及不同路径的叠加。它们可能同时存在，手机显示的格数无法把这些作用逐一分开。 实验室测量电磁环境时，会使用规定的仪器和测量条件。普通手机的信号显示还与网络状态、业务类型等因素有关。对具体考点的安排，应查阅正式考务通知，按规定保管电子设备。</p>
+<h2>为什么不能只看信号格</h2>
+<p>手机的指示格会把连续变化的测量结果分成少数等级。相同格数下，通话或数据业务的表现仍可能不同。看到信号突然变化，无法据此断定某个设备正在运行。</p>
+<p>理解电磁波传播与屏蔽，有助于解释室内外信号为何不同。具体考场的安排应向考务人员了解，考试期间按规定管理个人电子设备。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>科罗拉多大学博尔德分校，Faraday Cage and Radio——https://physicslabs.colorado.edu/demos/electricity-and-magnetism/electric-fields-and-potential/gauss-law/faraday-cage-and-radio/</li>
+<li>美国国家高磁场实验室，Faraday Cage——https://maglabweb.magnet.fsu.edu/about-the-maglab/around-the-lab/what-is-that/faraday-cage/</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜厚玻璃侧面为何常是墨绿色，正面却近乎透明？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-183e8d09d4.md</link>
+      <guid isPermaLink="false">冷知识:183e8d09d4</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/1f25974b50.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/1f25974b50.jpg" alt="" /></p><p>一块透明玻璃板平放在桌上，透过大面看过去，颜色几乎察觉不到。把目光移到抛光后的侧边，常能看到明显的绿色。玻璃内部的微量成分会选择性吸收部分可见光，侧面观察又让光在玻璃中经过更长的距离。 透明也会有微弱吸收 普通钠钙玻璃的主要原料包括硅砂等，原料中可能带有少量铁。铁在玻璃中的不同状态会影响不同波段的吸收。透过玻璃的光谱因此发生细微变化，透射光可能呈现偏绿或蓝绿的色调。 吸收的程度与光穿过材料的距离有关。光走得越远，某些波段被吸收的比例通常越明显。即使每一小段路径造成的变化很弱，经过较长路径后，颜色差别也可能积累到肉眼可见。 从侧面看多走了多远 透过一块薄板</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/1f25974b50.jpg" alt="" /></figure>
+<p>一块透明玻璃板平放在桌上，透过大面看过去，颜色几乎察觉不到。把目光移到抛光后的侧边，常能看到明显的绿色。玻璃内部的微量成分会选择性吸收部分可见光，侧面观察又让光在玻璃中经过更长的距离。</p>
+<h2>透明也会有微弱吸收</h2>
+<p>普通钠钙玻璃的主要原料包括硅砂等，原料中可能带有少量铁。铁在玻璃中的不同状态会影响不同波段的吸收。透过玻璃的光谱因此发生细微变化，透射光可能呈现偏绿或蓝绿的色调。</p>
+<p>吸收的程度与光穿过材料的距离有关。光走得越远，某些波段被吸收的比例通常越明显。即使每一小段路径造成的变化很弱，经过较长路径后，颜色差别也可能积累到肉眼可见。</p>
+<h2>从侧面看多走了多远</h2>
+<p>透过一块薄板的大面，光通常只需穿过板的厚度。沿侧面看时，进入眼睛的光可能在玻璃里走过更长一段距离。实际路径还取决于观察角度、表面反射和玻璃形状。</p>
+<p>把几片玻璃叠起来看，光穿过的总厚度增加，色调也可能变得明显。层与层之间的反射会影响亮度。比较不同玻璃时，尽量保持光源和观察路径接近，才容易把颜色差别归到材料本身。</p>
+<h2>为什么有的玻璃边缘很淡</h2>
+<p>低铁玻璃通过控制原料和生产过程减少铁含量，通常具有更中性的透射颜色。展柜和对颜色还原要求较高的场合，有时会选用这类玻璃。玻璃也可以有意加入着色成分，形成灰色、蓝色等不同外观。</p>
+<p>颜色还受光源影响。暖色灯和日光的光谱不同，玻璃后面的白纸可能显得不一样。表面镀膜也会改变反射与透射的光谱，观察时需要区分玻璃本体和表面处理的作用。</p>
+<h2>光程增加时，颜色怎样累积</h2>
+<p>可以把玻璃想成许多很薄的层。每一层只吸收一小部分特定波段的光，透过下一层时还会继续发生吸收。经过多层之后，原先很小的光谱差别可能累积起来。这个近似描述忽略了表面反射，真实玻璃的透射还会受到界面和散射影响。 吸收与波长的关系也受铁的化学状态影响。不同配方和生产条件下，玻璃中各类铁离子的比例可能变化，颜色和透光表现随之改变。低铁玻璃可以减轻常见的绿色，仍需要根据具体产品的光谱和厚度比较。 观察一块厚玻璃时，边缘与正面的光来自不同方向。若背景有彩色物体，反射的颜色也会混进视野。换成颜色接近中性的背景，有助于辨认玻璃透射光本身的色调。</p>
+<h2>边缘颜色能说明质量吗</h2>
+<p>绿色深浅能提供成分和光程方面的线索，单凭颜色很难判断玻璃的强度或安全性能。钢化、夹层和玻璃厚度涉及另外的结构与工艺。选用玻璃时仍要核对产品规格。侧边那一点绿，常是微弱吸收经过较长光程后显出来的颜色。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>Guardian Glass，玻璃制造与低铁玻璃说明——https://www.gujaratguardianguardian.com/content/dam/guardianindustriesholdings/collateral/usca/brochure_expert_series_EN_doc5_mfg_process_float_glass_2020.pdf</li>
+<li>National Glass Association，GANA Glazing Manual——https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜交流电和直流电能互换吗？设备怎样做到？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-75fcc0338f.md</link>
+      <guid isPermaLink="false">冷知识:75fcc0338f</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c45a7058f0.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c45a7058f0.jpg" alt="" /></p><p>家里的电源适配器给手机提供直流电，太阳能设备又可能把直流转换成交流送入电网。交流和直流可以相互转换。转换设备借助电子元件控制电流路径，再按用途处理输出波形。 交流与直流有什么区别 直流的电流方向保持一致，大小可以随时间变化。交流的方向通常周期性改变，电压也随时间变化。具体波形可以有不同形状和频率。 电池两端通常提供有固定极性的电压。电网供电常用交流。设备需要哪一种电源，还取决于内部电路的设计和工作条件。 整流怎样得到直流 二极管等元件可以让电流主要沿一个方向通过。交流电经过整流后，输出可以成为方向一致、大小仍随时间起伏的电流。整流得到的波形常带有明显脉动</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c45a7058f0.jpg" alt="" /></figure>
+<p>家里的电源适配器给手机提供直流电，太阳能设备又可能把直流转换成交流送入电网。交流和直流可以相互转换。转换设备借助电子元件控制电流路径，再按用途处理输出波形。</p>
+<h2>交流与直流有什么区别</h2>
+<p>直流的电流方向保持一致，大小可以随时间变化。交流的方向通常周期性改变，电压也随时间变化。具体波形可以有不同形状和频率。</p>
+<p>电池两端通常提供有固定极性的电压。电网供电常用交流。设备需要哪一种电源，还取决于内部电路的设计和工作条件。</p>
+<h2>整流怎样得到直流</h2>
+<p>二极管等元件可以让电流主要沿一个方向通过。交流电经过整流后，输出可以成为方向一致、大小仍随时间起伏的电流。整流得到的波形常带有明显脉动。</p>
+<p>电容等滤波元件可以减小部分波动。后续稳压电路再根据负载需要调节输出。手机充电设备还需要考虑隔离、保护和控制，具体结构因产品而异。</p>
+<h2>逆变怎样产生交流</h2>
+<p>逆变器利用受控制的开关改变直流电源接到负载的方式，使输出电压方向随时间变化。开关控制和滤波可以让输出接近所需波形。接入电网时，还需要满足电网对电压、频率和相位等的要求。</p>
+<p>太阳能电池板输出直流，逆变设备可以把它转换成适合交流系统的电能。电机驱动也会使用逆变器，根据运行需要提供相应的交流电。</p>
+<h2>为什么整流后还要处理波形</h2>
+<p>交流电经过整流后，电压可能仍随时间起伏。某些负载能容忍这种脉动，另一些电子电路需要较平稳的供电。滤波可以减小一部分波动，稳压环节再根据输入和负载变化调整输出。 逆变得到的交流波形也有不同形式。电机驱动可能按控制需要产生变化的频率和电压，接入电网的设备则要满足相应的并网条件。波形是否适合负载，需要结合设备设计判断。 转换过程中，输入与输出的电压、电流和功率可能各不相同。实际效率还会随负载变化。阅读电源铭牌时，可以先看输入和输出的交流直流标识，再核对额定参数和产品说明。</p>
+<p>整流后的电流在负载中保持同一方向，强弱却可能周期性变化。某些整流方式会利用交流波形的两个半周。输出接上滤波和稳压环节后，电路仍需面对负载突然增减带来的变化。电源设计会同时考虑允许的波动和能量损耗。</p>
+<h2>转换会损失能量吗</h2>
+<p>实际元件在导通和切换时会发热，磁性元件和其他部分也存在损耗。转换效率受负载、器件和控制方式影响。设备标注的输入和输出功率可以帮助理解能量流向。</p>
+<p>整流、逆变和稳压各自承担不同任务。日常使用电源设备时，应核对产品标注的输入输出类型和额定参数。电压数值相同，电流形式和其他要求仍可能不同。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>美国能源部，Solar Integration Inverters and Grid Services Basics——https://www.energy.gov/cmei/systems/solar-integration-inverters-and-grid-services-basics</li>
+<li>美国能源部，Power Electronics Research and Development——https://www.energy.gov/cmei/vehicles/power-electronics-research-and-development</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜两只手的影子快碰上时，为何像被拉到一起？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-9d584fe58f.md</link>
+      <guid isPermaLink="false">冷知识:9d584fe58f</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b191ed5322.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b191ed5322.jpg" alt="" /></p><p>晴天站在地面上，把两只手的影子慢慢移近，快要碰到时，影子边缘有时会鼓出一小段，像两团东西彼此吸引。手的位置还隔着一段距离，地上的暗区已经连起来了。这个现象与光源的大小、两只手的高度和眼睛对明暗边界的判断有关。 太阳在天空里有大小 太阳很远，照到地面的光线常被近似看成平行光。太阳在天空中仍有可见的圆面，来自圆面不同位置的光线方向略有不同。手挡住一部分光线时，地面上会出现从全暗到较亮的过渡区域。 完全挡住直射光的区域叫本影，只挡住一部分的区域叫半影。这里的全暗指光源的直射光，周围环境的反射光仍可能照亮地面。手离地面越远，半影通常越宽，影子边缘也越柔和。 两片</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b191ed5322.jpg" alt="" /></figure>
+<p>晴天站在地面上，把两只手的影子慢慢移近，快要碰到时，影子边缘有时会鼓出一小段，像两团东西彼此吸引。手的位置还隔着一段距离，地上的暗区已经连起来了。这个现象与光源的大小、两只手的高度和眼睛对明暗边界的判断有关。</p>
+<h2>太阳在天空里有大小</h2>
+<p>太阳很远，照到地面的光线常被近似看成平行光。太阳在天空中仍有可见的圆面，来自圆面不同位置的光线方向略有不同。手挡住一部分光线时，地面上会出现从全暗到较亮的过渡区域。</p>
+<p>完全挡住直射光的区域叫本影，只挡住一部分的区域叫半影。这里的全暗指光源的直射光，周围环境的反射光仍可能照亮地面。手离地面越远，半影通常越宽，影子边缘也越柔和。</p>
+<h2>两片半影碰到一起</h2>
+<p>两只手处在不同高度时，各自投下的本影和半影宽度不同。随着手移动，原先各自只有一点暗的半影可能开始重叠。某些方向来的光被一只手挡住，剩下的光又被另一只手挡住，局部亮度就会进一步降低。</p>
+<p>地面上这段更暗的区域容易被看成影子的一部分。两片原本分开的暗区之间出现连接，边缘便像被拉长。连接的位置和形状会随手的高度、光源大小与移动方向变化。</p>
+<h2>到底是哪只手吸引了哪只</h2>
+<p>影子是一片光照减少的区域，地面上没有一团黑色物质在移动。改变一只手的位置，会改变它挡住的光线。另一只手保持不动时，它原有的遮光范围也可能因为两片半影的叠加而看起来发生变化。</p>
+<p>人眼对亮度的感受受周围明暗影响。很浅的半影在单独出现时可能不显眼，叠加后却容易被辨认。哪一侧看起来像伸了过去，还与影子轮廓和观察者注意的位置有关。</p>
+<h2>换个光源会怎样</h2>
+<p>桌边两盏灯照着同一块墙，各自被手遮住的位置会留下不同的阴影。某处只挡住其中一盏灯，另一盏仍能照到，亮度就介于全遮挡和完全照亮之间。两只手移动到合适位置时，原本由不同光源形成的暗区可能接到一起。具体形状要看灯和手的位置，灯的发光面积也会改变边缘清晰度。 这类观察可以用光线的路径来解释。选定地面上一点，沿它向光源看，能看到多少发光面，就能理解那里接收到多少直射光。不同方向的光源亮度不一样，遮住相同面积也未必造成相同的变暗程度。</p>
+<h2>光源变小会怎样</h2>
+<p>如果光源在观察尺度上近似一个点，几何光学中的影缘会更清楚，半影范围也更小。两片影子接近时，类似鼓起连接的效果往往减弱。使用多个光源时，每个光源都可能留下自己的遮挡区域，图样会更复杂。</p>
+<p>观察这种现象可以留意地面上明暗渐变的位置。移动手让影子分开又靠近，变化跟着遮光几何出现。两只手始终各自挡光，影子的连接来自同一处地面接收到的光线发生了变化。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>伊利诺伊大学物理科普，Umbras and Penumbras——https://van.physics.illinois.edu/ask/listing/43637</li>
+<li>俄勒冈州立大学，Principles of Geometrical Optics——https://sites.science.oregonstate.edu/~giebultt/COURSES/ph332/Reading/Ch.2.1.pdf</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜手机电量显示百分之五十，究竟是怎样算出来的？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-b7cc35cb67.md</link>
+      <guid isPermaLink="false">冷知识:b7cc35cb67</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/21128ed818.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/21128ed818.jpg" alt="" /></p><p>手机屏幕上的电量从百分之五十跳到四十九，背后没有一个能直接看见电池内部余量的刻度。电池管理电路测量电流、电压和温度，再结合电池模型估算荷电状态。显示的百分比因此会随着测量条件和估算修正而变化。 给流入流出的电荷记账 电流表示单位时间通过某处的电荷量。充电与放电时，外部电路中的电流方向不同。把电流按方向随时间累积起来，可以估算已经充入或放出的电荷，这种办法常称库仑计量。 假设一块电池可用容量为三千毫安时，放出三百毫安时，按简化记账相当于容量的一成。实际使用时，需要先知道起点和可用容量。测量中很小的偏差持续积累，也可能让长期估算逐渐偏离。 电压能提供另一条线</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/21128ed818.jpg" alt="" /></figure>
+<p>手机屏幕上的电量从百分之五十跳到四十九，背后没有一个能直接看见电池内部余量的刻度。电池管理电路测量电流、电压和温度，再结合电池模型估算荷电状态。显示的百分比因此会随着测量条件和估算修正而变化。</p>
+<h2>给流入流出的电荷记账</h2>
+<p>电流表示单位时间通过某处的电荷量。充电与放电时，外部电路中的电流方向不同。把电流按方向随时间累积起来，可以估算已经充入或放出的电荷，这种办法常称库仑计量。</p>
+<p>假设一块电池可用容量为三千毫安时，放出三百毫安时，按简化记账相当于容量的一成。实际使用时，需要先知道起点和可用容量。测量中很小的偏差持续积累，也可能让长期估算逐渐偏离。</p>
+<h2>电压能提供另一条线索</h2>
+<p>电池电压与内部化学状态有关。电池在静置、接近开路时的电压，可与事先测得的电压和荷电状态关系比较。不同电池化学体系的关系曲线不同，有的区间电压变化很小，单靠电压难以精确判断。</p>
+<p>手机工作时，电池正在供电，端电压还会受到电流和内部阻抗影响。打开耗电较大的应用后，电压可能暂时下降。电池静置后电压又会恢复一部分，管理电路需要把这些动态变化算进去。</p>
+<h2>电池变老后怎样修正</h2>
+<p>电池使用一段时间，可用容量和内部阻抗可能发生变化。管理系统可以根据充放电记录和测量结果调整模型。温度也会影响电池表现，因此同样的电量百分比在不同环境下可能对应不同的续航时间。</p>
+<p>一些系统结合电流积分、电压和温度，定期修正估计值。估计的荷电状态与电池健康状况各有含义。前者描述当下可用电荷的比例，后者涉及容量衰减等长期变化。</p>
+<h2>百分比与续航为什么不完全对应</h2>
+<p>荷电状态通常以相对于可用容量的比例表示。电池标称容量、当前实际可用容量和设备显示的百分比之间，还涉及厂商采用的估算与保护策略。电池电压过低时需要停止放电，显示值也会考虑这一工作边界。 同样从五成开始，持续播放视频和待机的耗电速度可能差很多。电量计看到的是过去和当前的电流、电压等数据，未来还能用多久需要对接下来的负载作假设。系统给出的剩余时间因此可能随使用习惯变化。 电池老化后，即使显示百分之百，能够释放的电荷也可能比新电池少。比较两部手机的续航时，电池健康状况、屏幕和网络条件都值得一起看。</p>
+<h2>为什么百分比偶尔会跳动</h2>
+<p>设备恢复供电或获得新的测量信息时，可能更新原先的估计。高负载和低温也可能让可用电量的判断改变。显示值通常还经过平滑和取整，所以每下降一个百分点所需的时间并不固定。把它看作带条件的估算，能更好理解手机续航的变化。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>Texas Instruments，Impedance Track Based Fuel Gauging——https://www.ti.com/lit/wp/slpy002/slpy002.pdf</li>
+<li>Analog Devices，Battery Fuel Gauge——https://www.analog.com/en/resources/glossary/battery-fuel-gauge.html</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜手机怎样数出走了几步？摇晃也会被算进去吗？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-cb06652d43.md</link>
+      <guid isPermaLink="false">冷知识:cb06652d43</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/969c4ad693.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/969c4ad693.jpg" alt="" /></p><p>走了一段路，手机上多出几百步。坐车时偶尔也会多出几步，推着东西走又可能少记。手机通常通过运动传感器观察设备的加速度变化，再从中识别与步行相似的节律。 加速度传感器看见什么 手机里的加速度计可以测量沿几个方向的加速度。人走路时，身体上下起伏，手机随身移动，传感器记录到随时间变化的信号。重力也影响读数，设备倾斜时，各轴上测得的分量会变化。 手机放在裤袋、手里或背包里，运动轨迹不同。算法需要从这些变化中找出可能对应脚步的特征。某些设备还使用陀螺仪等传感器，帮助估计转动和姿态。 怎样从波形里数步 步行产生的加速度常有一定节律。算法可以对信号滤波，观察峰值、周期和</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/969c4ad693.jpg" alt="" /></figure>
+<p>走了一段路，手机上多出几百步。坐车时偶尔也会多出几步，推着东西走又可能少记。手机通常通过运动传感器观察设备的加速度变化，再从中识别与步行相似的节律。</p>
+<h2>加速度传感器看见什么</h2>
+<p>手机里的加速度计可以测量沿几个方向的加速度。人走路时，身体上下起伏，手机随身移动，传感器记录到随时间变化的信号。重力也影响读数，设备倾斜时，各轴上测得的分量会变化。</p>
+<p>手机放在裤袋、手里或背包里，运动轨迹不同。算法需要从这些变化中找出可能对应脚步的特征。某些设备还使用陀螺仪等传感器，帮助估计转动和姿态。</p>
+<h2>怎样从波形里数步</h2>
+<p>步行产生的加速度常有一定节律。算法可以对信号滤波，观察峰值、周期和变化幅度，并结合时间间隔判断是否可能发生了一步。不同步态和放置方式会让波形形状不同，单看一个尖峰容易误判。</p>
+<p>一些手机提供系统级计步传感器，应用可以读取累计步数或步数事件。具体实现可能由专用硬件、软件或两者配合完成。不同设备的采样和识别方式有差异，步数更新也可能有延迟。</p>
+<h2>为什么会多记或少记</h2>
+<p>车辆颠簸、手部反复摆动可能产生与步行相似的信号。算法若把这些变化判断为脚步，步数就会增加。走得很慢、步幅很小，或者手机在包里晃动不明显时，也可能漏记。</p>
+<p>设备要在灵敏度和误判之间作取舍。提高识别门槛可能减少误记，也可能漏掉真实脚步。算法可以结合连续多次运动的节律，降低偶然震动带来的影响，实际效果仍取决于使用情境。</p>
+<h2>走路和跑步的信号一样吗</h2>
+<p>走路时双脚交替支撑身体，跑步时可能出现双脚同时离地的阶段。身体起伏的幅度和节奏随运动方式改变。算法若希望兼顾步行与跑步，就要处理不同速度下的信号范围，避免把一次较大的冲击重复计数。 手机本身也会转动。把各轴数据转换成加速度大小等特征，可以减轻一部分姿态变化的影响。这样做仍无法消除车辆震动和手部动作的影响，算法还需要观察一段时间内信号是否具有连续节律。 系统计步器可能累积一段时间再向应用报告结果。应用显示的更新时刻与脚真正落地的时刻未必一致。比较计步结果时，最好先确认记录时间段和设备是否一直随身携带。</p>
+<h2>步数和距离有什么关系</h2>
+<p>计步得到的是被识别的步数。估算距离还需要步长，步长会随速度、身高和走路习惯改变。有些设备会结合定位数据调整距离估算，室内外的条件也不同。</p>
+<p>把手机放在相近位置，沿熟悉路线走一段，再比较记录，可以观察设备在这一条件下的表现。不同设备的数字略有出入，未必意味着其中一部完全没有感受到运动。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>Android Developers，Motion sensors——https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion</li>
+<li>Android Developers，Step Detector and Step Counter——https://developer.android.com/about/versions/kitkat</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜手指能滑动手机屏幕，戴手套为何有时不灵？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-a940126c60.md</link>
+      <guid isPermaLink="false">冷知识:a940126c60</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/db5b3fb908.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/db5b3fb908.jpg" alt="" /></p><p>手机屏幕用手指一滑，页面就跟着移动。普通厚手套有时毫无反应，湿手指或屏幕上的水滴却可能让页面乱跳。常见手机使用电容式触控，屏幕测量的是电场和电容的变化，手指与其他物体影响这些量的方式有所不同。 屏幕怎样感到手指 电容触控层含有透明电极。电路对电极进行测量，观察周围电场形成的电容怎样变化。人体具有导电性，与周围环境存在电容耦合。手指接近屏幕时，局部电场分布改变，传感电路就可能记录到变化。 有些设计测量电极相对环境的电容，有些测量电极之间的耦合变化。控制器把多个位置的读数结合起来，估计触点的位置和移动。手指滑动时，变化区域随之移动，软件再把轨迹解释成手势。 </p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/db5b3fb908.jpg" alt="" /></figure>
+<p>手机屏幕用手指一滑，页面就跟着移动。普通厚手套有时毫无反应，湿手指或屏幕上的水滴却可能让页面乱跳。常见手机使用电容式触控，屏幕测量的是电场和电容的变化，手指与其他物体影响这些量的方式有所不同。</p>
+<h2>屏幕怎样感到手指</h2>
+<p>电容触控层含有透明电极。电路对电极进行测量，观察周围电场形成的电容怎样变化。人体具有导电性，与周围环境存在电容耦合。手指接近屏幕时，局部电场分布改变，传感电路就可能记录到变化。</p>
+<p>有些设计测量电极相对环境的电容，有些测量电极之间的耦合变化。控制器把多个位置的读数结合起来，估计触点的位置和移动。手指滑动时，变化区域随之移动，软件再把轨迹解释成手势。</p>
+<h2>手套为什么表现不同</h2>
+<p>绝缘材料隔在手指与屏幕之间，会改变电场耦合。手套较厚时，手指离电极更远，读数变化可能不足以达到识别条件。某些薄手套仍能使用，具体表现还与材料、厚度和屏幕设计有关。</p>
+<p>有些触屏手套在指尖使用导电纤维，让手指与触控层之间形成较明显的电学耦合。纤维的位置和接触状态会影响效果。普通物体也可能改变电场，控制器需要根据读数形状等信息判断是否存在有效触点。</p>
+<h2>水滴为何会添乱</h2>
+<p>水及其中溶解的物质会影响电场和电容。水滴铺在屏幕上，可能形成类似触摸的局部变化，也可能把多个区域的电学响应连在一起。控制器有时会报告额外触点，有时会因读数不清楚而忽略真正的手指。</p>
+<p>不同水样的电导率和覆盖形状有所不同。少量散落水滴、连续水膜和湿手接触，产生的信号也可能不同。部分设备采用抑制液体误触的算法，效果取决于具体设计和使用条件。</p>
+<h2>触摸和按压有什么关系</h2>
+<p>电容屏通常能感到手指接近时的电学变化，因此轻触也可能被识别。压力大小和电容变化没有简单的一一对应关系。手指接触面积、距离以及周围环境都会影响测量结果，按得更用力也可能没有帮助。 还有一些触控装置使用电阻式结构，通过受压后导电层接触的位置来判断触点。它们对材料的要求与电容屏有所不同。比较两种屏幕时，先确认设备采用的触控方式，才能理解为什么同一支普通笔在两块屏幕上的表现可能不同。 专用电容笔有不同设计，有的依靠导电笔尖，有的与屏幕主动交换信号。手指、手套和笔尖能否使用，最终还要看设备支持的输入方式。</p>
+<h2>怎样看待触控失灵</h2>
+<p>屏幕失灵可能来自水膜、手套、保护层或硬件状态。观察屏幕是否潮湿、手指是否接触到有效区域，有助于判断日常问题。清洁屏幕时应遵循设备说明，避免液体进入接口。理解电容变化，就能明白轻轻触碰与表面湿润为何会带来不同的识别结果。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>Texas Instruments，Capacitive Sensing Basics——https://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/CapTIvate_Design_Center/1_83_00_08/exports/docs/users_guide/html/CapTIvate_Technology_Guide_html/markdown/ch_basics.html</li>
+<li>Texas Instruments，Liquid Tolerant Capacitive Touch Keypad Reference Design——https://www.ti.com/lit/ug/tidue90/tidue90.pdf</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜小风扇扇叶停住后，还会耗电吗？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-729ca6db50.md</link>
+      <guid isPermaLink="false">冷知识:729ca6db50</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/9e4f094166.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/9e4f094166.jpg" alt="" /></p><p>小风扇的扇叶不再转动，电机仍可能从电池或电源取电。转动停止和电流停止是两件事。堵转时电机的电学状态会改变，部分机型还会通过保护电路限制或切断电流。 转动时电机也会产生电压 电动机利用电流与磁场的相互作用产生转矩。转子转动时，电机内部的磁通变化又会产生感应电压。对简单直流电机而言，这个反电动势会抵抗外加电压的作用。 转速升高时，反电动势通常增大。电流由供电、电机绕组电阻和反电动势等共同决定。风扇正常工作时，还要克服空气阻力和机械摩擦。 停转后电流怎样变化 转子停止时，由转动产生的反电动势显著减小。对简单模型，电流会受到绕组电阻和电源能力的限制，可能比正常转</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/9e4f094166.jpg" alt="" /></figure>
+<p>小风扇的扇叶不再转动，电机仍可能从电池或电源取电。转动停止和电流停止是两件事。堵转时电机的电学状态会改变，部分机型还会通过保护电路限制或切断电流。</p>
+<h2>转动时电机也会产生电压</h2>
+<p>电动机利用电流与磁场的相互作用产生转矩。转子转动时，电机内部的磁通变化又会产生感应电压。对简单直流电机而言，这个反电动势会抵抗外加电压的作用。</p>
+<p>转速升高时，反电动势通常增大。电流由供电、电机绕组电阻和反电动势等共同决定。风扇正常工作时，还要克服空气阻力和机械摩擦。</p>
+<h2>停转后电流怎样变化</h2>
+<p>转子停止时，由转动产生的反电动势显著减小。对简单模型，电流会受到绕组电阻和电源能力的限制，可能比正常转动时大得多。实际电子驱动电机还受到控制电路的影响。</p>
+<p>电机没有继续推动空气时，输入电能仍可能变成绕组和电路中的热。电阻发热随电流平方增加。持续堵转可能让电机和电源过热，具体程度取决于设计和保护措施。</p>
+<h2>为什么有的风扇会自己停电</h2>
+<p>部分风扇具备堵转检测、限流或自动关断功能。控制器发现转动异常后，可能停止驱动，或者按设计间隔尝试恢复。不同产品的保护方式并不相同。</p>
+<p>采用无刷电机的风扇通常依靠电子电路切换绕组电流。控制器如何识别转子状态，会影响堵转时的表现。不能仅凭扇叶停住，就判断电池一定还在持续输出同样的电流。</p>
+<h2>停转时消耗的能量去了哪里</h2>
+<p>用简化直流电机模型来看，输入的电能一部分转成机械功，一部分在绕组电阻等处变成热。转子停住时，轴的角速度为零，即使仍有转矩，轴也没有持续输出转动机械功。电路若继续供电，绕组发热就值得关注。 绕组的电阻也会随温度变化。电池、电源和控制器都有各自的工作限制，实际电流会受到这些条件约束。对有电子驱动的无刷电机，还要考虑控制器怎样切换和限制电流，简化模型不能直接给出每一款风扇的数值。 用电功率需要结合电压和电流判断。风扇没有转动时，耗电可能增加、受到限制或被切断。观察产品的保护说明，比凭扇叶是否转动推断耗电情况更可靠。</p>
+<h2>为什么不能用手试</h2>
+<p>停转的扇叶可能突然恢复，手指接触旋转部件有受伤风险。长时间堵转还可能损坏设备。遇到风扇卡住，应先关闭电源，并按产品说明处理。</p>
+<p>观察风扇是否有保护提示、是否自动停止供电，比用手捏住扇叶更安全。理解反电动势和控制电路，就能解释为什么看似静止的电机仍可能耗电发热。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>OpenStax，Back Emf——https://openstax.org/books/college-physics-2e/pages/23-6-back-emf</li>
+<li>Texas Instruments，风扇电机驱动器数据表中的堵转保护说明——https://www.ti.com/lit/ds/symlink/drv11873.pdf</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜油罐车尾部拖着铁链，有什么讲究？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-84b3bbbdf4.md</link>
+      <guid isPermaLink="false">冷知识:84b3bbbdf4</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/22d49f8945.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/22d49f8945.jpg" alt="" /></p><p>路上有时能看到油罐车尾部拖着一条金属链。它常被解释为帮助释放静电的装置。油品运输中的静电控制涉及车辆、输送设备和作业环境，单靠一条碰到地面的链子很难判断防护是否充分。 静电怎样在运输中积累 液体流动时，与管壁、过滤材料等接触和分离，可能发生电荷转移。某些油品导电性较低，电荷消散较慢。车辆行驶和材料接触也可能参与静电积累，具体程度受环境和作业条件影响。 当不同物体之间存在电势差，局部电场可能增强。发生静电放电时，如果周围有适当浓度的可燃蒸气，就存在点燃风险。实际风险还与物质性质和环境条件有关。 链条可能起什么作用 导电链与车体和地面形成有效电连接时，可以为</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/22d49f8945.jpg" alt="" /></figure>
+<p>路上有时能看到油罐车尾部拖着一条金属链。它常被解释为帮助释放静电的装置。油品运输中的静电控制涉及车辆、输送设备和作业环境，单靠一条碰到地面的链子很难判断防护是否充分。</p>
+<h2>静电怎样在运输中积累</h2>
+<p>液体流动时，与管壁、过滤材料等接触和分离，可能发生电荷转移。某些油品导电性较低，电荷消散较慢。车辆行驶和材料接触也可能参与静电积累，具体程度受环境和作业条件影响。</p>
+<p>当不同物体之间存在电势差，局部电场可能增强。发生静电放电时，如果周围有适当浓度的可燃蒸气，就存在点燃风险。实际风险还与物质性质和环境条件有关。</p>
+<h2>链条可能起什么作用</h2>
+<p>导电链与车体和地面形成有效电连接时，可以为部分电荷提供消散路径。道路表面、接触状态和链条连接情况都会影响导电效果。链条在路上摆动，并不意味着车体始终可靠接地。</p>
+<p>不同车辆采用的静电控制设计可能不同。有些车辆使用专门的导电连接和监测装置。看到尾链能了解一种可能的设计思路，判断实际防护还需要查阅车辆和作业系统的要求。</p>
+<h2>连接与接地有什么区别</h2>
+<p>等电位连接让两个导电物体之间的电势差减小。接地则为导电物体与大地之间提供电荷转移路径。两者的目的相关，所连接的对象各有不同。</p>
+<p>装卸作业中，车辆和设施的导电连接需要由专业人员按规程管理。静电控制还可能涉及材料选择、作业条件和设备状态。链条无法替代这些完整的安全措施。</p>
+<h2>为什么链条接触地面还不够</h2>
+<p>金属链本身导电，整个路径的导电状态还取决于车体与链条的连接，以及链条接触的地面。路面材料、干湿状态和接触是否连续都会造成差异。链条拖在路面上时，电荷是否能持续消散，需要结合具体车辆设计判断。 油品流动产生的电荷还可能分布在液体内部。车体与地面之间存在导电连接，无法据此推断液体内部所有电荷都已经消散。油品性质和作业系统的设计也需要纳入专业评估。 装卸区域的静电防护有完整的工程和管理要求。公众在路上看到一条链子，可以把它理解为可能的静电控制构件，车辆实际采用哪些措施应查阅其设计和检验资料。</p>
+<h2>为什么道路上的链条不能说明全部</h2>
+<p>干燥路面、污物和接触间断，都可能影响链条与地面的电连接。车辆也可能采用其他设计，因此没有尾链或看见尾链，都不足以单独判断车辆是否合规。</p>
+<p>涉及油品的运输和装卸，应由具备资质的人员依据适用规程操作。理解尾链的可能作用，可以解释路上的这个细节，也能看出静电防护需要整套系统配合。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>美国职业安全与健康管理局，OSHA Technical Manual，Bonding and Grounding——https://www.osha.gov/otm/section-4-safety-hazards/chapter-5</li>
+<li>加拿大职业健康与安全中心，Static Electricity——https://www.ccohs.ca/oshanswers/chemicals/static-electricity.html</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜远距离输电为何常用交流电，高压直流又如何？</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-0f667e9f1f.md</link>
+      <guid isPermaLink="false">冷知识:0f667e9f1f</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/4bfcafde38.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/4bfcafde38.jpg" alt="" /></p><p>从发电站到城市，电力常沿高压线路输送。交流电便于通过变压器改变电压，长期以来在电网中广泛使用。现代电网也有高压直流线路，选择哪种方式要结合距离、容量和网络条件。 电线为什么会发热 导线有电阻，电流经过时会产生热量。简化计算中，电阻损耗功率等于电流平方乘以电阻。输送相同功率时，提高电压通常可以减小所需电流，从而减少这部分损耗。 例如在其他条件相同的简化情形下，电流减半，电阻发热功率变为原来的四分之一。实际输电还涉及交流相位、导线性质和设备损耗，工程计算需要把这些因素纳入。 交流电压怎样改变 变压器利用变化的磁通在绕组中产生感应电压。交流电流形成随时间变化的</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/4bfcafde38.jpg" alt="" /></figure>
+<p>从发电站到城市，电力常沿高压线路输送。交流电便于通过变压器改变电压，长期以来在电网中广泛使用。现代电网也有高压直流线路，选择哪种方式要结合距离、容量和网络条件。</p>
+<h2>电线为什么会发热</h2>
+<p>导线有电阻，电流经过时会产生热量。简化计算中，电阻损耗功率等于电流平方乘以电阻。输送相同功率时，提高电压通常可以减小所需电流，从而减少这部分损耗。</p>
+<p>例如在其他条件相同的简化情形下，电流减半，电阻发热功率变为原来的四分之一。实际输电还涉及交流相位、导线性质和设备损耗，工程计算需要把这些因素纳入。</p>
+<h2>交流电压怎样改变</h2>
+<p>变压器利用变化的磁通在绕组中产生感应电压。交流电流形成随时间变化的磁场，合适的绕组结构可以获得不同的电压。发电端升压、用电端逐级降压，是交流电网中的常见安排。</p>
+<p>稳恒直流通过普通变压器时，建立磁场的短暂过程结束后，磁通不再持续变化。要改变直流电压，需要借助其他电力电子设备。交流在早期电网中的发展，与变压器的便利密切相关。</p>
+<h2>直流也能远距离送电吗</h2>
+<p>高压直流输电可以通过换流设备把交流变为直流，在另一端再变回交流。对于某些长距离、大容量或海底电缆项目，直流方案具有工程优势。换流站本身也有成本和能量损耗。</p>
+<p>交流线路还要处理无功功率、稳定性等问题。直流线路和交流网络的连接方式也有各自限制。输电距离、地形、线路形式与电网条件共同影响方案选择。</p>
+<h2>为什么电压越高仍需综合设计</h2>
+<p>交流线路中的电压和电流会随时间变化。计算有功功率时，还要考虑它们的相位关系。三相系统也有自己的功率关系。前面电流减半的例子只比较相同电阻下的发热损耗，实际线路需要同时考虑绝缘、设备和运行条件。 高压会增加绝缘与设备设计的要求。线路和变电站的成本也随方案变化，电压的选择要综合权衡。远距离输电的经济性受到建设费用、运行损耗和维护等多项因素影响。 交流网络还可能受到线路电容和电感的影响。长距离电缆与架空线路的条件不同，某些工程会比较高压直流方案。了解一条线路的用途和连接方式，才能判断交流或直流在该项目中的取舍。</p>
+<p>举例说，某个用电负载需要一定的功率。在简化的直流模型里，功率等于电压乘以电流。提高电压并相应减小电流，可以降低给定线路电阻上的发热。交流系统计算时还要区分有效值、相位和线路结构，所以实际工程会使用更完整的模型。</p>
+<h2>怎样理解高压的意义</h2>
+<p>远距离输电的关键之一是控制电流和损耗。交流和直流都可以采用高电压。看到一条高压线路时，还需要知道它连接什么电网、输送多少功率，才能理解工程为何选用这种形式。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>美国能源部，Electricity 101——https://www.energy.gov/oe/electricity-101</li>
+<li>OpenStax，Transformers——https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
       <title>冷知识科普｜飞机早已飞远，为何地面才听到一声巨响？</title>
       <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-c1d0a9fdeb.md</link>
       <guid isPermaLink="false">冷知识:c1d0a9fdeb</guid>
