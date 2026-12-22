@@ -1,5 +1,155 @@
 [
   {
+    "sourceFile": "冷知识/2026-12-22_03_保温杯盖为何难开.md",
+    "source": "冷知识/2026-12-22_03_保温杯盖为何难开.md",
+    "title": "冷知识科普｜保温杯装过热水，为何有时越放越难拧开？",
+    "category": "冷知识",
+    "guid": "冷知识:546673ead5",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-546673ead5.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/83ab82306e.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_06_车窗边缘的黑点.md",
+    "source": "冷知识/2026-12-22_06_车窗边缘的黑点.md",
+    "title": "冷知识科普｜车窗边缘密密麻麻的黑点，有什么用？",
+    "category": "冷知识",
+    "guid": "冷知识:97883d711a",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-97883d711a.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2ea2e725b9.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_08_空调制冷与制热.md",
+    "source": "冷知识/2026-12-22_08_空调制冷与制热.md",
+    "title": "冷知识科普｜冬天把空调设成二十多度，制冷也能取暖吗？",
+    "category": "冷知识",
+    "guid": "冷知识:7c74a402eb",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-7c74a402eb.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/64c13896a8.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_04_保温杯开盖为何喷气.md",
+    "source": "冷知识/2026-12-22_04_保温杯开盖为何喷气.md",
+    "title": "冷知识科普｜刚装开水的保温杯，开盖时为何有时会喷气？",
+    "category": "冷知识",
+    "guid": "冷知识:e9f861773b",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-e9f861773b.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/068269a12e.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_10_粥边缘为何更凉.md",
+    "source": "冷知识/2026-12-22_10_粥边缘为何更凉.md",
+    "title": "冷知识科普｜喝粥从碗边开始，为何往往更凉？",
+    "category": "冷知识",
+    "guid": "冷知识:bb013a4d72",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-bb013a4d72.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/7bbfb525bd.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_02_金属探测的电磁感应.md",
+    "source": "冷知识/2026-12-22_02_金属探测的电磁感应.md",
+    "title": "冷知识科普｜金属探测仪为何能找到看不见的金属？",
+    "category": "冷知识",
+    "guid": "冷知识:b3fa26a4b3",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-b3fa26a4b3.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8b9f41b4ad.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_07_空调怎样吹出冷气.md",
+    "source": "冷知识/2026-12-22_07_空调怎样吹出冷气.md",
+    "title": "冷知识科普｜空调吹出的冷气，究竟是从哪里来的？",
+    "category": "冷知识",
+    "guid": "冷知识:9ac2fe31fa",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-9ac2fe31fa.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/06d215f944.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_05_暖气上方的黑印.md",
+    "source": "冷知识/2026-12-22_05_暖气上方的黑印.md",
+    "title": "冷知识科普｜暖气开久了，上方白墙为何出现黑印？",
+    "category": "冷知识",
+    "guid": "冷知识:fa0ab32ab6",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-fa0ab32ab6.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/95ee58bca4.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_15_摩擦为何使双手变暖.md",
+    "source": "冷知识/2026-12-22_15_摩擦为何使双手变暖.md",
+    "title": "冷知识科普｜双手一搓就变暖，摩擦的热从哪里来？",
+    "category": "冷知识",
+    "guid": "冷知识:f311e19561",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-f311e19561.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/06a650d65f.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_14_水的沸点与过热.md",
+    "source": "冷知识/2026-12-22_14_水的沸点与过热.md",
+    "title": "冷知识科普｜水烧到沸点就到顶了？液态水还能更热吗？",
+    "category": "冷知识",
+    "guid": "冷知识:5d37ca26be",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-5d37ca26be.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/97bf6fab9d.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_13_泳池水温为何不均.md",
+    "source": "冷知识/2026-12-22_13_泳池水温为何不均.md",
+    "title": "冷知识科普｜同一座泳池，为何有的地方更凉？",
+    "category": "冷知识",
+    "guid": "冷知识:cabbe4e30f",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-cabbe4e30f.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/00ae7a9f1e.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_09_暴晒车厢怎样降温.md",
+    "source": "冷知识/2026-12-22_09_暴晒车厢怎样降温.md",
+    "title": "冷知识科普｜夏天车被晒透了，怎样降温更快？",
+    "category": "冷知识",
+    "guid": "冷知识:0b9c2a4579",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-0b9c2a4579.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/258abdf530.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_11_开冰箱能给房间降温吗.md",
+    "source": "冷知识/2026-12-22_11_开冰箱能给房间降温吗.md",
+    "title": "冷知识科普｜夏天打开冰箱门，真能给房间降温吗？",
+    "category": "冷知识",
+    "guid": "冷知识:7be2704cd3",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-7be2704cd3.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/53e8b294db.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_01_盐水导电与化学变化.md",
+    "source": "冷知识/2026-12-22_01_盐水导电与化学变化.md",
+    "title": "冷知识科普｜盐水一通电，导电本身就是化学变化吗？",
+    "category": "冷知识",
+    "guid": "冷知识:64155b8c67",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-64155b8c67.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/36cd8b366e.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
+    "sourceFile": "冷知识/2026-12-22_12_自热火锅的热量来源.md",
+    "source": "冷知识/2026-12-22_12_自热火锅的热量来源.md",
+    "title": "冷知识科普｜自热火锅不用插电，热量从哪里来？",
+    "category": "冷知识",
+    "guid": "冷知识:ff0245caca",
+    "articleUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-ff0245caca.md",
+    "mainImageUrl": "https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/20bf9ac947.jpg",
+    "pubDate": "2026-12-22T06:00:00.000Z"
+  },
+  {
     "sourceFile": "冷知识/2026-12-21_08_打火机压电点火原理.md",
     "source": "冷知识/2026-12-21_08_打火机压电点火原理.md",
     "title": "冷知识科普｜打火机一按就冒电火花，电从哪里来？",
