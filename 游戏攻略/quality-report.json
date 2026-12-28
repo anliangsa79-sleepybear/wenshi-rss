@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T06:49:39.425Z",
+  "generatedAt": "2026-12-27T09:12:27.361Z",
   "vertical": "游戏攻略",
-  "itemCount": 671,
+  "itemCount": 681,
   "errorCount": 0,
   "warningCount": 1,
   "p1ErrorCount": 0,
@@ -3583,6 +3583,116 @@
   ],
   "noImageItems": [],
   "items": [
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：从科学机器到炼金引擎，材料紧张时按三步建设",
+      "guid": "游戏攻略:eb0c91ad4f",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-资源升级顺序.md",
+      "bodyChars": 2839,
+      "paragraphCount": 28,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：从沃姆伍德到薇诺娜，选角色前先看队伍缺哪项工作",
+      "guid": "游戏攻略:73fca6b468",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-角色与队伍分工.md",
+      "bodyChars": 2435,
+      "paragraphCount": 25,
+      "headingCount": 11,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：第一晚之前，照明、采集和基地材料怎么分",
+      "guid": "游戏攻略:daab90e301",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-新手首轮资源.md",
+      "bodyChars": 2394,
+      "paragraphCount": 20,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：队伍准备外出时，先把集合点和撤回路线说清",
+      "guid": "游戏攻略:8c7ff144cc",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-多人行动与撤退.md",
+      "bodyChars": 2819,
+      "paragraphCount": 29,
+      "headingCount": 12,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：旧档回归先看世界和角色，别急着重建基地",
+      "guid": "游戏攻略:30531497fe",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-回归存档检查.md",
+      "bodyChars": 2441,
+      "paragraphCount": 24,
+      "headingCount": 11,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：两人各自探图后如何会合，先约好能认出的地标",
+      "guid": "游戏攻略:8262e8902e",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-单排组队协作.md",
+      "bodyChars": 2439,
+      "paragraphCount": 21,
+      "headingCount": 9,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：同一条路线反复失败，按时间、地形和制作条件查卡点",
+      "guid": "游戏攻略:039f195a52",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-卡点机制排查.md",
+      "bodyChars": 2781,
+      "paragraphCount": 28,
+      "headingCount": 13,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：威尔逊点了转化仍频繁折返，先查技能和背包的取舍",
+      "guid": "游戏攻略:5d6388b3f5",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-技能装备配置冲突.md",
+      "bodyChars": 2403,
+      "paragraphCount": 22,
+      "headingCount": 9,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：沿海岸探图时，怎样找到值得折回的内陆岔路",
+      "guid": "游戏攻略:74f834ed09",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-地图路线规划.md",
+      "bodyChars": 2291,
+      "paragraphCount": 18,
+      "headingCount": 8,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "游戏攻略｜《饥荒：联机版》（Don’t Starve Together）：一天总耗在基地？按季节和库存重排采集顺序",
+      "guid": "游戏攻略:e5c5ea9727",
+      "source": "游戏攻略/2026-12-26-饥荒联机版-日常任务排序.md",
+      "bodyChars": 2693,
+      "paragraphCount": 25,
+      "headingCount": 10,
+      "imageCount": 3,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
     {
       "title": "《暗黑破坏神：不朽》（Diablo Immortal）挑战秘境别把技能全交给小怪：把清场速度和首领爆发分开规划",
       "guid": "游戏攻略:67b1b83d20",
@@ -11137,5 +11247,11 @@
         "hasMainImage": true
       }
     ]
+  },
+  "incrementalPublication": {
+    "added": 10,
+    "baselineFeedItems": 767,
+    "baselineQualityItems": 671,
+    "note": "历史质量报告保留原有条目，本轮仅追加增量。"
   }
 }
