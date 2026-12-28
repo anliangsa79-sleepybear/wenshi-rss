@@ -9,9 +9,448 @@
     <atom:link href="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml" rel="self" type="application/rss+xml" />
     <description>冷知识 RSS：轻量科普与日常冷知识，包含文章正文和配图。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:42:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:45:56 GMT</lastBuildDate>
     <generator>垂类 RSS Builder</generator>
     <item>
+      <title>冷知识科普｜地球上究竟有多少个原子</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-977acc9939.md</link>
+      <guid isPermaLink="false">冷知识:977acc9939</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/f16252c0cd.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/f16252c0cd.jpg" alt="" /></p><p>如果能把地球上的原子逐个编号，号码会长得惊人。这个数字无法靠逐个清点得到，却可以借助地球质量和物质组成估算。估算之前，还得说明我们把哪些粒子算作原子。 从质量走到粒子数 化学中常用摩尔表示物质的量。一摩尔含有精确定义的阿伏伽德罗常数个指定粒子，约为六点零二乘十的二十三次方。知道某种元素的质量和摩尔质量，就能先算出摩尔数，再换算成原子数。 地球由许多元素组成。若知道每种元素占总质量的比例，可以分别用它的质量除以摩尔质量，再把得到的物质的量相加。各元素的原子质量不同，同样一千克的氧和铁包含的原子数也不同。 地球的组成从哪里知道 地壳岩石可以采样分析，地幔物质</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/f16252c0cd.jpg" alt="" /></figure>
+<p>如果能把地球上的原子逐个编号，号码会长得惊人。这个数字无法靠逐个清点得到，却可以借助地球质量和物质组成估算。估算之前，还得说明我们把哪些粒子算作原子。</p>
+<h2>从质量走到粒子数</h2>
+<p>化学中常用摩尔表示物质的量。一摩尔含有精确定义的阿伏伽德罗常数个指定粒子，约为六点零二乘十的二十三次方。知道某种元素的质量和摩尔质量，就能先算出摩尔数，再换算成原子数。 地球由许多元素组成。若知道每种元素占总质量的比例，可以分别用它的质量除以摩尔质量，再把得到的物质的量相加。各元素的原子质量不同，同样一千克的氧和铁包含的原子数也不同。</p>
+<h2>地球的组成从哪里知道</h2>
+<p>地壳岩石可以采样分析，地幔物质的线索来自火山岩、地震波和高压实验。地核无法直接取样，科学家结合地震传播、地球密度与陨石等资料推断其组成。不同模型对某些元素比例仍有差异。 地球总质量约为六乘十的二十四次方千克。若用每摩尔几十克量级的平均原子质量作粗略估算，得到的原子数在十的五十次方量级。这个数量级比末尾几位数字更有意义。</p>
+<h2>原子在岩石里怎样存在</h2>
+<p>岩石中的原子常以离子和晶体结构的形式结合。一个氧离子与中性氧原子具有相同的原子核，但电子数不同。估算地球元素的原子核数量时，可以按元素组成统计，不必假定每个原子都独立漂浮。 同位素也会带来细微差别。同一种元素的原子核含有相同质子数，中子数可能不同，质量随之变化。高精度计算需要知道同位素丰度，地球整体估算通常先处理更大的组成不确定性。</p>
+<h2>数字为什么要注明假设</h2>
+<p>地球质量本身有测量误差，内部成分模型也有不确定性。把这些近似量写成很多位数字，会给人过高精度的印象。用数量级表达，可以清楚呈现估算能力的边界。 一块岩石的质量与成分可以在实验室测量，再用同样的方法估算其中原子数。地球的计算沿用相同思路，只是需要把直接测量与内部结构模型结合起来。</p>
+<h2>换一种平均质量会差多少</h2>
+<p>假设地球物质的平均摩尔质量为每摩尔约三十克，把地球质量换成克后除以这个数，再乘阿伏伽德罗常数，结果约为一点二乘十的五十次方。这里的平均值只是方便估算的假设，实际数值需要按各元素的物质的量加权。 如果平均摩尔质量取值改变，估算结果会按反比例变化。对数量级问题，合理的组成假设往往足以判断答案有多大。若要计算某种元素的数量，则必须知道它在地球整体中的质量占比，地表岩石的组成也不能直接代表地核。 地球的大部分质量来自固体内部，大气与海洋的质量占比相对较小。若研究空气中某种气体的分子数，还要区分分子数和原子数。一个氧分子包含两个氧原子核，计数对象不同，得到的结果也会不同。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/earth/facts/&gt;</li>
+<li>&lt;https://www.nist.gov/si-redefinition/redefining-mole&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜反物质是什么，为什么制造成本很高</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-fcfbfb1b1d.md</link>
+      <guid isPermaLink="false">冷知识:fcfbfb1b1d</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/05fe56815e.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/05fe56815e.jpg" alt="" /></p><p>科幻作品常把反物质写成昂贵燃料。物理学中的反粒子与对应粒子具有相同质量，某些量子性质相反。电子对应的反粒子叫正电子，质子也有相应的反粒子。 反粒子怎样出现 高能过程可以把能量转化为粒子与反粒子，具体过程必须满足能量、动量和电荷等守恒关系。宇宙射线与大气相互作用时，也可能产生反粒子。某些放射性衰变会释放正电子。 反粒子遇到对应粒子时可能发生湮灭，质量和动能转化为其他粒子的能量。产生哪些粒子取决于初始状态和守恒条件。日常环境充满普通物质，反物质难以长期自然积累。 成本从哪里来 实验室产生的反粒子数量很少。加速、探测、筛选和保存都需要大型设备及能量投入。许多产</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/05fe56815e.jpg" alt="" /></figure>
+<p>科幻作品常把反物质写成昂贵燃料。物理学中的反粒子与对应粒子具有相同质量，某些量子性质相反。电子对应的反粒子叫正电子，质子也有相应的反粒子。</p>
+<h2>反粒子怎样出现</h2>
+<p>高能过程可以把能量转化为粒子与反粒子，具体过程必须满足能量、动量和电荷等守恒关系。宇宙射线与大气相互作用时，也可能产生反粒子。某些放射性衰变会释放正电子。 反粒子遇到对应粒子时可能发生湮灭，质量和动能转化为其他粒子的能量。产生哪些粒子取决于初始状态和守恒条件。日常环境充满普通物质，反物质难以长期自然积累。</p>
+<h2>成本从哪里来</h2>
+<p>实验室产生的反粒子数量很少。加速、探测、筛选和保存都需要大型设备及能量投入。许多产生的粒子不能进入可用的存储状态，效率也影响单位质量的成本。 储存反物质还要避免它与普通物质接触。带电粒子可以在电磁场中受到约束，中性反原子的保存又有不同困难。科研设施能够保存的数量与日常能源讨论中的质量相差极大。</p>
+<h2>为什么报价差异很大</h2>
+<p>所谓每克反物质多少钱，通常是根据特定装置的产率和运行成本作外推。设备类型、能源价格、产量和储存时间都会影响估算。实验室没有可按普通商品方式购买的大批量库存。 研究反物质的重要目标包括检验基本物理规律，以及理解宇宙中物质与反物质的不对称。医学成像中的正电子也来自特定过程。理解其价值，需要结合实际可获得的数量与用途。</p>
+<h2>反物质是否带负电</h2>
+<p>反物质的电荷取决于对应粒子。正电子带正电，反质子带负电，反氢原子整体可以呈电中性。反粒子与粒子之间还存在其他量子数的对应关系。电中性并不意味着反原子可以在普通物质中长期存在。 物质与反物质湮灭时会产生其他粒子，能量和动量仍须守恒。要评估其作为能源的意义，还要计算产生反物质所需的能量以及保存过程的损失。少量物质对应的能量很大，制造和利用的全过程仍受能量收支约束。 实验室测量反粒子性质，目的是比较它们与对应粒子的行为。宇宙中为何以普通物质为主，仍是基础物理的重要问题。成本估算会随技术进步变化，科研装置的用途也不以大规模燃料供应为目标。</p>
+<h2>质量很小也对应大量粒子吗</h2>
+<p>粒子的质量很小，因此即使实验中产生许多反粒子，合计质量仍可能微不足道。讨论产量时，研究者常用粒子数、束流强度或存储时间等指标。把这些指标换成克，需要明确粒子种类和有效数量。 正电子发射断层成像利用正电子与电子湮灭产生的光子进行探测。医学应用关心的是可控的放射性示踪过程和成像信息。它与把反物质储存为大规模能源面临的要求有很大差别。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://home.cern/science/physics/antimatter/&gt;</li>
+<li>&lt;https://www.nibib.nih.gov/science-education/science-topics/positron-emission-tomography-pet&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜肥皂泡为什么总喜欢变圆</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-86c2be4975.md</link>
+      <guid isPermaLink="false">冷知识:86c2be4975</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/21bb1aa71f.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/21bb1aa71f.jpg" alt="" /></p><p>吹出的肥皂泡刚离开吹口时可能拉成长椭圆，飘一会儿又变得圆润。薄薄的液膜为什么会呈现这种形状？表面张力和内外气压共同决定了它的形态。 表面张力让面积变小 液体表面的分子环境与内部不同。扩大液面需要做功，这种与面积变化有关的作用用表面张力描述。在体积固定的各种封闭形状中，球的表面积最小，因此自由悬浮的泡倾向于接近球形。 肥皂泡的膜有内外两个液面，两面都参与表面张力作用。泡内气压略高于外界，压力差与膜的曲率有关。泡越小，在表面张力相同的理想条件下，所需的压力差通常越大。 肥皂为什么有帮助 清水形成的薄膜容易迅速破裂。肥皂等表面活性剂能改变液面性质，并帮助薄膜在</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/21bb1aa71f.jpg" alt="" /></figure>
+<p>吹出的肥皂泡刚离开吹口时可能拉成长椭圆，飘一会儿又变得圆润。薄薄的液膜为什么会呈现这种形状？表面张力和内外气压共同决定了它的形态。</p>
+<h2>表面张力让面积变小</h2>
+<p>液体表面的分子环境与内部不同。扩大液面需要做功，这种与面积变化有关的作用用表面张力描述。在体积固定的各种封闭形状中，球的表面积最小，因此自由悬浮的泡倾向于接近球形。 肥皂泡的膜有内外两个液面，两面都参与表面张力作用。泡内气压略高于外界，压力差与膜的曲率有关。泡越小，在表面张力相同的理想条件下，所需的压力差通常越大。</p>
+<h2>肥皂为什么有帮助</h2>
+<p>清水形成的薄膜容易迅速破裂。肥皂等表面活性剂能改变液面性质，并帮助薄膜在局部变薄时产生恢复作用。液膜中的液体仍会流动，蒸发和重力排液也会影响泡的寿命。 泡并非永远完美圆整。空气阻力、风和泡自身振动都能使它变形。大泡的形状可能被气流拉长，接触桌面或其他泡时，边界条件又会改变，出现平面或弯曲的接触面。</p>
+<h2>两个泡碰在一起</h2>
+<p>两个泡接触时，中间可能形成一层共同液膜。膜的弯曲方向与两侧气压差有关。若两个泡大小不同，较小泡内压力通常更高，共同膜会向较大泡一侧弯曲。 气体还可能穿过液膜缓慢扩散，让小泡变小、大泡变大。肥皂泡的演变同时涉及表面能、压力和气体传递。泡群看起来像许多圆球挤在一起，内部结构却受到相邻泡的共同约束。</p>
+<h2>为什么会看到多边形</h2>
+<p>把许多泡夹在透明平板之间，俯视时常看见多边形轮廓。液膜在交线处相接，表面张力趋于平衡。理想的泡沫中，薄膜交线与夹角具有规律，平板限制了泡的三维形状。 观察一个独立泡和一团泡沫，能看到同一种表面张力在不同条件下产生的形状。球形是自由泡常见的平衡近似，挤压和接触会让形状发生变化。</p>
+<h2>从一滴水理解表面积</h2>
+<p>在不受明显外力的条件下，小水滴也常接近球形。水滴越小，表面张力相对于重力的影响通常越显著。较大的水滴落在桌面上时，重力和与桌面的相互作用会让它摊开，形状由多个因素决定。 球形的解释还包含体积约束。把同一团液体拉长，表面积一般会增加。对肥皂泡而言，空气体积也会随压力变化，薄膜厚度还在改变。把这些变化暂时忽略，才能清楚看到表面张力偏向较小面积的效果。 多个泡组成泡沫时，每个泡都受到邻居限制，内部膜面共享边界。泡沫随时间变粗，可能涉及气体穿膜扩散和液膜破裂。观察泡群变化时，可以同时留意形状和大小，理解它们受到的不同约束。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://openstax.org/books/college-physics/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action&gt;</li>
+<li>&lt;https://wonders.physics.wisc.edu/science-of-bubbles/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜粉笔落地为什么常常断成两截</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-3ca76c9f5a.md</link>
+      <guid isPermaLink="false">冷知识:3ca76c9f5a</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d7ec00489d.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d7ec00489d.jpg" alt="" /></p><p>一根粉笔从桌边滚落，捡起来时常只剩两三段。粉笔细长又脆，撞击地面的瞬间会产生应力。断裂位置和段数取决于撞击姿态、材料缺陷和受力过程。 脆性材料怎样断开 粉笔主要由多孔的矿物材料组成。外力作用时，它能发生少量变形。局部拉应力超过材料承受能力后，微小裂纹可能扩展，最终贯穿截面。 细长杆横向受力时容易弯曲。弯曲会让一侧受拉、另一侧受压。许多脆性材料对拉伸较敏感，裂纹常从受拉区域或已有缺陷附近开始发展。 为什么中间容易断 粉笔斜着撞地时，一端先接触地面，另一部分仍在运动。瞬间产生的弯曲与振动会沿杆传播。某些受力条件下，中段可能出现较大的弯曲应力。 实际撞击没有固</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/d7ec00489d.jpg" alt="" /></figure>
+<p>一根粉笔从桌边滚落，捡起来时常只剩两三段。粉笔细长又脆，撞击地面的瞬间会产生应力。断裂位置和段数取决于撞击姿态、材料缺陷和受力过程。</p>
+<h2>脆性材料怎样断开</h2>
+<p>粉笔主要由多孔的矿物材料组成。外力作用时，它能发生少量变形。局部拉应力超过材料承受能力后，微小裂纹可能扩展，最终贯穿截面。 细长杆横向受力时容易弯曲。弯曲会让一侧受拉、另一侧受压。许多脆性材料对拉伸较敏感，裂纹常从受拉区域或已有缺陷附近开始发展。</p>
+<h2>为什么中间容易断</h2>
+<p>粉笔斜着撞地时，一端先接触地面，另一部分仍在运动。瞬间产生的弯曲与振动会沿杆传播。某些受力条件下，中段可能出现较大的弯曲应力。 实际撞击没有固定支点，也可能发生滚动和弹跳。裂纹的位置受到孔隙、划痕和制造差异影响。断成两截很常见，断成多段或保持完整也都可能发生。</p>
+<h2>落下高度有什么影响</h2>
+<p>高度增加通常使撞击前的动能增大。材料能通过破裂、声音、热和地面变形等途径分散能量。软地面延长接触时间，可能降低峰值应力，硬地面则可能造成更剧烈的冲击。 粉笔受潮后性质也会改变。观察断面可以看见颗粒和孔隙，某些裂纹可能沿较弱区域扩展。仅凭断裂段数很难倒推出准确的落下高度。</p>
+<h2>断成两半有固定规律吗</h2>
+<p>静态弯曲试验中，支撑位置与加载位置可以决定应力分布。粉笔自由落地时，接触点和受力方向快速变化，不能直接套用一个固定支点的模型。材料内部的应力波也会反射和叠加。 若粉笔已有微小裂纹，裂纹尖端附近的应力会集中。较低的整体载荷也可能让裂纹继续扩展。不同批次粉笔的孔隙率、黏结情况和截面形状不同，断裂表现便可能有明显差别。 比较多次自然掉落的结果，可以记录断裂位置、地面材质和落地姿态。若要研究高度的影响，还需要控制其他条件并统计足够多的样本。一次恰好断成两截，只能说明那次受力过程满足了断裂条件。</p>
+<h2>断面能告诉我们什么</h2>
+<p>粉笔断面通常粗糙，能看见细颗粒和孔隙。裂纹可能绕过较强颗粒，也可能穿过较弱的黏结区域。断面的形状保留了一部分破坏过程的信息，观察断面有助于理解材料内部结构。 如果粉笔横着落下，多个位置可能几乎同时接触地面。若一端先落地，弯曲和压缩的组合又不同。材料试验会区分拉伸强度、抗压强度和断裂韧性，这些量共同影响实际破坏。 粉笔断成两段后，剩余动能还可能使碎段再次碰撞。第一次断裂与最终看到的碎段数之间有时间过程，慢动作影像可以帮助区分这些事件。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.usna.edu/NAOE/_files/documents/Courses/EN380/Course_Notes/Ch11_Fracture.pdf&gt;</li>
+<li>&lt;https://ocw.mit.edu/courses/3-35-fracture-and-fatigue-fall-2003/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜红光加绿光变黄，音符为什么不会合成一个音</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-ad8bf3c4db.md</link>
+      <guid isPermaLink="false">冷知识:ad8bf3c4db</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b1b4ef7e45.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b1b4ef7e45.jpg" alt="" /></p><p>舞台上的红绿灯光叠在一起，墙面可能显出黄色。钢琴同时按下 do 和 mi，耳朵通常还能分辨两个音。眼睛和耳朵都接收叠加的波，感官处理这些信号的方式却有差别。 颜色来自视觉系统的响应 人眼视网膜有几类视锥细胞，对不同波长范围的光敏感。红光和绿光同时进入眼睛时，会以一定比例刺激这些细胞。某些强度组合产生的响应，与看到黄色单色光时足够相近，于是感到黄色。 光的频率成分仍然包含红和绿。两束光通常不会因为照在同一处就生成新的黄色单色光。光谱仪可以区分红绿混合光与特定波长的黄光，即使人眼觉得它们相似。 耳朵怎样分解声音 空气中的声压变化传入耳朵，耳蜗内不同位置对不同</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b1b4ef7e45.jpg" alt="" /></figure>
+<p>舞台上的红绿灯光叠在一起，墙面可能显出黄色。钢琴同时按下 do 和 mi，耳朵通常还能分辨两个音。眼睛和耳朵都接收叠加的波，感官处理这些信号的方式却有差别。</p>
+<h2>颜色来自视觉系统的响应</h2>
+<p>人眼视网膜有几类视锥细胞，对不同波长范围的光敏感。红光和绿光同时进入眼睛时，会以一定比例刺激这些细胞。某些强度组合产生的响应，与看到黄色单色光时足够相近，于是感到黄色。 光的频率成分仍然包含红和绿。两束光通常不会因为照在同一处就生成新的黄色单色光。光谱仪可以区分红绿混合光与特定波长的黄光，即使人眼觉得它们相似。</p>
+<h2>耳朵怎样分解声音</h2>
+<p>空气中的声压变化传入耳朵，耳蜗内不同位置对不同频率的振动较敏感。多个音同时响起时，耳蜗可以在不同位置产生响应，大脑由此得到多个频率成分的线索。 两个音的波形会在线性近似下相加。听见和弦时，原来的频率成分通常仍在。音高感受还受到泛音、音量和听觉经验影响，有些组合会产生拍频或其他听觉现象。</p>
+<h2>黄色和和弦都不是简单算术</h2>
+<p>红绿光的比例变化，看到的颜色可能偏橙或偏黄绿。音符的音量变化，也会改变和弦中各声部的突出程度。两种感知都依赖输入比例和感官特性。 颜色还可通过不同光谱得到近似相同的视觉感受。声音中某个基频缺失时，人耳有时仍能根据泛音推断其音高。感知系统会利用输入中的结构，结果与物理信号之间并非一一对应。</p>
+<h2>从灯光和乐器看叠加</h2>
+<p>用彩色灯照墙和在纸上混合颜料，结果可能不同，因为颜料会吸收部分光。听合奏时，乐器的音色和空间反射又影响分辨能力。理解混合现象，先要明确叠加的是哪种物理量，以及由什么感官接收。</p>
+<h2>波叠加后还保留哪些信息</h2>
+<p>两种不同频率的声音同时到达耳朵，空气压力的变化可以分解成相应的频率成分。钢琴每个音还含有许多泛音，两个音的频谱可能有重合。音色较复杂时，听出每个音的难易程度也会改变。 视觉的三类视锥细胞对波长的响应范围彼此重叠。不同光谱可能产生相近的三类响应，这种现象称为同色异谱。用棱镜或光谱仪分开光，能够看到混合光与单色光在物理组成上的差异。 用录音分析软件观察两个音的频谱，可以找到各自的频率峰。舞台灯光的光谱也可以测量。两个例子都涉及波的叠加，感官能分辨多少信息，取决于接收系统如何响应这些成分。</p>
+<h2>钢琴的两个音会产生新频率吗</h2>
+<p>在线性传播的近似下，两种频率的声波叠加，频谱中仍可找到原来的成分。乐器和耳朵都有可能出现非线性响应，某些条件下会产生额外频率。日常听见的和弦还受音量、音色和训练经验影响。 把红绿灯的亮度分别调节，混合色会沿不同方向变化。两束光照到有色墙面时，墙面反射率也参与决定结果。比较视觉和听觉时，先区分物理信号的组成，再讨论感官形成的体验。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://openstax.org/books/college-physics/pages/26-3-color-and-color-vision&gt;</li>
+<li>&lt;https://www.nidcd.nih.gov/health/how-do-we-hear&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜火焰能导电吗，为什么差别很大</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-da90b2d6a9.md</link>
+      <guid isPermaLink="false">冷知识:da90b2d6a9</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c37c10d553.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c37c10d553.jpg" alt="" /></p><p>蜡烛火焰看起来像一层透明气体。气体平时很难导电，火焰却可能含有能移动的带电粒子。它的导电能力随燃烧状态和测量条件变化，不能简单视为金属导线。 载流子从哪里来 燃烧区内发生复杂的化学反应，部分过程会产生离子和电子。高温也会影响粒子的碰撞和电离。普通火焰中绝大多数粒子仍然是中性的，带电粒子只占很小比例。 施加电场时，正负电荷朝不同方向运动，形成电流。带电粒子与中性分子碰撞，限制了迁移速度。粒子数量、种类和电场强度都会影响测得的电流。 火焰各处一样吗 火焰内部温度和化学成分分布不均匀。燃料与氧气混合的程度也不同，载流子产生和消失的速率随位置变化。测量电极所在区</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c37c10d553.jpg" alt="" /></figure>
+<p>蜡烛火焰看起来像一层透明气体。气体平时很难导电，火焰却可能含有能移动的带电粒子。它的导电能力随燃烧状态和测量条件变化，不能简单视为金属导线。</p>
+<h2>载流子从哪里来</h2>
+<p>燃烧区内发生复杂的化学反应，部分过程会产生离子和电子。高温也会影响粒子的碰撞和电离。普通火焰中绝大多数粒子仍然是中性的，带电粒子只占很小比例。 施加电场时，正负电荷朝不同方向运动，形成电流。带电粒子与中性分子碰撞，限制了迁移速度。粒子数量、种类和电场强度都会影响测得的电流。</p>
+<h2>火焰各处一样吗</h2>
+<p>火焰内部温度和化学成分分布不均匀。燃料与氧气混合的程度也不同，载流子产生和消失的速率随位置变化。测量电极所在区域不同，所得结果可能相差很大。 燃烧生成的粒子还会复合，电荷从气体中消失。气流不断把粒子带离反应区，所以火焰中的导电状态需要持续的反应维持。火熄灭后，相关导电效应通常很快减弱。</p>
+<h2>为什么不能把火当电线</h2>
+<p>金属内部有大量可移动电子，普通火焰的带电粒子密度通常低得多。电流与电压之间也未必呈简单线性关系。某些火焰监测设备利用微弱电流识别火焰存在，具体读数依赖设备设计。 观察火焰导电性需要专业设备和适当防护。家用火焰附近不宜自行接入电源。理解导电现象时，区分化学反应产生的载流子与材料本身的导电性质很重要。</p>
+<h2>导电和电离有什么关系</h2>
+<p>气体中的电流依赖带电粒子的数量与迁移能力。即使粒子很少，只要仪器足够灵敏，也可能测出电流。气体温度升高会改变碰撞过程，但普通燃烧火焰中的电荷生成还与化学反应有关。 电流随外加电场变化时，收集到的电荷数量也会变化。有些条件下，电场足以把产生的电荷较快收集到电极，继续增加电压未必按比例增加电流。测量曲线因此可能偏离金属导线常见的欧姆关系。 火焰监测中的读数还受到电极表面状态、气流和电路设计影响。设备需要区分真实火焰信号与其他微弱电流。看到仪器显示一个电流值时，应结合其测量条件理解，不能把它直接当作所有火焰的固定性质。</p>
+<h2>温度高就一定像金属吗</h2>
+<p>高温并不能单独决定气体电导率。气体成分、反应过程和电离程度都会影响带电粒子的数量。普通火焰与高度电离的等离子体差别很大，火焰发光也不能证明其中有大量自由电子。 光的颜色可能来自受激分子的辐射或炽热颗粒。不同发光机制与导电机制之间没有简单的一一对应。想比较两种火焰，需要控制测量条件并分别观察温度、成分和电流等量。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.mdpi.com/1422-0067/9/8/1416&gt;</li>
+<li>&lt;https://www.mdpi.com/1424-8220/21/3/697&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜普朗克常量最初是怎样得出来的</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-fb5e41f9c5.md</link>
+      <guid isPermaLink="false">冷知识:fb5e41f9c5</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b4336a06ca.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b4336a06ca.jpg" alt="" /></p><p>今天的国际单位制给普朗克常量一个精确数值。这个常量最初出现时，物理学家正在研究热物体发出的光。它把辐射频率与能量尺度联系起来。 黑体辐射留下难题 理想黑体能吸收照到它上面的辐射，也会按温度发出特定光谱。十九世纪末的测量显示，经典理论在高频部分遇到困难。直接沿用某些经典假设，会预测不符合实验的能量分布。 普朗克尝试用新的数学假设描述物质与辐射的能量交换。在他的模型中，振子的能量取离散的值，相邻能量间隔与频率成正比。比例系数就是后来以他命名的常量。 数值怎样从实验来 把理论给出的辐射光谱与不同温度下的测量数据比较，可以估计常量的数值。光谱形状和温度关系都提供</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/b4336a06ca.jpg" alt="" /></figure>
+<p>今天的国际单位制给普朗克常量一个精确数值。这个常量最初出现时，物理学家正在研究热物体发出的光。它把辐射频率与能量尺度联系起来。</p>
+<h2>黑体辐射留下难题</h2>
+<p>理想黑体能吸收照到它上面的辐射，也会按温度发出特定光谱。十九世纪末的测量显示，经典理论在高频部分遇到困难。直接沿用某些经典假设，会预测不符合实验的能量分布。 普朗克尝试用新的数学假设描述物质与辐射的能量交换。在他的模型中，振子的能量取离散的值，相邻能量间隔与频率成正比。比例系数就是后来以他命名的常量。</p>
+<h2>数值怎样从实验来</h2>
+<p>把理论给出的辐射光谱与不同温度下的测量数据比较，可以估计常量的数值。光谱形状和温度关系都提供约束。随着实验精度提高，常量的测量方法和不确定度不断改进。 后来光电效应等现象也涉及光子能量与频率的关系。一个光子的能量可以写成普朗克常量乘以频率。不同实验对同一个常量给出一致约束，体现了它在量子理论中的作用。</p>
+<h2>现在为什么是精确值</h2>
+<p>国际单位制重新定义千克后，普朗克常量的数值被固定。实验室可以利用与它有关的量子电学关系实现质量单位。固定数值的选择参考了此前多种高精度测量。 常量的定义值为六点六二六零七零一五乘十的负三十四次方焦耳秒。焦耳秒是其单位。这个很小的数值与人类日常单位尺度有关，不能仅凭数值大小判断量子效应是否重要。</p>
+<h2>定义值与测量值怎样联系</h2>
+<p>在现行国际单位制中，普朗克常量的数值固定为六点六二六零七零一五乘十的负三十四次方，单位为焦耳秒。这里的焦耳秒表示能量与时间的乘积。写成光子能量与频率的关系时，单位也能对应起来。 固定常量数值之后，实验室仍需通过实际装置实现质量等单位。实验测量存在不确定度，装置的校准与环境控制依然重要。历史上测得的数值经过多种方法相互检验，为选定定义值提供了依据。 普朗克常量出现在量子理论的多个关系式中。频率越高，单个光子的能量越大。常量数值与所用单位有关，理解它的物理意义时，要结合量与量之间的关系以及实验尺度。</p>
+<h2>这个常量怎样改变物理图景</h2>
+<p>在经典理论里，许多量可以连续变化。量子理论中，某些系统的允许能量状态具有离散结构。普朗克常量给出了量子效应的基本尺度，它也出现在动量与波长等关系中。 从热辐射到原子光谱，研究者用同一个常量连接不同现象。每次实验都需要明确测量的物理量和单位。理解常量的历史，可以看到理论假设怎样通过新的实验逐渐获得检验。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.nist.gov/physics/explainers/planck-constant&gt;</li>
+<li>&lt;https://www.nist.gov/si-redefinition/kilogram/kilogram-mass-and-plancks-constant&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜全人类同向走路，地球自转会变吗</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-f8db858dab.md</link>
+      <guid isPermaLink="false">冷知识:f8db858dab</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/74e10a3f4c.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/74e10a3f4c.jpg" alt="" /></p><p>假设地球上的人同时向同一方向走，地球会不会被带得转快一些？人和地面之间通过摩擦交换作用力。要讨论自转变化，首先要把人和地球作为一个系统来看。 角动量怎样交换 物体绕轴运动时有角动量，它与质量、离轴距离和运动速度有关。人迈步时脚向地面施力，地面对人施加反作用力。双方之间的作用可以改变各自的角动量。 如果忽略外部力矩，整个系统的角动量守恒。人相对地面运动时，固体地球可能获得相反方向的微小变化。这个变化取决于运动方向相对于地轴的分量。 同一方向指哪里 地球表面各处的东方指向不同的空间方向。沿纬线向东走与大家朝某个遥远星座的方向走，几何关系不同。南北方向的运动对</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/74e10a3f4c.jpg" alt="" /></figure>
+<p>假设地球上的人同时向同一方向走，地球会不会被带得转快一些？人和地面之间通过摩擦交换作用力。要讨论自转变化，首先要把人和地球作为一个系统来看。</p>
+<h2>角动量怎样交换</h2>
+<p>物体绕轴运动时有角动量，它与质量、离轴距离和运动速度有关。人迈步时脚向地面施力，地面对人施加反作用力。双方之间的作用可以改变各自的角动量。 如果忽略外部力矩，整个系统的角动量守恒。人相对地面运动时，固体地球可能获得相反方向的微小变化。这个变化取决于运动方向相对于地轴的分量。</p>
+<h2>同一方向指哪里</h2>
+<p>地球表面各处的东方指向不同的空间方向。沿纬线向东走与大家朝某个遥远星座的方向走，几何关系不同。南北方向的运动对自转轴角动量的影响也不同。 靠近赤道的人离地轴更远，相同的东西向速度对应更大的轴向角动量。靠近两极时，离轴距离很小。计算整体变化需要知道每个人的位置、速度和行走路线。</p>
+<h2>变化为什么极小</h2>
+<p>地球的质量和转动惯量都非常大。人类总质量相对很小，步行速度也有限。即使许多人同步运动，对地球自转速度的影响仍然极其微小。 人停下或走回原处时，角动量还会再次交换。大气、海洋和固体地球之间本来就持续交换角动量，地球自转周期存在可测的细微变化。人类步行的设想可以帮助理解守恒关系。</p>
+<h2>可以做怎样的数量估算</h2>
+<p>把全体人的质量加起来，仍远小于地球质量。估算自转变化时，还需把人的东西向速度乘以离地轴距离，并对所有人求和。若有人朝东、有人朝西，贡献可能相互抵消。只知道人数，无法确定变化的大小和方向。 在假设所有人都沿纬线向东走的简化模型中，人相对于地面增加向东运动，地球获得相反的轴向角动量变化。真实道路和地形会限制路线，脚步也会不断加速与减速。计算平均效应需要说明采用的时间段。 地球的自转变化还受海洋、大气与内部物质运动影响。测量地球自转时，科学家需要建立稳定的天文参考方向。人类同步行走的设想有助于理解交换过程，日常观测中还要考虑许多更大的自然变化。</p>
+<h2>角动量和能量是两个量</h2>
+<p>行走需要肌肉消耗化学能，角动量守恒描述的则是旋转运动的变化。即使系统总角动量近似不变，内部仍可以发生能量转换。脚与地面的摩擦让人能够前进，也把作用传给地球。 若行走者在赤道向东走，可以把他的运动与地面原有自转速度合成。地球受到的反作用会带来微小调整。要给出准确数值，还需计入人的起始状态、地球转动惯量和路线变化。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum&gt;</li>
+<li>&lt;https://openstax.org/books/college-physics-2e/pages/10-5-angular-momentum-and-its-conservation&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜头发那么软，为什么会根根竖起来</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-c73bb9803e.md</link>
+      <guid isPermaLink="false">冷知识:c73bb9803e</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/69ee329029.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/69ee329029.jpg" alt="" /></p><p>梳头时头发偶尔像被看不见的手拉起。干燥天气里，发丝彼此分开，甚至贴向附近物体。头发的柔软程度没有突然改变，变化来自作用在发丝上的电力。 电荷怎样留在头发上 梳子与头发反复接触和分离时，材料之间可能发生电荷转移。头发和梳子带上不同净电荷。电荷不容易迅速流走时，静电效应就会维持一段时间。 许多发丝带有同种电荷时会互相排斥。头发本身很轻，电力足以让它偏离原来的方向。每根发丝还受到重力、弯曲弹力和发根约束，最后的形状由这些作用共同决定。 为什么长发也能抬起 柔软意味着头发容易弯曲，弯曲所需的力矩较小。长发受到的重量更大，弯曲形态也更复杂。电力沿发丝分布时，局部发</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/69ee329029.jpg" alt="" /></figure>
+<p>梳头时头发偶尔像被看不见的手拉起。干燥天气里，发丝彼此分开，甚至贴向附近物体。头发的柔软程度没有突然改变，变化来自作用在发丝上的电力。</p>
+<h2>电荷怎样留在头发上</h2>
+<p>梳子与头发反复接触和分离时，材料之间可能发生电荷转移。头发和梳子带上不同净电荷。电荷不容易迅速流走时，静电效应就会维持一段时间。 许多发丝带有同种电荷时会互相排斥。头发本身很轻，电力足以让它偏离原来的方向。每根发丝还受到重力、弯曲弹力和发根约束，最后的形状由这些作用共同决定。</p>
+<h2>为什么长发也能抬起</h2>
+<p>柔软意味着头发容易弯曲，弯曲所需的力矩较小。长发受到的重量更大，弯曲形态也更复杂。电力沿发丝分布时，局部发丝可能先翘起，整束头发未必完全竖直。 空气湿度较高时，表面水分有利于电荷泄漏，静电现象往往减弱。头发护理用品、梳子材质以及接触方式也会改变结果，因此同一把梳子在不同日子表现可能不同。</p>
+<h2>竖发不一定都是静电</h2>
+<p>人的毛囊周围有立毛肌，寒冷或情绪变化时可使毛发竖起。头皮上的长发受到长度和重量限制，立毛肌作用通常难以造成夸张的整束竖起。观察皮肤是否出现鸡皮疙瘩，有助于区分两种机制。 电荷分布也受到附近物体影响。带电发丝靠近导体时，导体表面电荷会重新分布，产生吸引。看到头发贴近墙面，可以从电荷与极化的相互作用寻找解释。</p>
+<h2>电力怎样让轻软物体偏转</h2>
+<p>发丝越细，弯曲刚度通常越小。即使电力很弱，也可能造成明显的偏转。头发根部固定在头皮上，沿长度方向受到的电力和重力共同决定弯曲形状。某些发丝互相遮挡或接触，实际排列会更加复杂。 静电的电荷总量可以很少，却能在很小的距离上产生明显作用。电荷沿材料表面分布，尖端附近的电场可能增强。空气湿度和表面污染会改变泄漏速度，因而影响发丝保持竖立的时间。 观察梳头后的变化时，可以比较潮湿和干燥环境里的情况。也可以留意衣服与头发接触后是否出现吸引。不同材料的接触历史影响带电情况，单凭一次现象很难给所有材料排出固定顺序。</p>
+<h2>发根固定会改变结果</h2>
+<p>一根悬挂的细线受到横向力时，会偏离原来的位置。头发也有类似的受力关系，但它具有弯曲刚度，还与相邻发丝发生接触。发丝越长，电力作用的位置与发根之间的力臂可能越大。 静电现象中，电场可以让没有净电荷的物体发生极化，带电物体因此可能吸引轻纸片。头发之间的排斥则与电荷分布有关。看到头发朝某个物体倾斜时，附近物体是否带电也是重要线索。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Static-Electricity/Triboelectric-Charging/Lecture-Notes/LessonNotes.pdf&gt;</li>
+<li>&lt;https://health.clevelandclinic.org/why-do-you-get-goosebumps&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜向相反方向发光，能测出地球的绝对速度吗</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-2fbb96fd22.md</link>
+      <guid isPermaLink="false">冷知识:2fbb96fd22</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/83fd17e0e4.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/83fd17e0e4.jpg" alt="" /></p><p>设想在实验室里向相反方向发出两束光，再比较它们走过等长路径所需的时间。地球在运动，两个时间会不会不同？这个问题涉及怎样定义同时、距离和测量时钟。 局部测量光速 狭义相对论中，真空光速在所有惯性参考系中相同。实验室里的观察者若用本地尺和符合相对论约定的时钟测量，会得到相同的真空光速。地球绕太阳的运动不会在实验室内产生可用于测量绝对运动的光速差。 真实实验需要处理介质折射率、仪器延迟、振动和温度变化。空气中的光速与真空不同，光路长度也可能随环境改变。微小时间差首先需要排查这些因素。 单程时间需要两只钟 若发射端和接收端分开，测单程时间需要确定两地时钟怎样同步</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/83fd17e0e4.jpg" alt="" /></figure>
+<p>设想在实验室里向相反方向发出两束光，再比较它们走过等长路径所需的时间。地球在运动，两个时间会不会不同？这个问题涉及怎样定义同时、距离和测量时钟。</p>
+<h2>局部测量光速</h2>
+<p>狭义相对论中，真空光速在所有惯性参考系中相同。实验室里的观察者若用本地尺和符合相对论约定的时钟测量，会得到相同的真空光速。地球绕太阳的运动不会在实验室内产生可用于测量绝对运动的光速差。 真实实验需要处理介质折射率、仪器延迟、振动和温度变化。空气中的光速与真空不同，光路长度也可能随环境改变。微小时间差首先需要排查这些因素。</p>
+<h2>单程时间需要两只钟</h2>
+<p>若发射端和接收端分开，测单程时间需要确定两地时钟怎样同步。同步约定是问题的一部分。若让光返回同一个出发点，可以用同一只钟测往返时间，减少远处时钟同步带来的困难。 不同方向的往返光速实验对检验相对论很重要。实验结果与真空光速的各向同性相符，测量精度不断提高。地球自转还会在某些闭合路径和非惯性测量中产生可计算的效应。</p>
+<h2>宇宙膨胀能提供参考吗</h2>
+<p>宇宙微波背景定义了一种方便的宇宙学参考状态。地球相对它的运动可以通过背景辐射的方向性温差等观测估计。这个速度有明确的参照对象，不能称为脱离参照系的绝对速度。 局部实验室的两束光无法直接测出地球随宇宙膨胀的某个统一速度。膨胀描述远处共动天体之间距离的演化。讨论这类问题时，先确定比较的对象和距离定义，才能选择相应的观测方法。</p>
+<h2>为什么宇宙膨胀没有统一流速</h2>
+<p>在标准宇宙学模型中，膨胀体现为远距离关系随时间改变。离某个共动观察者越远的天体，可以有越大的宇宙学退行速度。银河系和太阳系内部受引力束缚，不能给地球指定一个由膨胀产生的统一速度。 宇宙微波背景的温度在天空不同方向略有差异，其中有观察者相对背景运动的贡献。通过分析这种方向性，可以估计太阳系相对背景的速度。地球绕太阳公转还会带来随时间变化的部分，测量需要区分这些贡献。 若比较两个独立时钟记录的光传播时间，必须说明时钟同步方式和路径形状。旋转平台上的闭合光路还可能出现与旋转有关的时间差。这样的实验测量有明确的物理参照，与给宇宙膨胀指定一个绝对速度是不同的问题。</p>
+<h2>旋转实验与平移实验有什么区别</h2>
+<p>匀速直线运动的惯性实验室中，局部真空光速测量遵循相同规律。旋转实验室属于非惯性情形，沿闭合路径传播的光可能出现方向相关的时间差。环形光学仪器可利用这种效应测量旋转。 这种时间差有明确的路径和转动条件。分析时需要把光在路径上的传播与接收端的运动一起考虑。实验室读数可以检验旋转模型，解释它时必须说明路径是否闭合以及参考系怎样选取。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.einstein-online.info/en/speed_of_light/&gt;</li>
+<li>&lt;https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜星光从多少年前出发，天文学家怎么算</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-57a6ebd9b2.md</link>
+      <guid isPermaLink="false">冷知识:57a6ebd9b2</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/523e3e4ade.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/523e3e4ade.jpg" alt="" /></p><p>夜空里的一颗恒星离我们有多远，决定了我们看到的是多久以前的它。光在真空中传播的速度有限，测得距离后，可以在适用条件下用距离除以光速估算传播时间。 近处恒星怎样测距离 地球绕太阳运行，从轨道不同位置看附近恒星，恒星相对遥远背景会有微小位置变化。这种周年视差可以用几何关系换算成距离。视差角越小，通常意味着恒星越远。 以秒差距为单位时，距离约等于一除以视差角的角秒数。一秒差距约等于三点二六光年。对于银河系附近且相对运动影响可忽略的恒星，光行时间以年计，数值近似等于距离以光年计的数值。 远方星系为什么复杂 宇宙膨胀使光传播期间的空间尺度发生变化。今天测得的某种距</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/523e3e4ade.jpg" alt="" /></figure>
+<p>夜空里的一颗恒星离我们有多远，决定了我们看到的是多久以前的它。光在真空中传播的速度有限，测得距离后，可以在适用条件下用距离除以光速估算传播时间。</p>
+<h2>近处恒星怎样测距离</h2>
+<p>地球绕太阳运行，从轨道不同位置看附近恒星，恒星相对遥远背景会有微小位置变化。这种周年视差可以用几何关系换算成距离。视差角越小，通常意味着恒星越远。 以秒差距为单位时，距离约等于一除以视差角的角秒数。一秒差距约等于三点二六光年。对于银河系附近且相对运动影响可忽略的恒星，光行时间以年计，数值近似等于距离以光年计的数值。</p>
+<h2>远方星系为什么复杂</h2>
+<p>宇宙膨胀使光传播期间的空间尺度发生变化。今天测得的某种距离和光发出时的距离可以不同。把今天的距离直接除以光速，通常不能得到正确的回望时间。 天文学家测量星系光谱的红移，再结合宇宙膨胀模型计算回望时间。模型中的膨胀速率随时代变化，所选宇宙学参数会影响结果。红移还可能包含天体自身运动的贡献。</p>
+<h2>光年是什么单位</h2>
+<p>光年表示光在一年内走过的距离。说一颗恒星距我们十光年，意味着它的光在近似静态条件下需要约十年传播。恒星可能已经变化，我们看到的光仍记录着发射时的状态。 观测报告里还会出现光度距离、角直径距离等名称。它们分别用于解释亮度与角大小，远距离时数值可能不同。读到距离数字，先看采用的定义，再判断能否直接换算成时间。</p>
+<h2>用一个视差例子计算</h2>
+<p>若一颗恒星的周年视差为零点一角秒，按理想几何关系，距离约为十秒差距，换算约三十二点六光年。忽略恒星运动和星际介质的细节，光行时间约为三十二点六年。实际测量要拟合自行与视差等不同运动成分。 视差非常小时，测量误差会显著影响距离估计。直接把带噪声的视差取倒数，可能产生偏差。天文学家会结合测量误差和其他距离线索，给出适当的不确定范围。恒星距离并非都能用同一种方法测出。 更远天体可以利用特定类型恒星或超新星的亮度关系估距。尘埃会削弱和改变光谱，需要相应校正。不同方法之间的交叉校准，帮助把近处的几何测量延伸到更远的宇宙尺度。</p>
+<h2>公式中的距离是哪一种</h2>
+<p>对附近恒星，距离和光行时间的近似关系十分直观。若天体与观察者相对运动明显，传播期间位置也会变化。高精度计算要说明使用哪个时刻的位置，并考虑相应的运动修正。 对宇宙学距离，回望时间可由膨胀历史积分求得。常见表达式是把红移从零积到目标值，积分项包含一除以一加红移，再除以该红移下的哈勃参数。具体计算需要选定宇宙学模型。</p>
+<p>近处恒星可写成 t≈d/c，t 为传播时间，d 为适用近似下的距离，c 为真空光速。若 d 用光年表示，t 的数值约为相同的年数。宇宙学尺度下需使用随红移变化的膨胀率积分。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-see-back-in-time/&gt;</li>
+<li>&lt;https://science.nasa.gov/blogs/webb/2023/12/06/measuring-the-distances-to-galaxies-with-space-telescopes/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜影子也能有颜色吗</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-d7017ce0d3.md</link>
+      <guid isPermaLink="false">冷知识:d7017ce0d3</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/881acb9eb8.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/881acb9eb8.jpg" alt="" /></p><p>房间里同时亮着红灯和蓝灯，手挡住一盏灯后，桌上有时出现蓝色或红色的影子。影子本来是光被遮挡后形成的区域，颜色来自仍然照到那里的光。 两盏灯留下不同的影子 假设红光和蓝光从不同方向照向白墙。没有遮挡时，两种光在墙面叠加，眼睛感到某种混合颜色。手挡住红光的路径，那个区域仍能接到蓝光，于是影子显蓝。 挡住蓝光的区域则可能显红。两束光都被遮住的地方，如果没有其他照明，就会比较暗。灯的位置不同，各自形成的阴影可能分开，也可能部分重叠。 为什么颜色会变淡 真实房间里有窗光、灯光和墙面的反射。阴影区域通常还接到这些光，颜色可能变浅。墙面本身有颜色时，会选择性反射不同波</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/881acb9eb8.jpg" alt="" /></figure>
+<p>房间里同时亮着红灯和蓝灯，手挡住一盏灯后，桌上有时出现蓝色或红色的影子。影子本来是光被遮挡后形成的区域，颜色来自仍然照到那里的光。</p>
+<h2>两盏灯留下不同的影子</h2>
+<p>假设红光和蓝光从不同方向照向白墙。没有遮挡时，两种光在墙面叠加，眼睛感到某种混合颜色。手挡住红光的路径，那个区域仍能接到蓝光，于是影子显蓝。 挡住蓝光的区域则可能显红。两束光都被遮住的地方，如果没有其他照明，就会比较暗。灯的位置不同，各自形成的阴影可能分开，也可能部分重叠。</p>
+<h2>为什么颜色会变淡</h2>
+<p>真实房间里有窗光、灯光和墙面的反射。阴影区域通常还接到这些光，颜色可能变浅。墙面本身有颜色时，会选择性反射不同波长的光，结果还受到材料影响。 光源不是点状时，遮挡边缘会出现半影。半影中只有一部分光源被挡住，亮度和颜色可以渐变。光源大小、遮挡物与墙的距离都会改变边缘的宽度。</p>
+<h2>视觉也会调整颜色</h2>
+<p>眼睛对周围亮度和颜色有适应能力。同一块区域放在不同背景旁边，主观颜色可能有所变化。摄影机的白平衡也会改变照片中的色调，记录时应留意光源和相机设置。 用不同颜色的灯照亮白纸，观察哪一束被遮住，可以理解彩色影子的形成。影子记录了光路被阻挡的情况，剩余照明决定了眼睛看到的颜色。</p>
+<h2>阴影的边缘为什么有渐变</h2>
+<p>面状光源上的不同位置发出的光，可能被遮挡物挡住一部分。观察墙面上某个点时，能看到的光源面积越小，通常接收到的直接光越少。两种颜色的光源各自被遮挡多少，会共同决定这个点的颜色。 移动遮挡物靠近墙面，阴影边缘可能变清楚。把它移近光源，半影可能扩大。实际变化取决于光源大小和各处距离。若房间里有多个光源，每个光源都有自己的遮挡区域。 屏幕显示的黑色也常受周围光线影响。眼睛会根据附近亮度调整感受，灰色区域在明亮背景旁可能显得更暗。观察彩色阴影时，换一张白色背景并固定灯位，能更清楚地辨认照明变化。</p>
+<h2>影子为何能有多种颜色</h2>
+<p>三盏颜色不同的灯从不同方向照来时，遮挡其中一盏会留下另外两盏的混合光。遮挡两盏又会形成另一种颜色。每个区域的颜色取决于光源组合和强度，阴影不一定呈现单一色彩。 太阳光照下的影子有时偏蓝，原因之一是阴影挡住了直射阳光，天空散射光仍能照到地面。天空光的光谱、地面反射和周围环境都会影响最终观感。天气改变后，影子的色调也会随之变化。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.exploratorium.edu/snacks/colored-shadows&gt;</li>
+<li>&lt;https://openstax.org/books/college-physics/pages/26-3-color-and-color-vision&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜宇宙年龄约一百三十八亿年，时间从哪里算</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-823ede205e.md</link>
+      <guid isPermaLink="false">冷知识:823ede205e</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/016971881c.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/016971881c.jpg" alt="" /></p><p>科学报道常说宇宙约有一百三十八亿年历史。相对论允许不同运动状态和引力环境中的钟走得不同，这个年龄究竟是哪一只钟的读数？答案与宇宙学模型选取的时间有关。 宇宙学时间怎样定义 在大尺度均匀、各向同性的近似下，可以设想一群随宇宙整体膨胀运动的观察者。他们各自携带理想时钟，沿这些观察者的世界线测量固有时。模型可以用共同的宇宙学时间标记演化阶段。 地球绕太阳运动，太阳又在银河系内运动。真实时钟受到速度和局部引力影响，和理想共动时钟之间需要建立关系。宇宙学年龄是模型参数推算出的时间尺度，精度依赖模型和观测。 从膨胀历史推算年龄 今天的膨胀速率提供一条线索。过去物质密</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/016971881c.jpg" alt="" /></figure>
+<p>科学报道常说宇宙约有一百三十八亿年历史。相对论允许不同运动状态和引力环境中的钟走得不同，这个年龄究竟是哪一只钟的读数？答案与宇宙学模型选取的时间有关。</p>
+<h2>宇宙学时间怎样定义</h2>
+<p>在大尺度均匀、各向同性的近似下，可以设想一群随宇宙整体膨胀运动的观察者。他们各自携带理想时钟，沿这些观察者的世界线测量固有时。模型可以用共同的宇宙学时间标记演化阶段。 地球绕太阳运动，太阳又在银河系内运动。真实时钟受到速度和局部引力影响，和理想共动时钟之间需要建立关系。宇宙学年龄是模型参数推算出的时间尺度，精度依赖模型和观测。</p>
+<h2>从膨胀历史推算年龄</h2>
+<p>今天的膨胀速率提供一条线索。过去物质密度、辐射密度和暗能量的影响不同，膨胀速率也随时间变化。把观测约束下的膨胀历史向过去积分，可以估算从早期高密度状态至今经过的时间。 宇宙微波背景记录了早期宇宙的特征。结合星系距离、红移等资料，可以约束模型中的参数。不同数据组合和模型假设可能给出略有差异的年龄估计。</p>
+<h2>一定存在通向起点的曲线吗</h2>
+<p>类时曲线描述有质量观察者可能经历的路径。标准宇宙学模型中，共动世界线可以向过去延伸到极早期。但把经典方程外推到极端条件，会遇到理论适用范围的问题。 宇宙年龄的估算并不证明我们已经知道绝对起点的全部物理。早期宇宙是否需要量子引力等新描述，仍是研究问题。理解这个数字时，应同时记住它依赖的模型与观测证据。</p>
+<h2>年龄和距离为什么不能直接互换</h2>
+<p>宇宙膨胀期间，光传播经过的空间尺度不断变化。某个遥远天体今天的距离可以大于光在发射至今这段时间内按光速换算的长度。宇宙年龄也不能直接当成可观测宇宙今天的半径除以光速。 早期宇宙的温度和密度很高，原子和辐射的状态与今天不同。微波背景提供了早期物理条件的线索，星团中老恒星的演化年龄也能帮助检验宇宙年龄估计。不同证据需要在各自的误差范围内比较。 宇宙学模型对大尺度物质分布作了简化。局部星系和行星周围存在明显的引力差异，钟的读数需要按相应理论处理。报道年龄数字时，同时说明所用模型和观测数据，有助于理解精度的来源。</p>
+<h2>时钟的读数来自哪条路径</h2>
+<p>相对论中，沿不同世界线运动的时钟可能积累不同固有时。宇宙学时间选取了与大尺度物质分布相适应的参考方式。它的便利性来自模型的对称性，局部复杂环境仍需单独处理。 年龄估计可以随新观测而调整。若暗能量性质或早期宇宙模型改变，推算出的膨胀历史也可能改变。科学报告中的误差范围通常对应具体模型与数据条件，不能脱离这些条件理解。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/missions/hubble/hubble-uncovers-oldest-clocks-in-space-to-read-age-of-universe/&gt;</li>
+<li>&lt;https://science.nasa.gov/mission/webb/early-universe/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜宇宙膨胀为何能让远方星系退离得比光快</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-bcfef1293f.md</link>
+      <guid isPermaLink="false">冷知识:bcfef1293f</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8053aeaa57.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8053aeaa57.jpg" alt="" /></p><p>遥远星系的光谱显示出红移。按照宇宙学模型，空间尺度随时间变化，足够远的星系之间的距离增长率可以超过光速。理解这句话，需要先说明距离怎样定义。 光速限制在哪里 狭义相对论规定，在局部惯性参考系中，物质和信息不能超光速传播。光在真空中的局部速度是一个基本常数。远隔星系之间的距离变化率，需要在选定的宇宙学时间切片上定义。 在均匀膨胀的近似模型里，两个随宇宙膨胀运动的星系之间，距离与尺度因子成正比。距离越大，同一尺度因子变化率对应的退行速度就越大。这个速度可能超过光速。 光还能到达我们吗 光沿途经过不断变化的宇宙尺度。某个星系现在的退行速度超过光速，来自它过去发</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8053aeaa57.jpg" alt="" /></figure>
+<p>遥远星系的光谱显示出红移。按照宇宙学模型，空间尺度随时间变化，足够远的星系之间的距离增长率可以超过光速。理解这句话，需要先说明距离怎样定义。</p>
+<h2>光速限制在哪里</h2>
+<p>狭义相对论规定，在局部惯性参考系中，物质和信息不能超光速传播。光在真空中的局部速度是一个基本常数。远隔星系之间的距离变化率，需要在选定的宇宙学时间切片上定义。 在均匀膨胀的近似模型里，两个随宇宙膨胀运动的星系之间，距离与尺度因子成正比。距离越大，同一尺度因子变化率对应的退行速度就越大。这个速度可能超过光速。</p>
+<h2>光还能到达我们吗</h2>
+<p>光沿途经过不断变化的宇宙尺度。某个星系现在的退行速度超过光速，来自它过去发出的光仍可能到达我们。光能否最终抵达，还取决于宇宙未来的膨胀历史和光所处的位置。 宇宙学红移与光传播过程中尺度因子的变化有关。接收光时，波长可能比发射时更长。附近星系还有自身运动，观测红移需要结合距离和模型解释。</p>
+<h2>宇宙有没有中心</h2>
+<p>在大尺度均匀模型中，各处观察者都可以看到远方星系总体退行。膨胀没有要求地球位于一个爆炸中心。星系内部受引力束缚的结构也不会简单随宇宙尺度等比例扩大。 讨论远方速度时，不能把不同地点的速度都当成同一个局部测量值。相对论限制局部传播，宇宙学距离的演化由时空几何描述。两种量的定义不同，理解时要分别说明。</p>
+<h2>用尺度因子理解速度</h2>
+<p>在简单的均匀模型中，取两个随膨胀运动的天体，它们的距离可以写成尺度因子乘以固定的共动距离。对宇宙学时间求导，便得到距离增长率与距离成正比的关系，比例系数称为哈勃参数。 这种关系使用的是同一宇宙学时间上的距离。望远镜收到的光来自过去的发射事件，我们无法直接拍摄远方星系此刻的状态。要从红移推断距离和退行速度，需要选择宇宙学模型并结合其他观测。 局部测量光速时，观察者使用附近的尺和钟。远距离关系涉及如何比较时空中相隔很远的事件。把遥远星系的距离增长率解释为穿过身边的物体速度，会混淆两种测量方式。</p>
+<h2>红移如何提供线索</h2>
+<p>光谱中一些原子谱线有已知的实验室波长。观测到的谱线整体移向较长波长时，可以用红移描述。对遥远星系，宇宙膨胀是解释红移的重要因素，附近天体的运动也可能让谱线偏移。 在简单模型里，光的波长随宇宙尺度因子变化。发射时尺度较小，接收时较大，便出现宇宙学红移。要将红移换算成距离，还需要知道膨胀速率如何随时间变化。</p>
+<p>用符号表示，在上述模型下 v=H(t)d，其中 d 是同一宇宙学时间的距离，H(t) 是该时刻的哈勃参数。这个式子适用于随整体膨胀运动的天体，局部引力束缚和自身运动需要另行考虑。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/&gt;</li>
+<li>&lt;https://science.nasa.gov/universe/overview/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜重力能给人类提供用不完的能源吗</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-178553d17e.md</link>
+      <guid isPermaLink="false">冷知识:178553d17e</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/13d09d4e50.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/13d09d4e50.jpg" alt="" /></p><p>水库里的水落下，带动水轮机转动。山上的水仿佛给发电站存了一笔能量。既然地球引力始终存在，能不能让东西不停往下落，从中不断取电？答案要从能量在整个过程中的去向说起。 下降时释放了什么 物体在地球附近升高，需要克服重力做功。升高后，它相对于选定参考位置具有更多重力势能。物体下降时，势能可以转为动能，也可以通过机器转成电能和热。水力发电利用的正是水位差。 设想把一块重物放下，绳轮带动发电机。重物落到最低处后，若想再发一次电，就得把它升回原位。在理想情况下，提升至少要补回先前释放的势能。真实机器还有摩擦和电阻损失。 潮汐为什么可以发电 潮汐来自月球和太阳对地球不</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/13d09d4e50.jpg" alt="" /></figure>
+<p>水库里的水落下，带动水轮机转动。山上的水仿佛给发电站存了一笔能量。既然地球引力始终存在，能不能让东西不停往下落，从中不断取电？答案要从能量在整个过程中的去向说起。</p>
+<h2>下降时释放了什么</h2>
+<p>物体在地球附近升高，需要克服重力做功。升高后，它相对于选定参考位置具有更多重力势能。物体下降时，势能可以转为动能，也可以通过机器转成电能和热。水力发电利用的正是水位差。 设想把一块重物放下，绳轮带动发电机。重物落到最低处后，若想再发一次电，就得把它升回原位。在理想情况下，提升至少要补回先前释放的势能。真实机器还有摩擦和电阻损失。</p>
+<h2>潮汐为什么可以发电</h2>
+<p>潮汐来自月球和太阳对地球不同位置的引力差异。海水周期性涨落，形成水位差和流动。潮汐电站可以从这些运动中获取能量。能量最终与地球自转及地月系统的运动有关。 地球自转与潮汐之间存在长期的能量和角动量交换。潮汐摩擦会使地球自转逐渐变慢，月球轨道也发生变化。发电装置利用的是这个持续变化系统中的一部分能量。</p>
+<h2>为什么不能无限循环</h2>
+<p>引力可以改变物体的运动状态，静态引力场中沿闭合路径运动一周，重力所做的总功为零。物体回到原来的高度，重力势能也回到原值。若机器还输出电能，就需要有其他能量来源补充。 抽水蓄能电站在电力充裕时把水抽到高处，在需要时放水发电。它能把能量从一个时段转移到另一个时段。抽水耗电通常大于放水所得电量，差额来自各环节损耗。</p>
+<h2>怎样判断一个设想</h2>
+<p>看一个装置能否长期供电，可以画出完整的能量收支。记录物体初末高度、运动状态和储能变化，再计入外部输入与损耗。只看一次下降，容易漏掉恢复初始状态所需的能量。 地球上的水循环持续提供水位差，太阳加热推动蒸发与降水。水电站因此可以长期运行。引力为水流提供方向和势能转换条件，补充水位差的自然过程同样重要。</p>
+<h2>发电站的账本怎么记</h2>
+<p>一千克物体在地面附近下降一米，释放的重力势能约为九点八焦耳。这个数值可以用质量乘重力加速度再乘高度差估算。把下降高度增加一倍，理想情况下释放的势能也增加一倍。提升同一物体时，要重新付出相应能量。 如果利用水流，水库水位、流量与下游水位都会影响发电量。枯水季节可用流量减少，发电能力也会变化。机器能提高能量转化的效率，却无法替代水位差的来源。潮汐、水循环和人为抽水分别提供了不同的能量输入。 引力还参与恒星形成等过程，物质向内聚集时可以释放能量。恒星形成过程中的引力收缩与水轮机转动具有不同的尺度。观察这些例子，会发现判断能源可持续性时，需要追踪物质和能量怎样变化，以及系统能否不断获得补充。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://openstax.org/books/college-physics/pages/7-3-gravitational-potential-energy&gt;</li>
+<li>&lt;https://www.energy.gov/cmei/water/marine-energy-basics&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
       <title>冷知识科普｜白天也能看见月亮，什么条件下更容易</title>
       <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-0793b09998.md</link>
       <guid isPermaLink="false">冷知识:0793b09998</guid>
