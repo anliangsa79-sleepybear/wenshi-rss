@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T06:45:56.424Z",
+  "generatedAt": "2026-12-29T09:51:49.840Z",
   "vertical": "冷知识",
-  "itemCount": 545,
+  "itemCount": 560,
   "errorCount": 1,
   "warningCount": 1,
   "p1ErrorCount": 0,
@@ -277,6 +277,171 @@
     "冷知识科普｜为什么煮鸡蛋时蛋壳有时会裂？不是鸡蛋“怕热”"
   ],
   "items": [
+    {
+      "title": "冷知识科普｜阿基米德浮力定律怎样用简单方法证明",
+      "guid": "冷知识:3f488fd501",
+      "source": "冷知识/2026-12-29_15_阿基米德浮力定律怎样用简单方法证明.md",
+      "bodyChars": 1176,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜把光聚到一点，能造出黑洞吗",
+      "guid": "冷知识:0fea862f9f",
+      "source": "冷知识/2026-12-29_02_把光聚到一点能造出黑洞吗.md",
+      "bodyChars": 1218,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜地面看着平，怎样理解地球是圆的",
+      "guid": "冷知识:13c7b3f0c1",
+      "source": "冷知识/2026-12-29_08_地面看着平怎样理解地球是圆的.md",
+      "bodyChars": 1103,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜非牛顿流体是什么，为什么有实用价值",
+      "guid": "冷知识:5909d247d5",
+      "source": "冷知识/2026-12-29_13_非牛顿流体是什么为什么有实用价值.md",
+      "bodyChars": 1048,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜黑洞附近的 X 射线从哪里来",
+      "guid": "冷知识:2d483badf0",
+      "source": "冷知识/2026-12-29_05_黑洞附近的X射线从哪里来.md",
+      "bodyChars": 1119,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜黑洞吞下的物质，后来去了哪里",
+      "guid": "冷知识:c09fa67ab3",
+      "source": "冷知识/2026-12-29_06_黑洞吞下的物质后来去了哪里.md",
+      "bodyChars": 1190,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜恒星聚变为什么常说到铁就停了",
+      "guid": "冷知识:0edd2749ad",
+      "source": "冷知识/2026-12-29_03_恒星聚变为什么常说到铁就停了.md",
+      "bodyChars": 1190,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜虹吸为什么能让水越过高处流向低处",
+      "guid": "冷知识:7775939880",
+      "source": "冷知识/2026-12-29_14_虹吸为什么能让水越过高处流向低处.md",
+      "bodyChars": 1190,
+      "paragraphCount": 8,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜太阳会把热量散完，最后冷下来吗",
+      "guid": "冷知识:d81347cb64",
+      "source": "冷知识/2026-12-29_04_太阳会把热量散完最后冷下来吗.md",
+      "bodyChars": 1086,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜太阳系为何像一张薄盘，行星能排成立体吗",
+      "guid": "冷知识:71c27fd068",
+      "source": "冷知识/2026-12-29_07_太阳系为何像一张薄盘行星能排成立体吗.md",
+      "bodyChars": 1135,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜为什么走了很远，月亮还像跟着你",
+      "guid": "冷知识:bbe015342b",
+      "source": "冷知识/2026-12-29_09_为什么走了很远月亮还像跟着你.md",
+      "bodyChars": 1257,
+      "paragraphCount": 9,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜引力波究竟是什么波，和光有什么不同",
+      "guid": "冷知识:4cb157a2e9",
+      "source": "冷知识/2026-12-29_01_引力波究竟是什么波和光有什么不同.md",
+      "bodyChars": 1275,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜月亮有时银白，有时橘黄，颜色从哪来",
+      "guid": "冷知识:e5ed887a7b",
+      "source": "冷知识/2026-12-29_11_月亮有时银白有时橘黄颜色从哪来.md",
+      "bodyChars": 1154,
+      "paragraphCount": 8,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜月球能吸住尘土，为何留不住厚大气",
+      "guid": "冷知识:00deafecc5",
+      "source": "冷知识/2026-12-29_10_月球能吸住尘土为何留不住厚大气.md",
+      "bodyChars": 1070,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
+    {
+      "title": "冷知识科普｜月球总以同一面朝地球，月面陨石坑怎样形成",
+      "guid": "冷知识:29b2574de6",
+      "source": "冷知识/2026-12-29_12_月球总以同一面朝地球月面陨石坑怎样形成.md",
+      "bodyChars": 1082,
+      "paragraphCount": 7,
+      "headingCount": 4,
+      "imageCount": 1,
+      "duplicateParagraphs": 0,
+      "hasMainImage": true
+    },
     {
       "title": "冷知识科普｜地球上究竟有多少个原子",
       "guid": "冷知识:977acc9939",

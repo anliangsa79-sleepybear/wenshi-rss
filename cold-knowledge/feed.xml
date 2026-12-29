@@ -9,9 +9,433 @@
     <atom:link href="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml" rel="self" type="application/rss+xml" />
     <description>冷知识 RSS：轻量科普与日常冷知识，包含文章正文和配图。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:45:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:51:49 GMT</lastBuildDate>
     <generator>垂类 RSS Builder</generator>
     <item>
+      <title>冷知识科普｜阿基米德浮力定律怎样用简单方法证明</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-3f488fd501.md</link>
+      <guid isPermaLink="false">冷知识:3f488fd501</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/1b817ee4e4.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/1b817ee4e4.jpg" alt="" /></p><p>木块放进水里会浮起，石块通常沉下去。水对物体的向上作用力叫浮力。阿基米德原理说，物体受到的浮力等于它排开液体的重量。这个关系可以从液体压力随深度变化推出来。 先看一个长方体 想象一个上下表面水平的长方体完全浸在静止的水中。水对各个表面施加压力，作用力方向垂直于表面。上表面受到的力向下，下表面受到的力向上，侧面水平压力在相对方向上抵消。 下表面比上表面深，水压更大。若水的密度近似不变，深度每增加一段，压力增加量等于水的密度乘重力加速度再乘这段深度。下表面因此受到更大的向上作用。 把压力差变成力 设上下表面的面积为 A，物体高度为 h。上下压力差为水的密度乘</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/1b817ee4e4.jpg" alt="" /></figure>
+<p>木块放进水里会浮起，石块通常沉下去。水对物体的向上作用力叫浮力。阿基米德原理说，物体受到的浮力等于它排开液体的重量。这个关系可以从液体压力随深度变化推出来。</p>
+<h2>先看一个长方体</h2>
+<p>想象一个上下表面水平的长方体完全浸在静止的水中。水对各个表面施加压力，作用力方向垂直于表面。上表面受到的力向下，下表面受到的力向上，侧面水平压力在相对方向上抵消。 下表面比上表面深，水压更大。若水的密度近似不变，深度每增加一段，压力增加量等于水的密度乘重力加速度再乘这段深度。下表面因此受到更大的向上作用。</p>
+<h2>把压力差变成力</h2>
+<p>设上下表面的面积为 A，物体高度为 h。上下压力差为水的密度乘重力加速度再乘 h。再乘面积 A，就得到净向上力。A 乘 h 是长方体体积，也等于它排开的水的体积。 所以浮力等于水的密度乘重力加速度再乘排水体积。这个式子恰好是被排开水的重量。整个推导只用到压力、面积和体积的关系。</p>
+<h2>不规则物体怎么办</h2>
+<p>想象把物体所在的位置换成同样形状的静止液体。周围液体对这部分液体的压力必须支撑它的重量，否则它就会加速。把这部分液体换回物体，在相同位置受到的压力合力相同。 物体漂浮时，浸入水中的部分决定排水体积。重物下沉时仍受到浮力，只是浮力不足以抵消重量。观察船舶吃水深度，可以看到排水重量与船重之间的关系。</p>
+<h2>用一个数值检查</h2>
+<p>取水的密度约为每立方米一千千克，重力加速度约为每秒平方九点八米。一个完全浸入水中的物体若排开一升水，排水质量约一千克，对应浮力约九点八牛顿。这里假定水的密度近似均匀，物体没有接触容器底部。 若物体只有一半体积浸入水中，排水体积就按浸入部分计算。漂浮静止时，浮力与物体重力大小相等。船虽然由密度较大的金属制成，但船体内部有空间，整个船体能排开足够重量的水，所以可以漂浮。 证明时可以把物体想象成从水里拿走，再让原处充满同样的静止水。周围水施加的压力合力必须抵消这部分水的重量。换回原来形状的物体，只要周围的压力分布相同，合力也相同。这种替换方法能处理弯曲表面，无需逐块计算复杂表面的压力。</p>
+<p>这个证明依赖液体处于静止或近似静止状态，压力主要随深度增加。如果物体正在快速运动，还会受到阻力等流体作用，不能把全部向上作用都归为静浮力。若液体密度随深度显著变化，排开液体的重量也要按各处密度分别计算。日常水槽中水的密度变化通常很小，所以简单公式十分实用。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy&gt;</li>
+<li>&lt;https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜把光聚到一点，能造出黑洞吗</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-0fea862f9f.md</link>
+      <guid isPermaLink="false">冷知识:0fea862f9f</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2f81ea4ffb.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2f81ea4ffb.jpg" alt="" /></p><p>凸透镜能把平行光束会聚到焦点。光携带能量，广义相对论又说能量会影响时空，于是有人想到，把光集中得足够厉害，能否让它形成黑洞？这个设想牵涉光的性质和极端条件下的引力。 光子有没有质量 光子在真空中的静质量为零。它仍有能量和动量，能量与频率有关。日常说光有质量时，有时指能量具有等效质量，这种说法容易和静质量混淆。讨论引力时，需要使用包含能量和动量的相对论描述。 光的能量会对时空产生引力作用。即便光子静质量为零，也能受到弯曲时空的影响。天文学中观察到遥远天体的光被前景物质偏折，就是引力透镜现象的一种表现。 焦点也有大小 真实透镜受到衍射、像差和光源大小等限制。</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/2f81ea4ffb.jpg" alt="" /></figure>
+<p>凸透镜能把平行光束会聚到焦点。光携带能量，广义相对论又说能量会影响时空，于是有人想到，把光集中得足够厉害，能否让它形成黑洞？这个设想牵涉光的性质和极端条件下的引力。</p>
+<h2>光子有没有质量</h2>
+<p>光子在真空中的静质量为零。它仍有能量和动量，能量与频率有关。日常说光有质量时，有时指能量具有等效质量，这种说法容易和静质量混淆。讨论引力时，需要使用包含能量和动量的相对论描述。 光的能量会对时空产生引力作用。即便光子静质量为零，也能受到弯曲时空的影响。天文学中观察到遥远天体的光被前景物质偏折，就是引力透镜现象的一种表现。</p>
+<h2>焦点也有大小</h2>
+<p>真实透镜受到衍射、像差和光源大小等限制。即使制造得很精细，光束也难以汇聚成几何学意义上没有大小的点。光的频率、入射角和光学系统共同决定焦斑形状。 黑洞的形成涉及能量在时空中的高度集中。仅仅知道某个焦点很亮，无法判断是否具备形成事件视界的条件。还要考虑能量总量、传播方向和分布，以及引力场对光路的反作用。</p>
+<h2>极端设想需要完整模型</h2>
+<p>相对论允许研究辐射自身的引力，但普通透镜聚光的能量密度与形成黑洞所需的极端条件相距很远。透镜本身也会受到材料和热负荷限制。把几何光学的理想焦点直接当成黑洞，会遗漏关键物理过程。 理论研究可以讨论高度会聚的辐射在特定时空模型中的演化。判断结果需要明确初始条件并求解引力方程。日常放大镜的聚光效果，不能作为黑洞已经形成的证据。</p>
+<h2>能量也有方向</h2>
+<p>光束由许多光子组成，单个光子的动量大小与能量有关，方向沿传播方向。若许多光子大致朝同一方向走，整个光束具有净动量；若它们从不同方向会聚，总动量的情况就不同。研究引力时必须同时描述这些量。 这也解释了为什么把一束光的总能量代入质量能量关系，还不足以确定它是否会形成黑洞。相同能量可以分散在很大的区域，也可以短暂集中在较小的区域。事件视界是整个时空的性质，不能只从一张显示亮度的照片判断。 天文引力透镜提供了一个容易观测的关联：星系等物体改变附近的时空几何，背景天体的光沿改变后的路径传播，可能出现弧状或多个像。这里的透镜作用体现的是已有引力场对光路的影响，与普通玻璃透镜靠折射改变光路不同。两者都能改变光的传播方向，但形成机制需要分别理解。</p>
+<p>光束在焦点附近的功率密度与总能量是不同的量。功率密度描述单位时间穿过单位面积的能量，而黑洞问题还涉及能量在空间中的分布和持续时间。把曝光时间延长，照片可能显得更亮，却不代表同一时刻有更多能量被限制在焦斑中。读到有关极端聚光的讨论时，应先辨认研究比较的究竟是哪一种量。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/universe/stories/quick-reads/how-gravity-warps-light/&gt;</li>
+<li>&lt;https://home.cern/science/physics/origins-brout-englert-higgs-mechanism/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜地面看着平，怎样理解地球是圆的</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-13c7b3f0c1.md</link>
+      <guid isPermaLink="false">冷知识:13c7b3f0c1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/82ab2abd0c.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/82ab2abd0c.jpg" alt="" /></p><p>站在操场上，脚下的地面平平展展。地球却是一颗接近球形的行星。要给孩子解释这个差别，可以先想象一只很大的球，以及趴在球面上的小蚂蚁。 小范围为什么像平面 蚂蚁在球面上爬行，眼前的一小块表面几乎看不出弯曲。球越大，在相同长度范围内显出的弯曲越小。地球的半径很大，日常活动的范围与它相比很小。 拿一张纸贴近球面，可以找到纸面与球面在接触处大致相切的位置。离接触点越远，两者之间的间隙越明显。这个想象帮助理解局部平坦与整体弯曲可以同时成立。 地平线提供什么线索 远处船只驶离海岸时，船身有时先被地平线遮住，较高的部分还能看见。地球曲率可以解释这种现象。海面起伏、空气折</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/82ab2abd0c.jpg" alt="" /></figure>
+<p>站在操场上，脚下的地面平平展展。地球却是一颗接近球形的行星。要给孩子解释这个差别，可以先想象一只很大的球，以及趴在球面上的小蚂蚁。</p>
+<h2>小范围为什么像平面</h2>
+<p>蚂蚁在球面上爬行，眼前的一小块表面几乎看不出弯曲。球越大，在相同长度范围内显出的弯曲越小。地球的半径很大，日常活动的范围与它相比很小。 拿一张纸贴近球面，可以找到纸面与球面在接触处大致相切的位置。离接触点越远，两者之间的间隙越明显。这个想象帮助理解局部平坦与整体弯曲可以同时成立。</p>
+<h2>地平线提供什么线索</h2>
+<p>远处船只驶离海岸时，船身有时先被地平线遮住，较高的部分还能看见。地球曲率可以解释这种现象。海面起伏、空气折射和观察高度也会影响实际视线。 站得更高，通常能看见更远的地平线。若地面无限平坦，在理想透明空气中，升高观察位置对几何遮挡的影响会不同。真实地形和空气条件需要一并考虑。</p>
+<h2>用影子比较不同地点</h2>
+<p>同一时刻，在南北相隔较远的地方竖起直杆，杆的影长可能不同。太阳离地球很远，阳光到达地面的方向近似平行。若地面弯曲，两处竖直方向的夹角就能反映曲率。 比较影子需要尽量同步，并知道两地距离。孩子可以先用球和一盏远处的灯演示竖直方向的变化，再联系地平线和卫星照片，理解局部经验与整体形状之间的关系。</p>
+<h2>用数字给弯曲找尺度</h2>
+<p>地球的平均半径约六千三百七十一千米。若在球面某点画一条水平切线，沿切线走很短距离后，球面会比切线稍低。在距离远小于半径的近似下，这个落差约等于距离的平方除以两倍半径。 例如距离一千米时，理想球面相对切线的落差约八厘米。这个数描述的是几何模型中的切线与球面，不是说操场上一定能直接量到这样的高差。山坡、地形起伏、测量方法和空气折射都会影响实际观察。 古人还可以比较不同地点的日影来估算地球大小。若两地近似位于同一经线，太阳高度角的差别可用来估计地心夹角。把两地沿地面的距离与这个角度对应起来，就能推算周长。实际操作还要留意日期、地方正午和两地位置，避免把时差当成曲率。</p>
+<p>给孩子演示时，可以把一枚硬币放在眼前，再把它移远。硬币在视野中越来越小，但形状并没有因此改变。地球的情况也要看观察尺度：一条街道上的局部弯曲很难直接察觉，跨越很远的地点时，竖直方向和地平线就会提供线索。地球还略呈扁球形，真实地表有山川海沟，球只是解释基本尺度的模型。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/solar-system/skywatching/night-sky-network/tropical-solstice-shadows/&gt;</li>
+<li>&lt;https://science.nasa.gov/earth/facts/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜非牛顿流体是什么，为什么有实用价值</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-5909d247d5.md</link>
+      <guid isPermaLink="false">冷知识:5909d247d5</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/78833e12f1.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/78833e12f1.jpg" alt="" /></p><p>搅动一碗淀粉水时，缓慢移动和突然用力可能带来截然不同的手感。液体的流动阻力会随受力方式改变。描述这种行为时，常用到非牛顿流体这个名称。 黏度会跟着改变 对于一定温度下许多简单液体，剪切应力与剪切速率近似成正比。剪切速率描述相邻液层相对运动的快慢。两者的比例可用黏度表示，水在常见条件下近似符合这一关系。 一些材料的表观黏度随剪切速率变化。剪切变稀的材料在较快流动时阻力可能下降。某些浓悬浮液会出现剪切增稠，快速受力时颗粒之间的相互作用让流动阻力明显增大。 时间也可能起作用 有些流体的结构会在持续搅动时逐渐变化，停止后又慢慢恢复。它们的黏度与此前经历的受力过程</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/78833e12f1.jpg" alt="" /></figure>
+<p>搅动一碗淀粉水时，缓慢移动和突然用力可能带来截然不同的手感。液体的流动阻力会随受力方式改变。描述这种行为时，常用到非牛顿流体这个名称。</p>
+<h2>黏度会跟着改变</h2>
+<p>对于一定温度下许多简单液体，剪切应力与剪切速率近似成正比。剪切速率描述相邻液层相对运动的快慢。两者的比例可用黏度表示，水在常见条件下近似符合这一关系。 一些材料的表观黏度随剪切速率变化。剪切变稀的材料在较快流动时阻力可能下降。某些浓悬浮液会出现剪切增稠，快速受力时颗粒之间的相互作用让流动阻力明显增大。</p>
+<h2>时间也可能起作用</h2>
+<p>有些流体的结构会在持续搅动时逐渐变化，停止后又慢慢恢复。它们的黏度与此前经历的受力过程有关。不同材料表现出的非牛顿行为有不同机制，需要用具体测量区分。 油漆涂刷时可能因剪切而变稀，涂到墙上后又较易保持形状。食品、化妆品和聚合物溶液也可能表现出复杂流变行为。工程设计会根据使用时的流速和受力条件选择配方。</p>
+<h2>怎样判断一种材料</h2>
+<p>仅凭看起来稠不稠，无法确定它是否为非牛顿流体。需要在控制温度等条件下测量应力与流动速率的关系。材料组成和浓度改变后，测量曲线也可能变化。 日常使用酱料时，摇晃和倒出的过程可能改变流动状态。理解这些现象，需要把材料结构、剪切条件和观察时间一起考虑。</p>
+<h2>从厨房到工业</h2>
+<p>番茄酱在瓶中不容易流出，摇晃或挤压后常变得容易流动，涉及剪切变稀和可能存在的屈服行为。血液在不同流动条件下的表观黏度也会变化，与红细胞的排列和变形有关。实际材料往往同时具有多种流变特征。 淀粉浓悬浮液在快速冲击时可能表现出很强的阻力。颗粒接触、局部拥挤和暂时堵塞等机制都可能参与。它的响应与浓度、约束条件和施力方式有关，不能把任何一碗淀粉水都看成遇力就永久变成固体。 工程师会用旋转流变仪等设备测量材料。仪器在规定条件下施加运动或力，再记录响应，得到流动曲线。比如涂料需要容易刷开，又要减少流挂；食品要便于倒出，也要保持合适口感。选择材料时，需要比较具体使用条件下的曲线，并考虑温度和储存时间的影响。</p>
+<p>非牛顿行为在管道输送中也很重要。相同流量下，材料的流动曲线不同，所需压差就可能不同。设计泵和管道时，还要考虑停机后再启动的情况，有些浆料需要先达到一定应力才开始明显流动。把所有材料都当作黏度恒定的水，可能会误判能耗和输送能力。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://sml.engr.tamu.edu/rheology/&gt;</li>
+<li>&lt;https://ewoldt.mechanical.illinois.edu/the-zoo/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜黑洞附近的 X 射线从哪里来</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-2d483badf0.md</link>
+      <guid isPermaLink="false">冷知识:2d483badf0</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/da102a17ba.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/da102a17ba.jpg" alt="" /></p><p>天文学家会用 X 射线望远镜研究黑洞附近的环境。既然光无法从事件视界内逃出，望远镜接收到的 X 射线又是从哪里来的？关键在于辐射产生的位置。 事件视界划在哪里 事件视界是黑洞时空中的边界。按照经典广义相对论，越过边界之后，光和物质都无法向外部逃逸。X 射线也是电磁辐射，在局部真空中与其他光一样以光速传播。 黑洞周围可以存在恒星、气体和磁场。来自伴星或周围环境的物质可能在黑洞外形成吸积流。物质在向内运动时，通过复杂过程释放引力能，周围气体被加热。 高能光怎样形成 吸积盘及其上方的高温区域可以产生 X 射线。某些系统中，较低能量的光子与高能电子散射后获得能量</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/da102a17ba.jpg" alt="" /></figure>
+<p>天文学家会用 X 射线望远镜研究黑洞附近的环境。既然光无法从事件视界内逃出，望远镜接收到的 X 射线又是从哪里来的？关键在于辐射产生的位置。</p>
+<h2>事件视界划在哪里</h2>
+<p>事件视界是黑洞时空中的边界。按照经典广义相对论，越过边界之后，光和物质都无法向外部逃逸。X 射线也是电磁辐射，在局部真空中与其他光一样以光速传播。 黑洞周围可以存在恒星、气体和磁场。来自伴星或周围环境的物质可能在黑洞外形成吸积流。物质在向内运动时，通过复杂过程释放引力能，周围气体被加热。</p>
+<h2>高能光怎样形成</h2>
+<p>吸积盘及其上方的高温区域可以产生 X 射线。某些系统中，较低能量的光子与高能电子散射后获得能量，形成更高能的辐射。具体光谱取决于气体温度、磁场和几何结构。 望远镜看到的是仍在事件视界之外、能够沿光路到达我们的辐射。强引力还会改变光路和光的频率，使观测到的光谱与发射区域的局部光谱不同。</p>
+<h2>光速有没有被超过</h2>
+<p>X 射线的能量比可见光光子高，意味着频率更高。在真空局部测量时，它们的传播速度相同。黑洞周围使用不同坐标描述光的运动，可能得到不同的坐标速度，需要区分坐标读数和本地测量。 研究者结合辐射变化、光谱和其他观测推断黑洞附近的结构。看到 X 射线，可以说明周围存在高能过程，不能据此断定有光从事件视界内逃出。</p>
+<h2>光谱能告诉我们什么</h2>
+<p>不同能段的探测器会记录光子的到达时间和能量。研究者把大量事件汇总成光谱，再用模型比较盘面热辐射、散射和可能的吸收特征。仪器的响应也会影响记录结果，需要进行校准。 有些吸积系统的亮度在短时间内变化。光变可以帮助估计发光区域的尺度，因为较大的区域通常难以在极短时间内整体协调变化。不过，黑洞质量、吸积状态和观测方向都会影响解释，单靠一次闪烁难以确定所有参数。 强引力环境中还可能出现引力红移和光线弯曲。发射位置不同，光到达远方时的能量和路径也不同。科学家把这些效应纳入模型，尝试从观测反推黑洞周围的环境。所谓黑洞发光，在报道中常是对其周围吸积物质辐射的简写，理解时需要留意发射区域。</p>
+<p>还可以用不同质量的黑洞比较。恒星质量黑洞周围的热盘与星系中心超大质量黑洞周围的盘，典型温度和辐射峰值可能不同。有的系统在可见光或紫外波段也很亮。研究者往往同时观察多个波段，以免把某个波段的亮度直接当成黑洞质量或吸积速率的唯一指标。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/svs/nasa-led-study-explains-how-black-holes-shine-in-hard-x-rays/&gt;</li>
+<li>&lt;https://science.nasa.gov/universe/black-holes/anatomy/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜黑洞吞下的物质，后来去了哪里</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-c09fa67ab3.md</link>
+      <guid isPermaLink="false">冷知识:c09fa67ab3</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/05baf88294.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/05baf88294.jpg" alt="" /></p><p>黑洞常被想成一个通往别处的洞。落入其中的物质携带质量、能量和角动量，外界能通过这些量的变化了解黑洞。至于事件视界深处的物理过程，目前仍有重要问题没有解决。 从外面能知道什么 物质落入黑洞后，黑洞的质量和角动量可能发生变化。对带电黑洞，电荷也参与描述。远处观察者可以通过周围天体运动和辐射等线索推断黑洞的整体性质。 落入前的气体可能发出辐射，也可能通过外流带走部分能量和物质。并非所有接近黑洞的物质都会穿过事件视界。估算黑洞增长时，需要区分流入周边区域的物质和真正进入黑洞的部分。 进入视界以后 在经典模型里，穿过事件视界的物质沿时空中的路径继续运动。对于足够大</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/05baf88294.jpg" alt="" /></figure>
+<p>黑洞常被想成一个通往别处的洞。落入其中的物质携带质量、能量和角动量，外界能通过这些量的变化了解黑洞。至于事件视界深处的物理过程，目前仍有重要问题没有解决。</p>
+<h2>从外面能知道什么</h2>
+<p>物质落入黑洞后，黑洞的质量和角动量可能发生变化。对带电黑洞，电荷也参与描述。远处观察者可以通过周围天体运动和辐射等线索推断黑洞的整体性质。 落入前的气体可能发出辐射，也可能通过外流带走部分能量和物质。并非所有接近黑洞的物质都会穿过事件视界。估算黑洞增长时，需要区分流入周边区域的物质和真正进入黑洞的部分。</p>
+<h2>进入视界以后</h2>
+<p>在经典模型里，穿过事件视界的物质沿时空中的路径继续运动。对于足够大的黑洞，落入者穿过视界时，局部环境未必出现一道明显的实体边界。随后潮汐作用可能变得极强。 经典黑洞解在内部某些区域预示时空曲率发散等问题。所谓奇点提示经典理论的适用范围可能达到极限。描述极端条件需要把量子效应和引力放到同一套理论中考察。</p>
+<h2>背后有出口吗</h2>
+<p>某些数学解含有连接不同区域的结构，但真实天体坍缩形成的黑洞是否具备可通行出口，没有观测证据支持。把黑洞背面当作另一个宇宙的入口，超出了现有天文观测能确认的范围。 黑洞研究能测量外部时空与周围物质的行为，也能检验引力理论。内部信息如何与量子理论协调，仍是开放问题。理解黑洞时，可以把可测量的外部性质与尚待解决的内部问题分开看。</p>
+<h2>为什么远处看起来会变慢</h2>
+<p>落入者携带的钟与远处观察者的钟如何比较，取决于所用坐标和接收信号的方式。对于远处接收者，靠近视界发出的光可能越来越红、越来越暗。实际观测中，信号很快可能低于仪器灵敏度。 落入者沿自身路径测量的时间则可以有限。两种说法描述的是不同的测量过程，并不意味着物质必须永远停在视界外。若用图示解释，可以标出连续发出的信号以及远方接收它们的时间，注意图中的坐标并不等于落入者手表的读数。 黑洞还可能通过吸积以外的方式改变外部环境，例如与另一个黑洞并合时释放引力波。外部观测能约束黑洞整体性质，却无法把事件视界内的普通光信号送出来。对于内部最终状态的判断，需要明确使用的是经典模型还是尚在研究的量子引力设想。</p>
+<p>质量进入黑洞时，外部能观测到的质量增加量还要考虑辐射带走的能量。若一个物体在落入前把部分能量释放给周围环境，黑洞获得的能量就不能简单等同于物体原先的全部静质量能。实际测量通常依赖模型估计流量和辐射效率，这也给增长历史带来不确定性。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/&gt;</li>
+<li>&lt;https://science.nasa.gov/universe/10-questions-you-might-have-about-black-holes/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜恒星聚变为什么常说到铁就停了</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-0edd2749ad.md</link>
+      <guid isPermaLink="false">冷知识:0edd2749ad</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/9ee8654bee.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/9ee8654bee.jpg" alt="" /></p><p>恒星发光来自内部释放的能量。较大质量恒星在生命后期会经历多种核反应，形成越来越重的元素。科普中常说聚变走到铁附近便难以继续供能，原因藏在原子核的结合能里。 核子结合得有多紧 原子核由质子和中子组成。把核子束缚在一起时，系统的总质量与自由核子的质量之和有差异。这个差异对应结合能。比较不同原子核时，常看每个核子平均对应多少结合能。 轻核结合成较重的核时，每个核子的平均结合能通常增加。反应前后质量差可以转化为释放的能量。太阳主要通过氢核聚变形成氦核，获得支撑恒星结构和向外辐射所需的能量。 铁附近为什么特殊 结合能曲线在铁和镍附近达到较高水平。再把这些附近的核聚</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/9ee8654bee.jpg" alt="" /></figure>
+<p>恒星发光来自内部释放的能量。较大质量恒星在生命后期会经历多种核反应，形成越来越重的元素。科普中常说聚变走到铁附近便难以继续供能，原因藏在原子核的结合能里。</p>
+<h2>核子结合得有多紧</h2>
+<p>原子核由质子和中子组成。把核子束缚在一起时，系统的总质量与自由核子的质量之和有差异。这个差异对应结合能。比较不同原子核时，常看每个核子平均对应多少结合能。 轻核结合成较重的核时，每个核子的平均结合能通常增加。反应前后质量差可以转化为释放的能量。太阳主要通过氢核聚变形成氦核，获得支撑恒星结构和向外辐射所需的能量。</p>
+<h2>铁附近为什么特殊</h2>
+<p>结合能曲线在铁和镍附近达到较高水平。再把这些附近的核聚成更重的核，一般难以继续通过聚变释放能量。准确说来，曲线最高点涉及具体同位素，恒星内的反应网络也比单一元素接力复杂。 大质量恒星的核心可能形成富含铁族元素的物质。继续失去有效的热压支撑时，核心会发生剧烈变化，某些恒星最终发生核心坍缩。质量较小的恒星会走上不同的演化道路。</p>
+<h2>更重元素怎样出现</h2>
+<p>宇宙中比铁更重的元素依然存在。中子俘获等过程可以在特定天体环境中合成重元素，部分元素与恒星晚期演化或致密天体并合有关。形成条件和供能方式各不相同。 看元素周期表时，可以把核结合能曲线与恒星演化联系起来。铁附近的稳定性解释了为什么某些聚变反应难以继续供能，也提示了恒星质量和内部状态的重要性。</p>
+<h2>为什么不能一路靠聚变供能</h2>
+<p>可以把平均结合能想成比较核子束缚程度的量。若反应产物中核子总体束缚得更紧，系统就可能把部分能量释放出去。比较时要看反应前后的全部粒子和能量，不能只根据元素在周期表上的位置下结论。 在恒星内部，哪些反应实际发生还取决于温度、密度和反应速率。带正电的原子核彼此排斥，接近到核力发挥作用的范围并不容易。更高温度能改变粒子的速度分布，量子隧穿也影响反应发生的概率。恒星并不会只因某条反应在能量上有利，就立即完成它。 不同质量的恒星有不同结局。太阳不会经历大质量恒星那样的全部燃烧阶段；它会在晚期留下白矮星。对大质量恒星而言，核心坍缩和爆炸的细节还受中微子、流体运动等过程影响。铁附近的结合能特征提供了重要线索，却不能单独决定每颗恒星的最终面貌。</p>
+<p>把结合能画成曲线时，横轴可以取原子核的质量数，纵轴取每个核子的平均结合能。轻核区域的曲线上升较快，到了铁族附近逐渐平缓，再向重核一侧缓慢下降。这也帮助解释为什么某些重核裂变能够释放能量。聚变和裂变都要看具体反应前后的能量差，不能仅凭核变大或变小判断。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.energy.gov/science/articles/cosmic-understanding-miniscule-particles&gt;</li>
+<li>&lt;https://www.energy.gov/science/doe-explainsfusion-reactions&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜虹吸为什么能让水越过高处流向低处</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-7775939880.md</link>
+      <guid isPermaLink="false">冷知识:7775939880</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/183825fe16.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/183825fe16.jpg" alt="" /></p><p>一根充满水的弯管跨过容器边缘，出口低于水面时，水有时能沿管持续流出。管子中间比水面高，水为何还能先向上走？压力差、重力和液体连续性共同参与这一过程。 水柱两端的条件 考虑入口连着上方水槽、出口通向较低位置的情形。管内充满水且没有明显气泡时，出口处水向下流动，整条水柱的压力分布随之调整。上游液体在压力作用下进入管道。 水在管顶附近的压力通常低于外界大气压。水槽液面受到外界压力，压力通过液体传递。沿管道不同高度和流速处，静压力也会不同。 能量从哪里来 水从较高液面流向较低出口，重力势能减少。部分能量变成水的动能，部分因黏性和管壁摩擦转为热。出口高度差和管道阻</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/183825fe16.jpg" alt="" /></figure>
+<p>一根充满水的弯管跨过容器边缘，出口低于水面时，水有时能沿管持续流出。管子中间比水面高，水为何还能先向上走？压力差、重力和液体连续性共同参与这一过程。</p>
+<h2>水柱两端的条件</h2>
+<p>考虑入口连着上方水槽、出口通向较低位置的情形。管内充满水且没有明显气泡时，出口处水向下流动，整条水柱的压力分布随之调整。上游液体在压力作用下进入管道。 水在管顶附近的压力通常低于外界大气压。水槽液面受到外界压力，压力通过液体传递。沿管道不同高度和流速处，静压力也会不同。</p>
+<h2>能量从哪里来</h2>
+<p>水从较高液面流向较低出口，重力势能减少。部分能量变成水的动能，部分因黏性和管壁摩擦转为热。出口高度差和管道阻力会影响流量。 如果出口升到与水面相近的高度，驱动流动的条件会减弱。水槽液面下降时，高度差也会变化。管内若进入大量空气，连续水柱可能断开，虹吸随之停止。</p>
+<h2>为什么高度有限</h2>
+<p>管顶压力过低时，液体可能汽化或析出溶解气体，破坏连续液柱。液体温度、外界压力和管道条件都会影响能够维持的高度。水柱无法靠普通虹吸无限升高。 理解虹吸时，可以沿整条管道比较高度、压力和速度。它的持续流动需要合适的上下游条件，也需要考虑实际管路中的损失。</p>
+<h2>与普通倒水有什么关系</h2>
+<p>从容器底部开孔让水流出，液面与出口的高度差同样能驱动流动。虹吸管的特别之处，是管道先经过高于上游液面的区域。只要液柱保持连续，压力分布就能让水跨过管顶，再向较低出口流去。 如果把出口浸在下游容器里，比较时要看上下游液面及其压力条件。两个敞口容器的液面高度逐渐接近时，流动会减弱。若容器密闭，气体压力也会改变驱动条件，分析时需要把它计入。 日常水虹吸常用大气压解释上游液面如何推动水进入管道，同时重力使整体流动得以维持。更一般的研究也考察液体在张力下的行为。实际管路容易受气泡、漏气和汽化影响，因此简单演示应关注整个液柱的连续性和上下游高度差。</p>
+<p>用透明管观察虹吸时，可以留意管顶是否出现气泡，以及上游液面随流动怎样下降。若管道很细，黏性阻力会使流量明显减小；弯头和入口也会带来损失。理想的能量关系有助于理解方向，实际流量则需要把阻力算进去。比较不同管路时，应尽量保持液面高度差和管径等条件一致。</p>
+<p>若上下游液面高度相同，而且两边都与同样的大气相通，理想情况下就没有维持定向流动的水头差。实际水流会逐渐停止。这个判断也说明，虹吸不能把水持续送到比上游液面更高的敞口水槽里；若要达到那种效果，还需要外界提供能量。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://labs.phys.utk.edu/mbreinig/phys221core/modules/m7/pumps_and_siphons.html&gt;</li>
+<li>&lt;https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜太阳会把热量散完，最后冷下来吗</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-d81347cb64.md</link>
+      <guid isPermaLink="false">冷知识:d81347cb64</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0743dd8248.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0743dd8248.jpg" alt="" /></p><p>冬天一杯热水会渐渐变凉。太阳不断向太空辐射能量，是否也会像热水一样，在遥远未来把热量散完？太阳的演化同时受到核反应、引力和内部压力的影响。 太阳的能量从哪里补充 太阳核心处于极高温度和压力下，氢核通过一系列反应形成氦核。反应释放的能量逐渐向外传递，最终从太阳表面辐射出去。太阳能够长时间发光，依靠的是持续发生的核聚变。 太阳自身的引力把物质拉向内部，内部压力提供向外的支撑。两者大体平衡时，太阳的大小和亮度可以在很长时间内缓慢变化。核心燃料组成改变，会逐渐影响这种平衡。 燃料减少之后 太阳核心的氢逐渐消耗，氦的比例增加。未来约数十亿年后，太阳将离开现在所处的</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/0743dd8248.jpg" alt="" /></figure>
+<p>冬天一杯热水会渐渐变凉。太阳不断向太空辐射能量，是否也会像热水一样，在遥远未来把热量散完？太阳的演化同时受到核反应、引力和内部压力的影响。</p>
+<h2>太阳的能量从哪里补充</h2>
+<p>太阳核心处于极高温度和压力下，氢核通过一系列反应形成氦核。反应释放的能量逐渐向外传递，最终从太阳表面辐射出去。太阳能够长时间发光，依靠的是持续发生的核聚变。 太阳自身的引力把物质拉向内部，内部压力提供向外的支撑。两者大体平衡时，太阳的大小和亮度可以在很长时间内缓慢变化。核心燃料组成改变，会逐渐影响这种平衡。</p>
+<h2>燃料减少之后</h2>
+<p>太阳核心的氢逐渐消耗，氦的比例增加。未来约数十亿年后，太阳将离开现在所处的主序阶段，经历膨胀成为红巨星等变化。外层物质和核心的演化并不同步。 太阳最终会留下致密的白矮星。白矮星没有太阳当前这种持续的核心氢聚变供能，仍会把储存的热量缓慢辐射出去。冷却过程极其漫长，受到内部物质性质和外部环境影响。</p>
+<h2>太空会把热吸走吗</h2>
+<p>太空近似真空，太阳主要通过电磁辐射向外传递能量。辐射离开太阳后可以在空间传播，距离越远，单位面积接收到的能量通常越少。地球接收的只是太阳总辐射的一小部分。 太阳寿命的估算来自恒星模型与观测。讨论它何时变暗，需要说明谈的是主序结束、白矮星冷却，还是某种特定亮度。不同阶段的时间尺度差别很大。</p>
+<h2>亮度与寿命怎么估算</h2>
+<p>天文学家测量太阳到达地球附近的辐射通量，再结合距离估算太阳的总光度。光度表示单位时间向外释放的能量。若简单地用某个能量储量除以当前光度，可以得到一个粗略时间尺度，但太阳并非一直以相同亮度工作。 太阳内部能量传递包含辐射和物质对流等过程。核心产生的能量向外传播时会多次与物质相互作用，表面发出的光并不是一束刚从核心直线飞出的光。中微子则较容易穿过太阳，为研究当前核心反应提供了另一种观测途径。 在太阳变成白矮星以后，它仍可能比周围背景更热，并继续缓慢冷却。理论上可以讨论极其遥远的冷却终态，但时间远超人类观测历史。具体冷却速度需要考虑白矮星内部结构和热演化模型，因此给出一个精确的“熄灭时刻”并不合适。</p>
+<p>太阳的光度在主序阶段也会改变。随着核心氢转化为氦，内部结构会缓慢调整，太阳总体上逐渐变亮。地球接收到的辐射还会受到日地距离和地球环境的影响。因此，即使远没到白矮星阶段，太阳变化也能对行星环境产生影响。把它比作一杯放凉的水，只适合说明物体能够辐射能量这一小部分过程。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/sun/facts/&gt;</li>
+<li>&lt;https://science.nasa.gov/universe/stars/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜太阳系为何像一张薄盘，行星能排成立体吗</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-71c27fd068.md</link>
+      <guid isPermaLink="false">冷知识:71c27fd068</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8f9e9b5ebe.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8f9e9b5ebe.jpg" alt="" /></p><p>太阳系行星的轨道大致分布在同一平面附近。若把轨道画成一张图，太阳位于中心，行星像在盘面上绕行。轨道的这种排列与太阳系形成时的物质运动有关。 气体云怎样变扁 太阳系形成前，一团气体和尘埃在引力作用下收缩。云团原先带有一定角动量，收缩时转动通常加快。气体粒子相互碰撞，运动能量的一部分以辐射等形式散去。 碰撞和耗散会削弱许多偏离整体旋转方向的运动。与此同时，系统仍保有角动量。物质逐渐形成绕中心旋转的盘，中心较致密的区域继续聚集，形成年轻的太阳。 行星从盘里怎样长大 盘中的尘埃通过多种过程聚集，形成更大的固体天体。行星胚胎在盘中运动、碰撞并吸积物质。气体盘也会影</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/8f9e9b5ebe.jpg" alt="" /></figure>
+<p>太阳系行星的轨道大致分布在同一平面附近。若把轨道画成一张图，太阳位于中心，行星像在盘面上绕行。轨道的这种排列与太阳系形成时的物质运动有关。</p>
+<h2>气体云怎样变扁</h2>
+<p>太阳系形成前，一团气体和尘埃在引力作用下收缩。云团原先带有一定角动量，收缩时转动通常加快。气体粒子相互碰撞，运动能量的一部分以辐射等形式散去。 碰撞和耗散会削弱许多偏离整体旋转方向的运动。与此同时，系统仍保有角动量。物质逐渐形成绕中心旋转的盘，中心较致密的区域继续聚集，形成年轻的太阳。</p>
+<h2>行星从盘里怎样长大</h2>
+<p>盘中的尘埃通过多种过程聚集，形成更大的固体天体。行星胚胎在盘中运动、碰撞并吸积物质。气体盘也会影响轨道迁移和倾角，使许多行星轨道保持接近盘面。 太阳系并非完全平面。每颗行星的轨道相对选定参考平面都有一定倾角，彗星和小天体的轨道分布更广。行星之间的引力相互作用还会让轨道缓慢变化。</p>
+<h2>有没有更立体的行星系统</h2>
+<p>其他恒星周围发现了一些轨道倾角差异较大的行星。近距离引力相互作用、伴星影响或早期动力学过程，都可能改变轨道。不同系统的历史可能留下不同的空间排列。 观察行星系统时，天文学家从凌星、径向速度等数据推断轨道。观测方向会限制我们能测到的几何信息。太阳系的扁平结构反映形成过程中的共同旋转与耗散，也保留了后来演化的痕迹。</p>
+<h2>从侧面看一张盘</h2>
+<p>如果从远处沿着盘面方向观察，原本分散在各条轨道上的行星会显得挤在一条窄带附近。换到盘面上方观察，就能看见轨道围绕太阳展开。观察方向会改变图像，轨道真实的倾角则要相对某个参考平面来定义。 常用的参考之一是地球绕太阳运行的轨道平面。也可以用整个太阳系的角动量方向定义另一种参考平面。不同定义得到的倾角略有差别，比较数据时要先确认使用的是哪一个平面。 气体碰撞为何会使盘变薄，可以用倾斜运动的粒子来想象。粒子相遇时交换动量，碰撞和辐射使部分有序运动能量耗散。经过许多次相互作用，垂直于平均旋转平面的运动可能减弱。固体小天体形成后，碰撞与引力散射又会改变轨道，盘的厚度也会随阶段变化。</p>
+<p>可以拿一只旋转的比萨面团作有限的类比：转动中的物质容易在旋转平面展开。不过面团靠材料内部的力保持整体，而原行星盘受引力、气体压力和角动量输运等过程控制。类比能帮助观察形状，不能代替对真实气体盘的解释。天文学家也能直接观测年轻恒星周围的盘，检验形成模型。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/&gt;</li>
+<li>&lt;https://science.nasa.gov/solar-system/solar-system-facts/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜为什么走了很远，月亮还像跟着你</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-bbe015342b.md</link>
+      <guid isPermaLink="false">冷知识:bbe015342b</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c51300eb92.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c51300eb92.jpg" alt="" /></p><p>坐车经过街道时，路边的树和房屋迅速向后移动。月亮却常留在差不多的方向，看起来像跟着车走。这个现象与物体离观察者的距离有关。 位置变化要看角度 观察者移动一段距离后，近处物体在视野中的方向可能明显改变。远处物体的方向变化通常较小。两次观察方向之间的夹角，可以用来描述视差。 假设站在路边看一根灯柱，走几步再回头看，灯柱相对背景的位置会变化。月球离地球平均约三十八万千米，人在街道上的移动距离与它相比非常小。 月亮真的没有移动吗 月球绕地球运行，地球也在自转。月亮在天空中的位置会随时间变化。短时间内，人移动造成的方向变化很小，容易让人忽略月球自身的天球位置变化。</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c51300eb92.jpg" alt="" /></figure>
+<p>坐车经过街道时，路边的树和房屋迅速向后移动。月亮却常留在差不多的方向，看起来像跟着车走。这个现象与物体离观察者的距离有关。</p>
+<h2>位置变化要看角度</h2>
+<p>观察者移动一段距离后，近处物体在视野中的方向可能明显改变。远处物体的方向变化通常较小。两次观察方向之间的夹角，可以用来描述视差。 假设站在路边看一根灯柱，走几步再回头看，灯柱相对背景的位置会变化。月球离地球平均约三十八万千米，人在街道上的移动距离与它相比非常小。</p>
+<h2>月亮真的没有移动吗</h2>
+<p>月球绕地球运行，地球也在自转。月亮在天空中的位置会随时间变化。短时间内，人移动造成的方向变化很小，容易让人忽略月球自身的天球位置变化。 经过楼房时，月亮可能被遮住，随后又从楼边出现。近处建筑在视野中移动得快，和月亮形成鲜明对比。这种遮挡关系也会加强月亮仿佛跟随的感觉。</p>
+<h2>天文学家怎样利用视差</h2>
+<p>天文学家可以从不同位置观察同一个天体，利用几何关系估计距离。地球绕太阳运行提供了很长的观测基线，使附近恒星相对遥远背景出现可测的周年视差。 日常走路的基线太短，难以明显改变月球方向。若从地球上相隔很远的地点同时观测月球，便可能测到方向差异。月亮跟着走的感觉，正好说明了距离如何影响视角变化。</p>
+<h2>一个简单的视角实验</h2>
+<p>伸出手指，对着远处的窗框，轮流闭上一只眼睛。手指相对窗框的位置会明显跳动。把手指移远一些，跳动通常减小。这个实验用两眼之间的距离作为观测基线，展示了近物与远物视差的差别。 如果想比较月亮与路灯，可以选一个开阔地点，先记录它们相对远方建筑的方向，再沿安全道路移动一段距离。路灯的方向变化可能很明显，月亮的变化往往难以凭肉眼分辨。记录时要注意时间也在变化。 月亮与云层之间偶尔还有另一种错觉。云在风中移动，观察者可能感觉月亮从云后穿行。要判断谁在运动，可以同时看固定的屋檐或树梢作为参照。视差、遮挡和背景运动会共同影响视觉印象，月亮的真实轨道运动仍可通过连续观测测量。</p>
+<p>月球在天空中看起来沿着天际移动，还因为地球在自转。如果一直观察到深夜，月亮相对地平线的位置会明显改变。这里需要区分两种比较：一是同一观察者随时间看天空，二是观察者短距离移动时比较视线方向。前一种变化可以很明显，后一种由月球距离带来的视差则很小。</p>
+<p>观察一排路灯时，近处灯柱会遮住远处灯柱，移动后遮挡关系随之改变。月亮与远处背景的相对角度变化很小，于是大脑容易把它当成方向稳定的参照。所谓跟随，是观察者位置变化后形成的视觉印象。</p>
+<p>用数量级估算，横向移动一千米，与月球平均距离相比约为三点八亿分之一千。小角度近似下，视线方向变化约零点零零零一五度。这个估算假设移动方向近似垂直于视线，并暂时忽略月球与地球的运动。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://coolcosmos.ipac.caltech.edu/ask/177-Why-does-the-moon-follow-me-when-I-move?theme=cool_andromeda&gt;</li>
+<li>&lt;https://science.nasa.gov/moon/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜引力波究竟是什么波，和光有什么不同</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-4cb157a2e9.md</link>
+      <guid isPermaLink="false">冷知识:4cb157a2e9</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/653337d0a3.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/653337d0a3.jpg" alt="" /></p><p>两颗致密天体绕着彼此旋转，周围时空的变化可以传到极远处。地球上的探测器有时会记录到极微小的距离变化，这便是引力波观测的重要线索。它和无线电波一样能穿越真空，传播的物理量却有很大差别。 引力波扰动时空 在广义相对论中，物质和能量影响时空几何。某些变化着的质量分布会产生向外传播的时空扰动。引力波经过时，彼此自由运动的测试物体之间的距离关系会发生变化。变化非常微小，通常需要精密仪器才能发现。 电磁波则对应电场和磁场的变化。可见光、红外线和无线电波都属于电磁波。它们可以推动带电粒子运动，也可以被物质吸收或散射。引力波与物质的相互作用很弱，穿过大量物质时通常不易被</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/653337d0a3.jpg" alt="" /></figure>
+<p>两颗致密天体绕着彼此旋转，周围时空的变化可以传到极远处。地球上的探测器有时会记录到极微小的距离变化，这便是引力波观测的重要线索。它和无线电波一样能穿越真空，传播的物理量却有很大差别。</p>
+<h2>引力波扰动时空</h2>
+<p>在广义相对论中，物质和能量影响时空几何。某些变化着的质量分布会产生向外传播的时空扰动。引力波经过时，彼此自由运动的测试物体之间的距离关系会发生变化。变化非常微小，通常需要精密仪器才能发现。 电磁波则对应电场和磁场的变化。可见光、红外线和无线电波都属于电磁波。它们可以推动带电粒子运动，也可以被物质吸收或散射。引力波与物质的相互作用很弱，穿过大量物质时通常不易被阻挡。</p>
+<h2>为什么都能在真空传播</h2>
+<p>空气中的声音依靠分子振动传递，真空里没有足够的空气来传声。电磁场和时空几何的扰动各有自己的传播规律，不需要空气这样的物质介质。因此，把引力波叫成机械波容易让人误以为它需要一层看不见的物质承载。 在广义相对论的描述中，引力波具有横向的潮汐效应。想象一圈自由漂浮的小球，波经过时，小球之间的相对距离会沿不同方向交替伸缩。这个示意忽略了真实装置的支撑和噪声，帮助理解探测器测量的是什么。</p>
+<h2>地面仪器怎样寻找信号</h2>
+<p>激光干涉仪把光分到两条近乎垂直的长臂，光返回后重新叠加。两路光的相位差可以反映有效光程的变化。探测需要隔离地面振动，并处理温度、光学元件和仪器本身带来的干扰。 不同地点的探测器若记录到符合传播时间和波形关系的信号，便能增强判断的可信度。引力波信号还可与天文观测结合，帮助研究那些难以仅靠光线看清的天体活动。</p>
+<h2>两种波如何比较</h2>
+<p>可以用波长、频率和传播速度描述不同的波，但相同的数学语言不代表相同的物理机制。例如一束无线电信号到达天线时，会在导体中激发电流；引力波到达探测器时，研究者关注的是空间中分离物体的相对运动。两种装置记录的量和干扰来源都不同。 在广义相对论的真空描述中，引力波以光速传播。这个共同点与时空的因果结构有关。讨论波速时还要说明是在什么环境中测量：光在玻璃中传播的有效速度与真空不同，不能据此推断引力波必须在玻璃里变慢到相同数值。 从天文学角度看，两类信号也有互补性。炽热气体常通过电磁辐射显现，致密双星的轨道运动则可能产生可探测的引力波。若同一事件留下不同信使，研究者可以比较到达时间和天区位置，进一步约束事件的性质。没有探测到某一种信号，也可能只是观测条件或仪器灵敏度所限。</p>
+<p>如果把探测器的两条臂想成两把互相垂直的尺子，典型引力波的某种偏振会使一条方向相对伸长，另一条相对缩短，随后变化反向。实际信号还取决于波从哪个方向到来。单个仪器读数不足以直接画出天体轨道，研究者需要结合多个仪器的响应和理论模型。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://www.ligo.caltech.edu/page/what-are-gw&gt;</li>
+<li>&lt;https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-gravity-waves/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜月亮有时银白，有时橘黄，颜色从哪来</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-e5ed887a7b.md</link>
+      <guid isPermaLink="false">冷知识:e5ed887a7b</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/50e6239069.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/50e6239069.jpg" alt="" /></p><p>月亮升起时贴近地平线，有时呈橘黄色。等它升到较高的位置，又可能显得银白。月面反射的太阳光穿过地球大气后，光谱会随传播条件发生变化。 低空光线走得更远 月亮靠近地平线时，光线以较斜的方向穿过大气，通常经过更长的空气路径。空气分子对较短波长的可见光散射更强。直达眼睛的月光中，蓝色成分可能相对减少。 剩下的光因此偏暖，月面可能显得黄或橘。太阳在日出日落时变红，也与较长大气光程有关。具体颜色还受到气溶胶、水汽和云层等因素影响。 空气中的颗粒会怎样 尘土、烟雾和其他气溶胶能散射或吸收光线。颗粒大小与组成不同，对各波长的影响也不同。某些情况下，月光会变得更暗或更红，</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/50e6239069.jpg" alt="" /></figure>
+<p>月亮升起时贴近地平线，有时呈橘黄色。等它升到较高的位置，又可能显得银白。月面反射的太阳光穿过地球大气后，光谱会随传播条件发生变化。</p>
+<h2>低空光线走得更远</h2>
+<p>月亮靠近地平线时，光线以较斜的方向穿过大气，通常经过更长的空气路径。空气分子对较短波长的可见光散射更强。直达眼睛的月光中，蓝色成分可能相对减少。 剩下的光因此偏暖，月面可能显得黄或橘。太阳在日出日落时变红，也与较长大气光程有关。具体颜色还受到气溶胶、水汽和云层等因素影响。</p>
+<h2>空气中的颗粒会怎样</h2>
+<p>尘土、烟雾和其他气溶胶能散射或吸收光线。颗粒大小与组成不同，对各波长的影响也不同。某些情况下，月光会变得更暗或更红，天空透明度也会下降。 月食时月面呈红色有另一层几何关系。太阳光经过地球大气折射进入地球本影，散射后偏红的光照到月面。普通低空月亮和月食都涉及大气，光的路径有所不同。</p>
+<h2>月面本身也有颜色差异</h2>
+<p>月球表面不同区域的岩石和土壤组成有差异。经过校准的影像可以呈现细微的颜色变化。肉眼看到的银白感还受眼睛在暗环境中的适应状态影响。 比较同一晚月亮在不同高度的颜色时，可以留意天空透明度和周围灯光。月面材料变化很慢，一晚之内明显的色调变化通常与光线经过的环境有关。</p>
+<h2>如何分辨是月面还是空气</h2>
+<p>在同一晚观察月亮从地平线升高，可以比较其色调变化。若低空偏橙而高空偏白，大气光程往往是重要原因。用相机记录时，自动白平衡、曝光和后期处理也会改变颜色，比较照片应尽量保持设置一致。 月亮看起来很大也常发生在地平线附近。这种月亮错觉涉及视觉判断和地面参照，不能简单用月光散射解释。用相同焦距拍摄并比较月面的像素直径，可以帮助区分视觉大小与实际角直径。 光经过空气时，分子散射对短波长更强的趋势在晴朗条件下尤其容易理解。若空气中有烟尘或较厚云层，散射和吸收机制会更加复杂。月亮本身反射的是太阳光，月面各处反射率与矿物组成不同，但短时间内大范围的橘黄变化通常先从地球大气条件寻找解释。</p>
+<p>当月亮被薄云遮住时，周围有时会出现彩色光环。云滴或冰晶造成的衍射、折射等过程可以形成不同类型的光学现象。光环的颜色和整个月面偏橙并非同一种现象。观察时可以留意颜色是铺在月面上，还是集中在周围的环带上，再结合云的形态判断可能的成因。</p>
+<p>如果月亮刚升起时恰好有烟霾，颜色可能更深。随着月亮升高，空气路径缩短，色调也可能逐渐变淡。这个变化与月相不同：月相取决于太阳照亮月球的几何关系，颜色则还受传播路径和观察条件影响。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://epod.usra.edu/blog/2024/11/colors-of-the-moon.html&gt;</li>
+<li>&lt;https://scied.ucar.edu/learning-zone/atmosphere/appearance-sky&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜月球能吸住尘土，为何留不住厚大气</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-00deafecc5.md</link>
+      <guid isPermaLink="false">冷知识:00deafecc5</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c34881d572.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c34881d572.jpg" alt="" /></p><p>月球表面散布着细尘和岩石，宇航员留下的脚印可以保存很久。月球有引力，空气分子也有质量，为什么月面没有像地球那样厚的大气层？月球周围实际上存在极稀薄的外逸层。 分子一直在运动 气体分子以不同速度运动，速度分布与温度和分子质量有关。月球的引力比地球弱，逃逸所需的速度也较低。部分轻粒子在合适条件下可以摆脱月球引力。 月面白天和夜晚温差很大，太阳辐射与太阳风还会影响表面粒子。气体粒子与月面碰撞后可能被吸附、释放或离开。不同元素的来源和损失过程并不完全相同。 外逸层有多稀薄 月球周围可检测到氦、氩等粒子。它们可能来自太阳风、月球内部释放或微小撞击带来的物质。粒子之</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/c34881d572.jpg" alt="" /></figure>
+<p>月球表面散布着细尘和岩石，宇航员留下的脚印可以保存很久。月球有引力，空气分子也有质量，为什么月面没有像地球那样厚的大气层？月球周围实际上存在极稀薄的外逸层。</p>
+<h2>分子一直在运动</h2>
+<p>气体分子以不同速度运动，速度分布与温度和分子质量有关。月球的引力比地球弱，逃逸所需的速度也较低。部分轻粒子在合适条件下可以摆脱月球引力。 月面白天和夜晚温差很大，太阳辐射与太阳风还会影响表面粒子。气体粒子与月面碰撞后可能被吸附、释放或离开。不同元素的来源和损失过程并不完全相同。</p>
+<h2>外逸层有多稀薄</h2>
+<p>月球周围可检测到氦、氩等粒子。它们可能来自太阳风、月球内部释放或微小撞击带来的物质。粒子之间碰撞很少，难以形成地球近地面那样持续的流体运动。 地球大气的密度随高度下降，外层也存在粒子逃逸。地球和月球的大气演化受到质量、温度、补给和历史过程等多方面影响。单凭引力是否存在，无法判断大气会有多厚。</p>
+<h2>尘土为什么留下</h2>
+<p>尘粒通常比单个气体分子重得多，也会与地面接触并受黏附和静电影响。月尘可能被撞击或电场扰动，但它的运动条件与稀薄气体粒子不同。 在月面照片中，尘土覆盖的地形十分清晰。理解月球环境时，可以同时记住它有引力、有极稀薄的外逸层，地表却几乎没有能支持呼吸的空气。</p>
+<h2>为什么有引力还会流失</h2>
+<p>从天体表面离开需要达到一定逃逸速度，但气体粒子的速度并不相同。较热的气体通常有更多高速粒子；同温度下，较轻粒子的典型速度较高。月球外逸层十分稀薄，粒子很少相撞，部分粒子可能沿弹道返回月面，也有一些逃向太空。 太阳风的带电粒子能够与月面发生作用，微小陨石撞击也会释放表面物质。粒子还可能因电离等过程离开原有状态。外逸层的含量因此取决于持续补给与多种损失过程之间的平衡，随太阳活动和月面环境变化。 比较地球和月球时，还应区分大气与地面尘土的运动。一个尘粒由大量原子组成，质量远大于单个气体分子；它接触地面后还受颗粒间作用。宇航员留下脚印，说明月面颗粒能在特定环境下保持形状。没有风雨频繁冲刷，有助于脚印长期保存，但微小撞击仍会缓慢改变月面。</p>
+<p>月球上的粒子不一定一直停留在同一高度。有些从表面弹出后受引力作用再落回月面，这种运动可以想成一段短暂的抛物线。探测器测到某种粒子，并不自动说明它形成了能维持气压的厚空气层。科学家还需要测量粒子密度、组成和随时间的变化，才能判断外逸层是如何维持的。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/moon/lunar-atmosphere/&gt;</li>
+<li>&lt;https://science.nasa.gov/moon/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
+      <title>冷知识科普｜月球总以同一面朝地球，月面陨石坑怎样形成</title>
+      <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-29b2574de6.md</link>
+      <guid isPermaLink="false">冷知识:29b2574de6</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 GMT</pubDate>
+      <category>冷知识</category>
+      <dc:creator>冷知识</dc:creator>
+      <dc:subject>冷知识</dc:subject>
+      <poster><![CDATA[https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/a54fd0cb50.jpg]]></poster>
+      <description><![CDATA[<p><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/a54fd0cb50.jpg" alt="" /></p><p>从地球看月亮，明暗相间的月面图案总是大致相同。月球正面有大量圆形环形结构，它们主要记录了小天体撞击月面的历史。月球的朝向和陨石坑的形成是两个可以分别解释的问题。 月球怎样保持朝向 月球绕地球一周的时间与绕自身轴自转一周的时间接近相同。这样的同步自转使同一半球大致朝向地球。由于轨道和自转轴等因素，地面观测者日积月累能看到略多于半个月面。 月球背面同样有白天和夜晚。太阳照亮哪一半随月球绕地球的位置变化。所谓正面指地球较常看见的一面，与永远有光照的区域没有固定对应关系。 撞击怎样挖出环形坑 小天体高速撞到月面时，动能在短时间内转化为冲击、热和材料变形。冲击波向</p>]]></description>
+      <content:encoded><![CDATA[<figure><img src="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/assets/a54fd0cb50.jpg" alt="" /></figure>
+<p>从地球看月亮，明暗相间的月面图案总是大致相同。月球正面有大量圆形环形结构，它们主要记录了小天体撞击月面的历史。月球的朝向和陨石坑的形成是两个可以分别解释的问题。</p>
+<h2>月球怎样保持朝向</h2>
+<p>月球绕地球一周的时间与绕自身轴自转一周的时间接近相同。这样的同步自转使同一半球大致朝向地球。由于轨道和自转轴等因素，地面观测者日积月累能看到略多于半个月面。 月球背面同样有白天和夜晚。太阳照亮哪一半随月球绕地球的位置变化。所谓正面指地球较常看见的一面，与永远有光照的区域没有固定对应关系。</p>
+<h2>撞击怎样挖出环形坑</h2>
+<p>小天体高速撞到月面时，动能在短时间内转化为冲击、热和材料变形。冲击波向周围传播，岩石破碎并被抛出，留下凹坑和隆起的坑缘。 较大的撞击可能形成复杂的坑壁、中央峰和多环结构。坑的直径与撞击物大小、速度、角度和地质条件有关。许多撞击坑接近圆形，与冲击波向外扩展的过程有关。</p>
+<h2>为什么有些坑很浅</h2>
+<p>月球表面没有地球那样活跃的风雨侵蚀，古老撞击痕迹可以保存很久。新的撞击会覆盖旧坑，早期火山活动也曾用熔岩填充一些低地。月面暗色的月海多是这样的玄武岩平原。 月球正面和背面的坑密度、地壳厚度与火山历史有所差异。科学家通过坑的叠置关系和样本测年推断表面年龄。单张照片中的坑数还需结合地质背景理解。</p>
+<h2>为什么能看到一点背面</h2>
+<p>月球轨道并非正圆，绕地球运行的角速度会变化，自转却相对均匀。于是地面观察者有时能多看见月面一侧，有时能多看见另一侧。月球轴线和观测位置等因素也会带来天平动，使长期累计可见面积超过一半。 撞击坑的年龄可以通过叠置关系作相对判断。一个新坑切过旧坑边缘，通常表示新坑形成得较晚。若一片地面覆盖了许多古老坑，覆盖它的熔岩流一般比那些被埋的坑年轻。 要把相对年代转换为绝对年龄，需要样本测年和撞击历史模型提供约束。月球并没有地球那样明显的天气侵蚀，但太阳风、微小撞击和物质翻动仍会改变表层。观察近月与远月的照片时，既要看坑的形状，也要看周围地质背景，不能只凭一个坑推断整片区域的历史。</p>
+<p>地球上许多古老撞击坑已经被侵蚀、沉积或板块活动改变，月球却保留了大量撞击记录。研究人员会在同一面积内统计不同大小的坑，结合已知年龄的样本校准表面年龄模型。新熔岩覆盖或后续撞击都会改变统计结果，因此测年需要先辨认地质单元，再比较坑的分布。</p>
+<p><strong>参考资料</strong></p>
+<ul>
+<li>&lt;https://science.nasa.gov/moon/lunar-craters/&gt;</li>
+<li>&lt;https://science.nasa.gov/resource/the-moon-from-the-other-side/&gt;</li>
+</ul>]]></content:encoded>
+      <source url="https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/feed.xml">冷知识本地文章库</source>
+    </item>
+<item>
       <title>冷知识科普｜地球上究竟有多少个原子</title>
       <link>https://anliangsa79-sleepybear.github.io/wenshi-rss/cold-knowledge/articles/article-977acc9939.md</link>
       <guid isPermaLink="false">冷知识:977acc9939</guid>
